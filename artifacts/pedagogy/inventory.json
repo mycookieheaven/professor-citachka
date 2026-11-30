@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-11-30T18:51:03.289Z",
+  "generatedAt": "2026-11-30T20:17:51.419Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
-    "departments": 11,
-    "requestedCoreUnits": 1100,
-    "publishedCoreUnits": 208,
-    "remainingRequestedCoreUnits": 892,
-    "historicalRequestedLevels": 600,
-    "publishedMainLevels": 104,
+    "departments": 12,
+    "requestedCoreUnits": 1200,
+    "publishedCoreUnits": 212,
+    "remainingRequestedCoreUnits": 988,
+    "historicalRequestedLevels": 650,
+    "publishedMainLevels": 106,
     "freshApplicationAssessments": 231,
     "lessonsWithCitedReadings": 770,
     "textStudySequences": 770,
     "supplementalSequences": 3,
-    "publishedModernLessons": 1070,
-    "modernUnits": 214,
-    "unitQuizzes": 214,
-    "cumulativeLevelTests": 107,
+    "publishedModernLessons": 1090,
+    "modernUnits": 218,
+    "unitQuizzes": 218,
+    "cumulativeLevelTests": 109,
     "extendedLegacyLessons": 66,
     "literatureOpeningGuides": 4,
-    "deeplyExpandedThisRevision": 790,
+    "deeplyExpandedThisRevision": 810,
     "modernLessonsNotDeeplyExpandedThisRevision": 280,
-    "newlyAuthoredDepthWords": 757258
+    "newlyAuthoredDepthWords": 770676
   },
   "subjects": [
     {
@@ -13143,6 +13143,303 @@
         "/learn/philosophy/110"
       ],
       "extendedRoutes": []
+    },
+    {
+      "id": "calculus",
+      "title": "Calculus",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 4,
+      "remainingRequestedUnits": 96,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 2,
+      "supplementalSequences": 0,
+      "lessonCount": 20,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "Rates, limits and the definition of the derivative",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Average and instantaneous change, limits, continuity, and differentiating from first principles",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Rules of differentiation and where a curve turns",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "The power, product, quotient and chain rules, second derivatives, extrema, and antiderivatives",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/calculus/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/calculus/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/calculus/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/calculus/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/calculus/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/calculus/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "Functions as rules and their graphs",
+          "route": "/learn/calculus/01",
+          "addedWords": 666,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "02",
+          "title": "Slope and average rate of change",
+          "route": "/learn/calculus/02",
+          "addedWords": 664,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "03",
+          "title": "Secant lines approaching a tangent",
+          "route": "/learn/calculus/03",
+          "addedWords": 688,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "04",
+          "title": "Limits: what approaches what",
+          "route": "/learn/calculus/04",
+          "addedWords": 675,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "05",
+          "title": "One-sided limits and when a limit fails to exist",
+          "route": "/learn/calculus/05",
+          "addedWords": 693,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "06",
+          "title": "Continuity and what breaks it",
+          "route": "/learn/calculus/06",
+          "addedWords": 689,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "07",
+          "title": "The derivative as an instantaneous rate",
+          "route": "/learn/calculus/07",
+          "addedWords": 715,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "08",
+          "title": "Computing a derivative from the definition",
+          "route": "/learn/calculus/08",
+          "addedWords": 671,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "09",
+          "title": "Notation and units of a derivative",
+          "route": "/learn/calculus/09",
+          "addedWords": 687,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "10",
+          "title": "The tangent line and linear approximation",
+          "route": "/learn/calculus/10",
+          "addedWords": 692,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "11",
+          "title": "The power rule",
+          "route": "/learn/calculus/11",
+          "addedWords": 690,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "12",
+          "title": "Sums, constant multiples and polynomials",
+          "route": "/learn/calculus/12",
+          "addedWords": 623,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "13",
+          "title": "The product rule",
+          "route": "/learn/calculus/13",
+          "addedWords": 632,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "14",
+          "title": "The quotient rule",
+          "route": "/learn/calculus/14",
+          "addedWords": 614,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "15",
+          "title": "The chain rule",
+          "route": "/learn/calculus/15",
+          "addedWords": 707,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "16",
+          "title": "Higher derivatives and what they describe",
+          "route": "/learn/calculus/16",
+          "addedWords": 657,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "17",
+          "title": "Increasing, decreasing and critical points",
+          "route": "/learn/calculus/17",
+          "addedWords": 669,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "18",
+          "title": "Concavity and inflection points",
+          "route": "/learn/calculus/18",
+          "addedWords": 654,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "19",
+          "title": "Optimization: a worked process",
+          "route": "/learn/calculus/19",
+          "addedWords": 655,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "20",
+          "title": "Antiderivatives and the idea of accumulation",
+          "route": "/learn/calculus/20",
+          "addedWords": 677,
+          "readings": 0,
+          "textStudySequence": false
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/calculus/01",
+        "/learn/calculus/02",
+        "/learn/calculus/03",
+        "/learn/calculus/04",
+        "/learn/calculus/05",
+        "/learn/calculus/06",
+        "/learn/calculus/07",
+        "/learn/calculus/08",
+        "/learn/calculus/09",
+        "/learn/calculus/10",
+        "/learn/calculus/11",
+        "/learn/calculus/12",
+        "/learn/calculus/13",
+        "/learn/calculus/14",
+        "/learn/calculus/15",
+        "/learn/calculus/16",
+        "/learn/calculus/17",
+        "/learn/calculus/18",
+        "/learn/calculus/19",
+        "/learn/calculus/20"
+      ],
+      "extendedRoutes": []
     }
   ],
   "guideRoutes": [
@@ -13162,7 +13459,7 @@
   ],
   "media": {
     "scope": "All published modern lessons, extended lessons and book guides; excludes decorative brand/art. Legacy repeated scene art is retained but not counted as newly authored topic-specific instruction.",
-    "totalLearningEntries": 1140,
+    "totalLearningEntries": 1160,
     "originalTopicIllustrationsAdded": 4,
     "controllableAnimatedDiagramsAdded": 4,
     "lessonsWithMetadataVerifiedVideo": 9,
@@ -14235,6 +14532,26 @@
       "/learn/philosophy/108",
       "/learn/philosophy/109",
       "/learn/philosophy/110",
+      "/learn/calculus/01",
+      "/learn/calculus/02",
+      "/learn/calculus/03",
+      "/learn/calculus/04",
+      "/learn/calculus/05",
+      "/learn/calculus/06",
+      "/learn/calculus/07",
+      "/learn/calculus/08",
+      "/learn/calculus/09",
+      "/learn/calculus/10",
+      "/learn/calculus/11",
+      "/learn/calculus/12",
+      "/learn/calculus/13",
+      "/learn/calculus/14",
+      "/learn/calculus/15",
+      "/learn/calculus/16",
+      "/learn/calculus/17",
+      "/learn/calculus/18",
+      "/learn/calculus/19",
+      "/learn/calculus/20",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -15373,6 +15690,26 @@
       "/learn/philosophy/108",
       "/learn/philosophy/109",
       "/learn/philosophy/110",
+      "/learn/calculus/01",
+      "/learn/calculus/02",
+      "/learn/calculus/03",
+      "/learn/calculus/04",
+      "/learn/calculus/05",
+      "/learn/calculus/06",
+      "/learn/calculus/07",
+      "/learn/calculus/08",
+      "/learn/calculus/09",
+      "/learn/calculus/10",
+      "/learn/calculus/11",
+      "/learn/calculus/12",
+      "/learn/calculus/13",
+      "/learn/calculus/14",
+      "/learn/calculus/15",
+      "/learn/calculus/16",
+      "/learn/calculus/17",
+      "/learn/calculus/18",
+      "/learn/calculus/19",
+      "/learn/calculus/20",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -26134,6 +26471,206 @@
       {
         "key": "philosophy/110",
         "route": "/learn/philosophy/110",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/01",
+        "route": "/learn/calculus/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/02",
+        "route": "/learn/calculus/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/03",
+        "route": "/learn/calculus/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/04",
+        "route": "/learn/calculus/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/05",
+        "route": "/learn/calculus/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/06",
+        "route": "/learn/calculus/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/07",
+        "route": "/learn/calculus/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/08",
+        "route": "/learn/calculus/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/09",
+        "route": "/learn/calculus/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/10",
+        "route": "/learn/calculus/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/11",
+        "route": "/learn/calculus/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/12",
+        "route": "/learn/calculus/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/13",
+        "route": "/learn/calculus/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/14",
+        "route": "/learn/calculus/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/15",
+        "route": "/learn/calculus/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/16",
+        "route": "/learn/calculus/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/17",
+        "route": "/learn/calculus/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/18",
+        "route": "/learn/calculus/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/19",
+        "route": "/learn/calculus/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/20",
+        "route": "/learn/calculus/20",
         "newTopicIllustration": false,
         "newControllableAnimation": false,
         "videoId": null,

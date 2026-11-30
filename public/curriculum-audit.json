@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-11-02T04:25:53.877Z",
+  "generatedAt": "2026-11-30T20:17:51.419Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
-    "departments": 11,
-    "requestedCoreUnits": 1100,
-    "publishedCoreUnits": 208,
-    "remainingRequestedCoreUnits": 892,
-    "historicalRequestedLevels": 600,
-    "publishedMainLevels": 104,
+    "departments": 12,
+    "requestedCoreUnits": 1200,
+    "publishedCoreUnits": 212,
+    "remainingRequestedCoreUnits": 988,
+    "historicalRequestedLevels": 650,
+    "publishedMainLevels": 106,
     "freshApplicationAssessments": 231,
     "lessonsWithCitedReadings": 770,
     "textStudySequences": 770,
     "supplementalSequences": 3,
-    "publishedModernLessons": 1070,
-    "modernUnits": 214,
-    "unitQuizzes": 214,
-    "cumulativeLevelTests": 107,
+    "publishedModernLessons": 1090,
+    "modernUnits": 218,
+    "unitQuizzes": 218,
+    "cumulativeLevelTests": 109,
     "extendedLegacyLessons": 66,
     "literatureOpeningGuides": 4,
-    "deeplyExpandedThisRevision": 790,
+    "deeplyExpandedThisRevision": 810,
     "modernLessonsNotDeeplyExpandedThisRevision": 280,
-    "newlyAuthoredDepthWords": 757968
+    "newlyAuthoredDepthWords": 770676
   },
   "subjects": [
     {
@@ -818,7 +818,7 @@
           "id": "08",
           "title": "No and negation",
           "route": "/learn/russian/08",
-          "addedWords": 254,
+          "addedWords": 256,
           "readings": 0,
           "textStudySequence": false
         },
@@ -842,7 +842,7 @@
           "id": "31",
           "title": "Track the actor and the object",
           "route": "/learn/russian/31",
-          "addedWords": 665,
+          "addedWords": 662,
           "readings": 2,
           "textStudySequence": true
         },
@@ -858,7 +858,7 @@
           "id": "33",
           "title": "Express missing resources with the genitive",
           "route": "/learn/russian/33",
-          "addedWords": 561,
+          "addedWords": 560,
           "readings": 1,
           "textStudySequence": true
         },
@@ -866,7 +866,7 @@
           "id": "34",
           "title": "Give an object to a recipient",
           "route": "/learn/russian/34",
-          "addedWords": 569,
+          "addedWords": 568,
           "readings": 1,
           "textStudySequence": true
         },
@@ -874,7 +874,7 @@
           "id": "35",
           "title": "Use a tool and name a companion",
           "route": "/learn/russian/35",
-          "addedWords": 564,
+          "addedWords": 563,
           "readings": 2,
           "textStudySequence": true
         },
@@ -882,7 +882,7 @@
           "id": "36",
           "title": "One journey or a repeated walking routine",
           "route": "/learn/russian/36",
-          "addedWords": 554,
+          "addedWords": 553,
           "readings": 1,
           "textStudySequence": true
         },
@@ -890,7 +890,7 @@
           "id": "37",
           "title": "Past agreement follows the subject",
           "route": "/learn/russian/37",
-          "addedWords": 540,
+          "addedWords": 539,
           "readings": 1,
           "textStudySequence": true
         },
@@ -906,7 +906,7 @@
           "id": "39",
           "title": "Future activity and future result",
           "route": "/learn/russian/39",
-          "addedWords": 523,
+          "addedWords": 522,
           "readings": 1,
           "textStudySequence": true
         },
@@ -914,7 +914,7 @@
           "id": "40",
           "title": "Connect events without inventing results",
           "route": "/learn/russian/40",
-          "addedWords": 559,
+          "addedWords": 558,
           "readings": 2,
           "textStudySequence": true
         },
@@ -1002,7 +1002,7 @@
           "id": "51",
           "title": "The accusative for people and for things",
           "route": "/learn/russian/51",
-          "addedWords": 691,
+          "addedWords": 689,
           "readings": 2,
           "textStudySequence": true
         },
@@ -1010,7 +1010,7 @@
           "id": "52",
           "title": "Location and topic in the prepositional case",
           "route": "/learn/russian/52",
-          "addedWords": 701,
+          "addedWords": 697,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1018,7 +1018,7 @@
           "id": "53",
           "title": "The genitive after prepositions: origin, absence, and purpose",
           "route": "/learn/russian/53",
-          "addedWords": 667,
+          "addedWords": 664,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1026,7 +1026,7 @@
           "id": "54",
           "title": "Genitive plural: counting and absence at scale",
           "route": "/learn/russian/54",
-          "addedWords": 684,
+          "addedWords": 681,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1034,7 +1034,7 @@
           "id": "55",
           "title": "Reading three cases inside one real sentence",
           "route": "/learn/russian/55",
-          "addedWords": 810,
+          "addedWords": 807,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1042,7 +1042,7 @@
           "id": "56",
           "title": "Aspect pairs do not all look alike",
           "route": "/learn/russian/56",
-          "addedWords": 761,
+          "addedWords": 758,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1050,7 +1050,7 @@
           "id": "57",
           "title": "Why the present tense belongs to the imperfective",
           "route": "/learn/russian/57",
-          "addedWords": 706,
+          "addedWords": 699,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1058,7 +1058,7 @@
           "id": "58",
           "title": "Time phrases that choose the aspect for you",
           "route": "/learn/russian/58",
-          "addedWords": 760,
+          "addedWords": 751,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1066,7 +1066,7 @@
           "id": "59",
           "title": "Background and foreground: telling one story with two aspects",
           "route": "/learn/russian/59",
-          "addedWords": 743,
+          "addedWords": 739,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1074,7 +1074,7 @@
           "id": "60",
           "title": "One account across past, present, and future",
           "route": "/learn/russian/60",
-          "addedWords": 966,
+          "addedWords": 956,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1082,7 +1082,7 @@
           "id": "61",
           "title": "The dative for the recipient: whom you give, write, or speak to",
           "route": "/learn/russian/61",
-          "addedWords": 666,
+          "addedWords": 664,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1090,7 +1090,7 @@
           "id": "62",
           "title": "Impersonal sentences: Мне холодно, мне нужно, мне нравится",
           "route": "/learn/russian/62",
-          "addedWords": 723,
+          "addedWords": 720,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1098,7 +1098,7 @@
           "id": "63",
           "title": "The instrumental for the means: writing with a pen, paying by card",
           "route": "/learn/russian/63",
-          "addedWords": 723,
+          "addedWords": 719,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1106,7 +1106,7 @@
           "id": "64",
           "title": "Instrumental for company and for roles: с другом, работает врачом",
           "route": "/learn/russian/64",
-          "addedWords": 723,
+          "addedWords": 718,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1114,7 +1114,7 @@
           "id": "65",
           "title": "One transaction, four roles: reading a real exchange",
           "route": "/learn/russian/65",
-          "addedWords": 792,
+          "addedWords": 790,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1122,7 +1122,7 @@
           "id": "66",
           "title": "Going and going regularly: идти and ходить, ехать and ездить",
           "route": "/learn/russian/66",
-          "addedWords": 767,
+          "addedWords": 763,
           "readings": 5,
           "textStudySequence": true
         },
@@ -1130,7 +1130,7 @@
           "id": "67",
           "title": "Prefixes give the path: прийти, уйти, выйти, дойти",
           "route": "/learn/russian/67",
-          "addedWords": 725,
+          "addedWords": 723,
           "readings": 6,
           "textStudySequence": true
         },
@@ -1138,7 +1138,7 @@
           "id": "68",
           "title": "Where things are and how they get there: стоять, лежать, сидеть",
           "route": "/learn/russian/68",
-          "addedWords": 753,
+          "addedWords": 749,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1146,7 +1146,7 @@
           "id": "69",
           "title": "Commands, requests, and obligation: садитесь, сядьте, вы должны",
           "route": "/learn/russian/69",
-          "addedWords": 767,
+          "addedWords": 763,
           "readings": 5,
           "textStudySequence": true
         },
@@ -1154,7 +1154,7 @@
           "id": "70",
           "title": "Plans, permission, and unreal conditions: можно, нельзя, если бы",
           "route": "/learn/russian/70",
-          "addedWords": 859,
+          "addedWords": 856,
           "readings": 6,
           "textStudySequence": true
         },
@@ -1162,7 +1162,7 @@
           "id": "71",
           "title": "Participles as a reading tool: recognizing причастия instead of translating them",
           "route": "/learn/russian/71",
-          "addedWords": 791,
+          "addedWords": 786,
           "readings": 7,
           "textStudySequence": true
         },
@@ -1170,7 +1170,7 @@
           "id": "72",
           "title": "Gerunds as a reading tool: деепричастия and the 'while -ing' clause",
           "route": "/learn/russian/72",
-          "addedWords": 802,
+          "addedWords": 796,
           "readings": 5,
           "textStudySequence": true
         },
@@ -1178,7 +1178,7 @@
           "id": "73",
           "title": "Relative clauses with который: the joining word that carries two agreements at once",
           "route": "/learn/russian/73",
-          "addedWords": 849,
+          "addedWords": 845,
           "readings": 5,
           "textStudySequence": true
         },
@@ -1186,7 +1186,7 @@
           "id": "74",
           "title": "Cause, purpose, and concession: потому что, чтобы, and хотя",
           "route": "/learn/russian/74",
-          "addedWords": 846,
+          "addedWords": 843,
           "readings": 6,
           "textStudySequence": true
         },
@@ -1194,7 +1194,7 @@
           "id": "75",
           "title": "Time expressions and sequencing: choosing the case before choosing the words",
           "route": "/learn/russian/75",
-          "addedWords": 867,
+          "addedWords": 863,
           "readings": 8,
           "textStudySequence": true
         },
@@ -1202,7 +1202,7 @@
           "id": "76",
           "title": "Reported speech and hearsay: что, ли, and what Russian does not do to tense",
           "route": "/learn/russian/76",
-          "addedWords": 798,
+          "addedWords": 793,
           "readings": 6,
           "textStudySequence": true
         },
@@ -1210,7 +1210,7 @@
           "id": "77",
           "title": "Hedging and politeness registers: ты, вы, and the words that lower the volume",
           "route": "/learn/russian/77",
-          "addedWords": 804,
+          "addedWords": 799,
           "readings": 6,
           "textStudySequence": true
         },
@@ -1218,7 +1218,7 @@
           "id": "78",
           "title": "Idioms that resist word-for-word translation",
           "route": "/learn/russian/78",
-          "addedWords": 848,
+          "addedWords": 844,
           "readings": 7,
           "textStudySequence": true
         },
@@ -1226,7 +1226,7 @@
           "id": "79",
           "title": "Telling a story with aspect contrast across a long narrative",
           "route": "/learn/russian/79",
-          "addedWords": 842,
+          "addedWords": 838,
           "readings": 8,
           "textStudySequence": true
         },
@@ -1234,7 +1234,7 @@
           "id": "80",
           "title": "Reading a short text and holding five minutes about work and study",
           "route": "/learn/russian/80",
-          "addedWords": 925,
+          "addedWords": 923,
           "readings": 8,
           "textStudySequence": true
         },
@@ -1242,7 +1242,7 @@
           "id": "81",
           "title": "Reading a short argumentative passage: the claim, its support, and the author's stance",
           "route": "/learn/russian/81",
-          "addedWords": 899,
+          "addedWords": 892,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1250,7 +1250,7 @@
           "id": "82",
           "title": "Written register and spoken register: the same content, two grammars",
           "route": "/learn/russian/82",
-          "addedWords": 945,
+          "addedWords": 940,
           "readings": 2,
           "textStudySequence": true
         },
@@ -1258,7 +1258,7 @@
           "id": "83",
           "title": "Impersonal and passive constructions: reading sentences with no Nominative subject",
           "route": "/learn/russian/83",
-          "addedWords": 1048,
+          "addedWords": 1040,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1266,7 +1266,7 @@
           "id": "84",
           "title": "Verbal nouns and how they compress a clause into a word",
           "route": "/learn/russian/84",
-          "addedWords": 993,
+          "addedWords": 988,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1274,7 +1274,7 @@
           "id": "85",
           "title": "Aspect in narrative versus aspect in instruction",
           "route": "/learn/russian/85",
-          "addedWords": 1104,
+          "addedWords": 1100,
           "readings": 3,
           "textStudySequence": true
         },
@@ -1322,7 +1322,7 @@
           "id": "91",
           "title": "Reading a news report: what happened, who says it, and what the writer thinks",
           "route": "/learn/russian/91",
-          "addedWords": 1350,
+          "addedWords": 1344,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1330,7 +1330,7 @@
           "id": "92",
           "title": "Reading rules and instructions: obligation, prohibition and the administrative register",
           "route": "/learn/russian/92",
-          "addedWords": 1223,
+          "addedWords": 1216,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1338,7 +1338,7 @@
           "id": "93",
           "title": "Reading a personal voice: time ordering, discourse markers and irony in first-person prose",
           "route": "/learn/russian/93",
-          "addedWords": 1356,
+          "addedWords": 1349,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1346,7 +1346,7 @@
           "id": "94",
           "title": "Reading numbers and comparison: quantity, rate and the arithmetic behind a claim",
           "route": "/learn/russian/94",
-          "addedWords": 1444,
+          "addedWords": 1435,
           "readings": 5,
           "textStudySequence": true
         },
@@ -1354,7 +1354,7 @@
           "id": "95",
           "title": "Reading what is not said: presupposition, implication and hedging",
           "route": "/learn/russian/95",
-          "addedWords": 1469,
+          "addedWords": 1461,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1362,7 +1362,7 @@
           "id": "96",
           "title": "Writing a summary in Russian: compression, cohesion and the connectives that carry them",
           "route": "/learn/russian/96",
-          "addedWords": 1328,
+          "addedWords": 1319,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1370,7 +1370,7 @@
           "id": "97",
           "title": "Writing a message that gets a reply: address forms, requests and the written politeness register",
           "route": "/learn/russian/97",
-          "addedWords": 1384,
+          "addedWords": 1380,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1378,7 +1378,7 @@
           "id": "98",
           "title": "Writing an argument in Russian: claim, evidence, concession and the reply to an objection",
           "route": "/learn/russian/98",
-          "addedWords": 1568,
+          "addedWords": 1559,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1386,7 +1386,7 @@
           "id": "99",
           "title": "Writing a comparison and a recommendation: advantage, drawback and the language of ranking",
           "route": "/learn/russian/99",
-          "addedWords": 1540,
+          "addedWords": 1526,
           "readings": 4,
           "textStudySequence": true
         },
@@ -1394,7 +1394,7 @@
           "id": "100",
           "title": "Capstone: a written brief and a spoken presentation of the same piece of work",
           "route": "/learn/russian/100",
-          "addedWords": 1681,
+          "addedWords": 1668,
           "readings": 4,
           "textStudySequence": true
         },
@@ -2835,7 +2835,7 @@
           "id": "81",
           "title": "Pre-application qualification as a two-sided screen",
           "route": "/learn/business-funding/81",
-          "addedWords": 910,
+          "addedWords": 908,
           "readings": 3,
           "textStudySequence": true
         },
@@ -2843,7 +2843,7 @@
           "id": "82",
           "title": "Disqualifying conditions versus fixable conditions: the “not yet” answer",
           "route": "/learn/business-funding/82",
-          "addedWords": 830,
+          "addedWords": 826,
           "readings": 3,
           "textStudySequence": true
         },
@@ -2851,7 +2851,7 @@
           "id": "83",
           "title": "Explaining a decline honestly and usefully: notification, reasons and what a broker may not say",
           "route": "/learn/business-funding/83",
-          "addedWords": 918,
+          "addedWords": 915,
           "readings": 3,
           "textStudySequence": true
         },
@@ -2859,7 +2859,7 @@
           "id": "84",
           "title": "Re-application timing: what actually changes an outcome, and what merely repeats one",
           "route": "/learn/business-funding/84",
-          "addedWords": 886,
+          "addedWords": 883,
           "readings": 4,
           "textStudySequence": true
         },
@@ -2867,7 +2867,7 @@
           "id": "85",
           "title": "Stacking and its real costs: describing a second position honestly",
           "route": "/learn/business-funding/85",
-          "addedWords": 875,
+          "addedWords": 871,
           "readings": 4,
           "textStudySequence": true
         },
@@ -2875,7 +2875,7 @@
           "id": "86",
           "title": "Alternative products and when a smaller amount is the better answer",
           "route": "/learn/business-funding/86",
-          "addedWords": 892,
+          "addedWords": 886,
           "readings": 4,
           "textStudySequence": true
         },
@@ -2883,7 +2883,7 @@
           "id": "87",
           "title": "Co-borrowers and guarantors: fairness in practice, not in principle",
           "route": "/learn/business-funding/87",
-          "addedWords": 973,
+          "addedWords": 970,
           "readings": 3,
           "textStudySequence": true
         },
@@ -2891,7 +2891,7 @@
           "id": "88",
           "title": "The ethics of urgency: real deadlines and manufactured ones",
           "route": "/learn/business-funding/88",
-          "addedWords": 910,
+          "addedWords": 902,
           "readings": 4,
           "textStudySequence": true
         },
@@ -2899,7 +2899,7 @@
           "id": "89",
           "title": "Records, retention and answering a complaint or a disputed debit",
           "route": "/learn/business-funding/89",
-          "addedWords": 1077,
+          "addedWords": 1069,
           "readings": 4,
           "textStudySequence": true
         },
@@ -2907,7 +2907,7 @@
           "id": "90",
           "title": "Capstone: a file review that ends in a defendable yes, no or not-yet",
           "route": "/learn/business-funding/90",
-          "addedWords": 915,
+          "addedWords": 911,
           "readings": 4,
           "textStudySequence": true
         },
@@ -3731,7 +3731,7 @@
           "id": "21",
           "title": "The failed proposal: intention, uptake and narrative distance",
           "route": "/learn/literature/21",
-          "addedWords": 572,
+          "addedWords": 574,
           "readings": 1,
           "textStudySequence": true
         },
@@ -3739,7 +3739,7 @@
           "id": "22",
           "title": "Darcy's letter: admissions, explanations and corroboration",
           "route": "/learn/literature/22",
-          "addedWords": 564,
+          "addedWords": 566,
           "readings": 1,
           "textStudySequence": true
         },
@@ -3747,7 +3747,7 @@
           "id": "23",
           "title": "Elizabeth rereads: recognition without omniscience",
           "route": "/learn/literature/23",
-          "addedWords": 550,
+          "addedWords": 552,
           "readings": 1,
           "textStudySequence": true
         },
@@ -3755,7 +3755,7 @@
           "id": "24",
           "title": "Pemberley: material beauty and interested testimony",
           "route": "/learn/literature/24",
-          "addedWords": 541,
+          "addedWords": 543,
           "readings": 1,
           "textStudySequence": true
         },
@@ -3763,7 +3763,7 @@
           "id": "25",
           "title": "Jane's hearing: credibility, care and public repair",
           "route": "/learn/literature/25",
-          "addedWords": 543,
+          "addedWords": 545,
           "readings": 2,
           "textStudySequence": true
         },
@@ -3771,7 +3771,7 @@
           "id": "26",
           "title": "The creature learns to read suffering",
           "route": "/learn/literature/26",
-          "addedWords": 557,
+          "addedWords": 559,
           "readings": 1,
           "textStudySequence": true
         },
@@ -3779,7 +3779,7 @@
           "id": "27",
           "title": "Books as mirrors: Adam, Satan and the limits of analogy",
           "route": "/learn/literature/27",
-          "addedWords": 551,
+          "addedWords": 553,
           "readings": 1,
           "textStudySequence": true
         },
@@ -3787,7 +3787,7 @@
           "id": "28",
           "title": "The demand for a companion: reasons, threats and absent consent",
           "route": "/learn/literature/28",
-          "addedWords": 554,
+          "addedWords": 556,
           "readings": 1,
           "textStudySequence": true
         },
@@ -3795,7 +3795,7 @@
           "id": "29",
           "title": "Walton turns back: changed action, unfinished conviction",
           "route": "/learn/literature/29",
-          "addedWords": 547,
+          "addedWords": 549,
           "readings": 1,
           "textStudySequence": true
         },
@@ -3803,7 +3803,7 @@
           "id": "30",
           "title": "Comparative capstone: who gets an adequate hearing?",
           "route": "/learn/literature/30",
-          "addedWords": 616,
+          "addedWords": 620,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3811,7 +3811,7 @@
           "id": "31",
           "title": "First-person narration and the divided self: Great Expectations, chapter I",
           "route": "/learn/literature/31",
-          "addedWords": 789,
+          "addedWords": 788,
           "readings": 2,
           "textStudySequence": true
         },
@@ -3827,7 +3827,7 @@
           "id": "33",
           "title": "Free indirect discourse: whose judgement is inside the sentence?",
           "route": "/learn/literature/33",
-          "addedWords": 716,
+          "addedWords": 717,
           "readings": 2,
           "textStudySequence": true
         },
@@ -3835,7 +3835,7 @@
           "id": "34",
           "title": "Frames and filters: interested testimony in Wuthering Heights, chapter I",
           "route": "/learn/literature/34",
-          "addedWords": 716,
+          "addedWords": 720,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3843,7 +3843,7 @@
           "id": "35",
           "title": "Irony: when the sentence means more, or less, than it says",
           "route": "/learn/literature/35",
-          "addedWords": 847,
+          "addedWords": 849,
           "readings": 2,
           "textStudySequence": true
         },
@@ -3867,7 +3867,7 @@
           "id": "38",
           "title": "Metre and form: what ballad measure and the sonnet do to meaning",
           "route": "/learn/literature/38",
-          "addedWords": 780,
+          "addedWords": 779,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3875,15 +3875,15 @@
           "id": "39",
           "title": "Setting as argument: Coketown in Hard Times, chapter V",
           "route": "/learn/literature/39",
-          "addedWords": 757,
+          "addedWords": 759,
           "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "40",
-          "title": "Symbol, over-reading and the defensible interpretive claim: The Scarlet Letter, chapters I–II",
+          "title": "Symbol, over-reading and the defensible interpretive claim: The Scarlet Letter, chapters I-II",
           "route": "/learn/literature/40",
-          "addedWords": 815,
+          "addedWords": 817,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3891,7 +3891,7 @@
           "id": "41",
           "title": "Constraint and the turn: Milton's sonnet XVI and Pope's closed couplet",
           "route": "/learn/literature/41",
-          "addedWords": 869,
+          "addedWords": 871,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3899,7 +3899,7 @@
           "id": "42",
           "title": "Tragic structure and the question of responsibility: Macbeth, Act 1",
           "route": "/learn/literature/42",
-          "addedWords": 847,
+          "addedWords": 845,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3907,7 +3907,7 @@
           "id": "43",
           "title": "Comedy's social function and its costs: Twelfth Night and the gulling of Malvolio",
           "route": "/learn/literature/43",
-          "addedWords": 875,
+          "addedWords": 873,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3915,7 +3915,7 @@
           "id": "44",
           "title": "The Gothic and the uncanny: the familiar made strange in Dr Jekyll and Mr Hyde",
           "route": "/learn/literature/44",
-          "addedWords": 900,
+          "addedWords": 896,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3923,7 +3923,7 @@
           "id": "45",
           "title": "Detecting unreliable narration: the governess in The Turn of the Screw",
           "route": "/learn/literature/45",
-          "addedWords": 859,
+          "addedWords": 856,
           "readings": 2,
           "textStudySequence": true
         },
@@ -3931,7 +3931,7 @@
           "id": "46",
           "title": "Realism and the detail that carries moral weight: Scenes of Clerical Life, ‘Amos Barton’",
           "route": "/learn/literature/46",
-          "addedWords": 886,
+          "addedWords": 880,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3939,7 +3939,7 @@
           "id": "47",
           "title": "The bildungsroman and the arc of a self: Jane Eyre",
           "route": "/learn/literature/47",
-          "addedWords": 881,
+          "addedWords": 875,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3947,7 +3947,7 @@
           "id": "48",
           "title": "Satire and the risk of misreading tone: A Modest Proposal",
           "route": "/learn/literature/48",
-          "addedWords": 960,
+          "addedWords": 957,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3955,7 +3955,7 @@
           "id": "49",
           "title": "Comparing two texts on a shared theme with evidence: the house with a hidden life in Jane Eyre and Dr Jekyll and Mr Hyde",
           "route": "/learn/literature/49",
-          "addedWords": 871,
+          "addedWords": 864,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3963,7 +3963,7 @@
           "id": "50",
           "title": "Writing a sustained interpretive essay: thesis, counterargument and falsification",
           "route": "/learn/literature/50",
-          "addedWords": 896,
+          "addedWords": 890,
           "readings": 4,
           "textStudySequence": true
         },
@@ -3971,7 +3971,7 @@
           "id": "51",
           "title": "Scene and summary: the two speeds of narration in Persuasion, chapter I",
           "route": "/learn/literature/51",
-          "addedWords": 822,
+          "addedWords": 821,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3979,7 +3979,7 @@
           "id": "52",
           "title": "Ellipsis and pause: what Dubliners skips and what it holds still to show",
           "route": "/learn/literature/52",
-          "addedWords": 807,
+          "addedWords": 805,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3987,7 +3987,7 @@
           "id": "53",
           "title": "The short story as compressed form, and what compression costs: Poe on Hawthorne and ‘Wakefield’",
           "route": "/learn/literature/53",
-          "addedWords": 824,
+          "addedWords": 820,
           "readings": 3,
           "textStudySequence": true
         },
@@ -3995,7 +3995,7 @@
           "id": "54",
           "title": "The essay as a literary form: Montaigne's ‘Of Idleness’ and the mind on the page",
           "route": "/learn/literature/54",
-          "addedWords": 761,
+          "addedWords": 754,
           "readings": 3,
           "textStudySequence": true
         },
@@ -4003,7 +4003,7 @@
           "id": "55",
           "title": "Epistolary and diary structures: the record that knows only its own present",
           "route": "/learn/literature/55",
-          "addedWords": 867,
+          "addedWords": 862,
           "readings": 4,
           "textStudySequence": true
         },
@@ -4011,7 +4011,7 @@
           "id": "56",
           "title": "Translation as interpretation: beginning the Odyssey in Butler's prose and Pope's couplets",
           "route": "/learn/literature/56",
-          "addedWords": 805,
+          "addedWords": 804,
           "readings": 3,
           "textStudySequence": true
         },
@@ -4019,7 +4019,7 @@
           "id": "57",
           "title": "Adaptation and medium change: what Lamb's Tales from Shakespeare keeps and loses",
           "route": "/learn/literature/57",
-          "addedWords": 872,
+          "addedWords": 865,
           "readings": 3,
           "textStudySequence": true
         },
@@ -4027,7 +4027,7 @@
           "id": "58",
           "title": "The critic's job: review, scholarship and appreciation",
           "route": "/learn/literature/58",
-          "addedWords": 1019,
+          "addedWords": 1016,
           "readings": 4,
           "textStudySequence": true
         },
@@ -4035,7 +4035,7 @@
           "id": "59",
           "title": "Symbolism that earns its place: ‘The Whiteness of the Whale’ and the limits of the symbol",
           "route": "/learn/literature/59",
-          "addedWords": 839,
+          "addedWords": 838,
           "readings": 2,
           "textStudySequence": true
         },
@@ -4043,7 +4043,7 @@
           "id": "60",
           "title": "Capstone: defending an interpretation against its strongest objection",
           "route": "/learn/literature/60",
-          "addedWords": 832,
+          "addedWords": 829,
           "readings": 4,
           "textStudySequence": true
         },
@@ -4051,7 +4051,7 @@
           "id": "61",
           "title": "The work one word does: ‘charter’d’ and ‘mark’ in Blake’s ‘London’",
           "route": "/learn/literature/61",
-          "addedWords": 728,
+          "addedWords": 723,
           "readings": 5,
           "textStudySequence": true
         },
@@ -4059,7 +4059,7 @@
           "id": "62",
           "title": "The line against the sentence: enjambment and suspended syntax in Paradise Lost, Book I",
           "route": "/learn/literature/62",
-          "addedWords": 723,
+          "addedWords": 720,
           "readings": 4,
           "textStudySequence": true
         },
@@ -4067,7 +4067,7 @@
           "id": "63",
           "title": "The extended conceit as argument: Donne’s compasses and Johnson’s objection",
           "route": "/learn/literature/63",
-          "addedWords": 689,
+          "addedWords": 685,
           "readings": 3,
           "textStudySequence": true
         },
@@ -4075,7 +4075,7 @@
           "id": "64",
           "title": "Stress, ear and a poet’s own theory: Hopkins’s sprung rhythm in ‘God’s Grandeur’ and ‘The Windhover’",
           "route": "/learn/literature/64",
-          "addedWords": 686,
+          "addedWords": 684,
           "readings": 3,
           "textStudySequence": true
         },
@@ -4083,7 +4083,7 @@
           "id": "65",
           "title": "The whole poem as one claim: Keats’s ‘Ode on a Grecian Urn’ and the line that speaks",
           "route": "/learn/literature/65",
-          "addedWords": 667,
+          "addedWords": 661,
           "readings": 4,
           "textStudySequence": true
         },
@@ -4091,7 +4091,7 @@
           "id": "66",
           "title": "Grounds for comparison: two ‘Ozymandias’ sonnets and Shelley’s two texts",
           "route": "/learn/literature/66",
-          "addedWords": 585,
+          "addedWords": 582,
           "readings": 4,
           "textStudySequence": true
         },
@@ -4099,7 +4099,7 @@
           "id": "67",
           "title": "Making the adverse case: Peacock on poetry and Johnson on ‘Lycidas’",
           "route": "/learn/literature/67",
-          "addedWords": 613,
+          "addedWords": 608,
           "readings": 2,
           "textStudySequence": true
         },
@@ -4107,7 +4107,7 @@
           "id": "68",
           "title": "The reply that changes the terms: Shelley’s ‘A Defence of Poetry’",
           "route": "/learn/literature/68",
-          "addedWords": 584,
+          "addedWords": 582,
           "readings": 3,
           "textStudySequence": true
         },
@@ -4115,7 +4115,7 @@
           "id": "69",
           "title": "Arguing about method: Wordsworth’s Preface and Coleridge’s equivocation",
           "route": "/learn/literature/69",
-          "addedWords": 609,
+          "addedWords": 607,
           "readings": 2,
           "textStudySequence": true
         },
@@ -4123,7 +4123,7 @@
           "id": "70",
           "title": "Capstone: your own comparative case, with its strongest objection and a falsification test",
           "route": "/learn/literature/70",
-          "addedWords": 599,
+          "addedWords": 596,
           "readings": 3,
           "textStudySequence": true
         },
@@ -4779,7 +4779,7 @@
         },
         {
           "id": "23",
-          "title": "Center–surround fields encode contrast",
+          "title": "Center-surround fields encode contrast",
           "route": "/learn/neuroscience/23",
           "addedWords": 570,
           "readings": 2,
@@ -4925,7 +4925,7 @@
           "id": "41",
           "title": "Cortical maps and topographic organisation: what a map claim requires",
           "route": "/learn/neuroscience/41",
-          "addedWords": 730,
+          "addedWords": 728,
           "readings": 4,
           "textStudySequence": true
         },
@@ -7025,7 +7025,7 @@
           "id": "21",
           "title": "Inspiration, human authorship, and what a text asserts",
           "route": "/learn/theology/21",
-          "addedWords": 496,
+          "addedWords": 498,
           "readings": 2,
           "textStudySequence": true
         },
@@ -7033,7 +7033,7 @@
           "id": "22",
           "title": "Canon, Tradition, and the teaching office as distinct relations",
           "route": "/learn/theology/22",
-          "addedWords": 511,
+          "addedWords": 513,
           "readings": 2,
           "textStudySequence": true
         },
@@ -7049,7 +7049,7 @@
           "id": "24",
           "title": "Typology without erasing Israel or the literal sense",
           "route": "/learn/theology/24",
-          "addedWords": 514,
+          "addedWords": 516,
           "readings": 3,
           "textStudySequence": true
         },
@@ -7057,7 +7057,7 @@
           "id": "25",
           "title": "Doctrinal development and the burden of showing continuity",
           "route": "/learn/theology/25",
-          "addedWords": 510,
+          "addedWords": 512,
           "readings": 2,
           "textStudySequence": true
         },
@@ -7073,7 +7073,7 @@
           "id": "27",
           "title": "The Eucharist, memorial, and the divided Corinthian meal",
           "route": "/learn/theology/27",
-          "addedWords": 500,
+          "addedWords": 506,
           "readings": 2,
           "textStudySequence": true
         },
@@ -7105,7 +7105,7 @@
           "id": "31",
           "title": "Dogma, definitive teaching, and the response each claim asks for",
           "route": "/learn/theology/31",
-          "addedWords": 888,
+          "addedWords": 883,
           "readings": 4,
           "textStudySequence": true
         },
@@ -7113,7 +7113,7 @@
           "id": "32",
           "title": "Development of doctrine: tests, not slogans",
           "route": "/learn/theology/32",
-          "addedWords": 776,
+          "addedWords": 773,
           "readings": 4,
           "textStudySequence": true
         },
@@ -7129,7 +7129,7 @@
           "id": "34",
           "title": "Reading a Church document accurately: speaker, act, addressee, claim",
           "route": "/learn/theology/34",
-          "addedWords": 773,
+          "addedWords": 771,
           "readings": 4,
           "textStudySequence": true
         },
@@ -7137,7 +7137,7 @@
           "id": "35",
           "title": "Defined dogma in practice: the Immaculate Conception and the Assumption",
           "route": "/learn/theology/35",
-          "addedWords": 861,
+          "addedWords": 853,
           "readings": 4,
           "textStudySequence": true
         },
@@ -7145,7 +7145,7 @@
           "id": "36",
           "title": "Grace and justification: Trent, the Reformation, and the current state of the dispute",
           "route": "/learn/theology/36",
-          "addedWords": 883,
+          "addedWords": 880,
           "readings": 4,
           "textStudySequence": true
         },
@@ -7153,7 +7153,7 @@
           "id": "37",
           "title": "The sacraments of initiation: Baptism, Confirmation, and the Eucharist",
           "route": "/learn/theology/37",
-          "addedWords": 910,
+          "addedWords": 908,
           "readings": 4,
           "textStudySequence": true
         },
@@ -7169,7 +7169,7 @@
           "id": "39",
           "title": "Conscience and moral reasoning: judgment, formation, and the moral act",
           "route": "/learn/theology/39",
-          "addedWords": 904,
+          "addedWords": 897,
           "readings": 4,
           "textStudySequence": true
         },
@@ -7177,7 +7177,7 @@
           "id": "40",
           "title": "The communion of saints: Mary, the saints, and what devotion does and does not claim",
           "route": "/learn/theology/40",
-          "addedWords": 997,
+          "addedWords": 992,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7185,7 +7185,7 @@
           "id": "41",
           "title": "Prayer as grace and as battle: what the Church claims and what it does not",
           "route": "/learn/theology/41",
-          "addedWords": 1112,
+          "addedWords": 1110,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7193,7 +7193,7 @@
           "id": "42",
           "title": "The senses of Scripture, and how to detect a proof-text",
           "route": "/learn/theology/42",
-          "addedWords": 1123,
+          "addedWords": 1112,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7201,7 +7201,7 @@
           "id": "43",
           "title": "The liturgy as source and summit: what liturgical reform can and cannot change",
           "route": "/learn/theology/43",
-          "addedWords": 1087,
+          "addedWords": 1081,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7209,7 +7209,7 @@
           "id": "44",
           "title": "The Eucharist in doctrine and history: presence, sacrifice, and the disputes around them",
           "route": "/learn/theology/44",
-          "addedWords": 1098,
+          "addedWords": 1095,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7217,7 +7217,7 @@
           "id": "45",
           "title": "Catholic social teaching: four principles and the policy questions they do not settle",
           "route": "/learn/theology/45",
-          "addedWords": 1129,
+          "addedWords": 1128,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7225,7 +7225,7 @@
           "id": "46",
           "title": "Formed conscience and public dissent: what may be argued, and how",
           "route": "/learn/theology/46",
-          "addedWords": 1097,
+          "addedWords": 1094,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7233,7 +7233,7 @@
           "id": "47",
           "title": "Ecumenism: unity as communion, not absorption",
           "route": "/learn/theology/47",
-          "addedWords": 1146,
+          "addedWords": 1145,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7241,7 +7241,7 @@
           "id": "48",
           "title": "Interreligious dialogue: what it is, what it is not, and what remains open",
           "route": "/learn/theology/48",
-          "addedWords": 1150,
+          "addedWords": 1149,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7249,7 +7249,7 @@
           "id": "49",
           "title": "The problem of suffering: the range of legitimate Catholic responses",
           "route": "/learn/theology/49",
-          "addedWords": 1227,
+          "addedWords": 1223,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7257,7 +7257,7 @@
           "id": "50",
           "title": "Science, faith, and how to read a question the Church has not settled",
           "route": "/learn/theology/50",
-          "addedWords": 1334,
+          "addedWords": 1324,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7265,7 +7265,7 @@
           "id": "51",
           "title": "Work as vocation: why the Church treats ordinary labour as a calling",
           "route": "/learn/theology/51",
-          "addedWords": 1472,
+          "addedWords": 1467,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7273,7 +7273,7 @@
           "id": "52",
           "title": "Marriage as covenant: what the Church defines, what she argues, and what is disputed",
           "route": "/learn/theology/52",
-          "addedWords": 1425,
+          "addedWords": 1419,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7281,7 +7281,7 @@
           "id": "53",
           "title": "The theology of the body: catechesis, magisterium, and a reception in dispute",
           "route": "/learn/theology/53",
-          "addedWords": 1265,
+          "addedWords": 1266,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7289,7 +7289,7 @@
           "id": "54",
           "title": "Virginity, celibacy and the states of life: telling doctrine from discipline",
           "route": "/learn/theology/54",
-          "addedWords": 1332,
+          "addedWords": 1325,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7297,7 +7297,7 @@
           "id": "55",
           "title": "Creation care: the human vocation inside a created order that belongs to God",
           "route": "/learn/theology/55",
-          "addedWords": 1280,
+          "addedWords": 1282,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7305,7 +7305,7 @@
           "id": "56",
           "title": "Object, intention and circumstance: why consequences alone cannot settle a case",
           "route": "/learn/theology/56",
-          "addedWords": 1477,
+          "addedWords": 1476,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7313,7 +7313,7 @@
           "id": "57",
           "title": "Natural law: how the argument actually runs, and how it is actually attacked",
           "route": "/learn/theology/57",
-          "addedWords": 1530,
+          "addedWords": 1518,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7321,7 +7321,7 @@
           "id": "58",
           "title": "Virtue and habit: how character shapes what a person can see and do",
           "route": "/learn/theology/58",
-          "addedWords": 1433,
+          "addedWords": 1436,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7329,7 +7329,7 @@
           "id": "59",
           "title": "Medical ethics at the beginning and end of life: where doctrine stops and judgement begins",
           "route": "/learn/theology/59",
-          "addedWords": 1494,
+          "addedWords": 1491,
           "readings": 6,
           "textStudySequence": true
         },
@@ -7337,7 +7337,7 @@
           "id": "60",
           "title": "Capstone: weighing a contested prudential judgement, using migration policy as the case",
           "route": "/learn/theology/60",
-          "addedWords": 1584,
+          "addedWords": 1578,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7425,7 +7425,7 @@
           "id": "71",
           "title": "The Trinity: what Nicaea and Constantinople defined, and what the definition leaves open",
           "route": "/learn/theology/71",
-          "addedWords": 1426,
+          "addedWords": 1416,
           "readings": 6,
           "textStudySequence": true
         },
@@ -7433,7 +7433,7 @@
           "id": "72",
           "title": "Christology after Chalcedon: one person, two natures, two wills, and the unfinished question of Christ's human knowledge",
           "route": "/learn/theology/72",
-          "addedWords": 1335,
+          "addedWords": 1328,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7441,7 +7441,7 @@
           "id": "73",
           "title": "The atonement: what the Church defines about the cross, and which theories are permitted",
           "route": "/learn/theology/73",
-          "addedWords": 1454,
+          "addedWords": 1446,
           "readings": 6,
           "textStudySequence": true
         },
@@ -7449,7 +7449,7 @@
           "id": "74",
           "title": "Theological anthropology: the image of God, body and soul, evolution, and what original sin does and does not explain",
           "route": "/learn/theology/74",
-          "addedWords": 1486,
+          "addedWords": 1472,
           "readings": 6,
           "textStudySequence": true
         },
@@ -7457,7 +7457,7 @@
           "id": "75",
           "title": "Eschatology: heaven, hell, resurrection, and the questions the Church has deliberately left open",
           "route": "/learn/theology/75",
-          "addedWords": 1573,
+          "addedWords": 1561,
           "readings": 6,
           "textStudySequence": true
         },
@@ -7465,7 +7465,7 @@
           "id": "76",
           "title": "The creed as a source: reading Nicaea-Constantinople, the anathemas, and the filioque clause",
           "route": "/learn/theology/76",
-          "addedWords": 1399,
+          "addedWords": 1385,
           "readings": 6,
           "textStudySequence": true
         },
@@ -7473,7 +7473,7 @@
           "id": "77",
           "title": "The Fathers as sources: consensus, proof-texting, and what patristic testimony can and cannot settle",
           "route": "/learn/theology/77",
-          "addedWords": 1419,
+          "addedWords": 1410,
           "readings": 6,
           "textStudySequence": true
         },
@@ -7481,7 +7481,7 @@
           "id": "78",
           "title": "Canon law as a source: reading a canon, and telling doctrine from discipline",
           "route": "/learn/theology/78",
-          "addedWords": 1478,
+          "addedWords": 1464,
           "readings": 6,
           "textStudySequence": true
         },
@@ -7489,7 +7489,7 @@
           "id": "79",
           "title": "History as a source: the Galileo affair, the archive, and how to weigh a papal reassessment",
           "route": "/learn/theology/79",
-          "addedWords": 1560,
+          "addedWords": 1549,
           "readings": 5,
           "textStudySequence": true
         },
@@ -7497,7 +7497,7 @@
           "id": "80",
           "title": "War, peace and the modern magisterium: how to read a text that says the criteria are hard to invoke",
           "route": "/learn/theology/80",
-          "addedWords": 1622,
+          "addedWords": 1617,
           "readings": 6,
           "textStudySequence": true
         },
@@ -8195,7 +8195,7 @@
           "id": "32",
           "title": "Discounting: the rate is an assumption, not a fact",
           "route": "/learn/finance/32",
-          "addedWords": 721,
+          "addedWords": 718,
           "readings": 2,
           "textStudySequence": true
         },
@@ -8203,7 +8203,7 @@
           "id": "33",
           "title": "Inflation and purchasing power: nominal versus real figures",
           "route": "/learn/finance/33",
-          "addedWords": 756,
+          "addedWords": 752,
           "readings": 2,
           "textStudySequence": true
         },
@@ -8219,7 +8219,7 @@
           "id": "35",
           "title": "Diversification and correlation: what combining can and cannot remove",
           "route": "/learn/finance/35",
-          "addedWords": 721,
+          "addedWords": 720,
           "readings": 2,
           "textStudySequence": true
         },
@@ -8227,7 +8227,7 @@
           "id": "36",
           "title": "Read a fund's required disclosures: what a fact sheet leaves out",
           "route": "/learn/finance/36",
-          "addedWords": 770,
+          "addedWords": 769,
           "readings": 2,
           "textStudySequence": true
         },
@@ -8235,7 +8235,7 @@
           "id": "37",
           "title": "Fee disclosure: the arithmetic of a percentage point",
           "route": "/learn/finance/37",
-          "addedWords": 793,
+          "addedWords": 791,
           "readings": 2,
           "textStudySequence": true
         },
@@ -8243,7 +8243,7 @@
           "id": "38",
           "title": "Taxes and account types in general terms",
           "route": "/learn/finance/38",
-          "addedWords": 790,
+          "addedWords": 789,
           "readings": 2,
           "textStudySequence": true
         },
@@ -8251,7 +8251,7 @@
           "id": "39",
           "title": "Reading a balance sheet and a cash-flow statement",
           "route": "/learn/finance/39",
-          "addedWords": 766,
+          "addedWords": 764,
           "readings": 2,
           "textStudySequence": true
         },
@@ -8259,7 +8259,7 @@
           "id": "40",
           "title": "Debt payoff order and auditing a financial claim",
           "route": "/learn/finance/40",
-          "addedWords": 861,
+          "addedWords": 860,
           "readings": 3,
           "textStudySequence": true
         },
@@ -10300,7 +10300,7 @@
           "id": "29",
           "title": "Document a changing spot for assessment, not cosmetic removal",
           "route": "/learn/skincare/29",
-          "addedWords": 557,
+          "addedWords": 558,
           "readings": 1,
           "textStudySequence": true
         },
@@ -10316,7 +10316,7 @@
           "id": "31",
           "title": "The stratum corneum as a brick-and-mortar composite, and what the structure predicts",
           "route": "/learn/skincare/31",
-          "addedWords": 903,
+          "addedWords": 898,
           "readings": 3,
           "textStudySequence": true
         },
@@ -10324,7 +10324,7 @@
           "id": "32",
           "title": "Over-cleansing: how surfactants strip the lipid mortar, and why tightness is a warning",
           "route": "/learn/skincare/32",
-          "addedWords": 931,
+          "addedWords": 923,
           "readings": 3,
           "textStudySequence": true
         },
@@ -10332,7 +10332,7 @@
           "id": "33",
           "title": "Humectants: what water-binding actually means, and the ambient-humidity caveat",
           "route": "/learn/skincare/33",
-          "addedWords": 914,
+          "addedWords": 913,
           "readings": 3,
           "textStudySequence": true
         },
@@ -10340,7 +10340,7 @@
           "id": "34",
           "title": "Emollients and occlusives: filling gaps in the mortar versus forming a film",
           "route": "/learn/skincare/34",
-          "addedWords": 972,
+          "addedWords": 970,
           "readings": 3,
           "textStudySequence": true
         },
@@ -10348,7 +10348,7 @@
           "id": "35",
           "title": "Sensitisation, irritation, and patch testing: why a breached barrier admits allergens",
           "route": "/learn/skincare/35",
-          "addedWords": 1060,
+          "addedWords": 1058,
           "readings": 3,
           "textStudySequence": true
         },
@@ -10356,7 +10356,7 @@
           "id": "36",
           "title": "UVB and UVA: different wavelengths, different depths, different damage",
           "route": "/learn/skincare/36",
-          "addedWords": 979,
+          "addedWords": 975,
           "readings": 3,
           "textStudySequence": true
         },
@@ -10364,7 +10364,7 @@
           "id": "37",
           "title": "SPF, broad spectrum, and quantity: reading protective numbers and applying the tested dose",
           "route": "/learn/skincare/37",
-          "addedWords": 1155,
+          "addedWords": 1153,
           "readings": 4,
           "textStudySequence": true
         },
@@ -10372,7 +10372,7 @@
           "id": "38",
           "title": "Acne as a follicular process, and why drying it out backfires",
           "route": "/learn/skincare/38",
-          "addedWords": 1052,
+          "addedWords": 1049,
           "readings": 3,
           "textStudySequence": true
         },
@@ -10380,7 +10380,7 @@
           "id": "39",
           "title": "Hyperpigmentation: how melanin gets deposited, and why the marks are stubborn",
           "route": "/learn/skincare/39",
-          "addedWords": 1045,
+          "addedWords": 1043,
           "readings": 4,
           "textStudySequence": true
         },
@@ -10388,7 +10388,7 @@
           "id": "40",
           "title": "Retinoids: the irritation curve, titrating exposure, and reading a retinol claim sceptically",
           "route": "/learn/skincare/40",
-          "addedWords": 1189,
+          "addedWords": 1187,
           "readings": 4,
           "textStudySequence": true
         },
@@ -10444,7 +10444,7 @@
           "id": "47",
           "title": "Scalp and hair: the same barrier with different exposure, and why hair damage is mostly cumulative",
           "route": "/learn/skincare/47",
-          "addedWords": 1233,
+          "addedWords": 1232,
           "readings": 4,
           "textStudySequence": true
         },
@@ -10460,7 +10460,7 @@
           "id": "49",
           "title": "Sun protection for ordinary days: incidental exposure, missed surfaces, and habits that beat intensity",
           "route": "/learn/skincare/49",
-          "addedWords": 1351,
+          "addedWords": 1348,
           "readings": 3,
           "textStudySequence": true
         },
@@ -11681,7 +11681,7 @@
           "id": "71",
           "title": "Phenomenology as method: describing experience before assigning a category",
           "route": "/learn/psychiatry/71",
-          "addedWords": 1643,
+          "addedWords": 1635,
           "readings": 4,
           "textStudySequence": true
         },
@@ -11689,7 +11689,7 @@
           "id": "72",
           "title": "Self-disorder research: how a phenomenological concept becomes a measured one",
           "route": "/learn/psychiatry/72",
-          "addedWords": 1531,
+          "addedWords": 1525,
           "readings": 4,
           "textStudySequence": true
         },
@@ -11697,7 +11697,7 @@
           "id": "73",
           "title": "What a measurement scale claims: reliability, validity, invariance and meaningful change",
           "route": "/learn/psychiatry/73",
-          "addedWords": 1661,
+          "addedWords": 1651,
           "readings": 4,
           "textStudySequence": true
         },
@@ -11705,7 +11705,7 @@
           "id": "74",
           "title": "How a category changes: boundary revision, evidence and interests",
           "route": "/learn/psychiatry/74",
-          "addedWords": 1754,
+          "addedWords": 1744,
           "readings": 5,
           "textStudySequence": true
         },
@@ -11713,7 +11713,7 @@
           "id": "75",
           "title": "The replication problem in psychiatric and psychological research",
           "route": "/learn/psychiatry/75",
-          "addedWords": 1604,
+          "addedWords": 1590,
           "readings": 4,
           "textStudySequence": true
         },
@@ -11721,7 +11721,7 @@
           "id": "76",
           "title": "Average effects and the person in front of you: heterogeneity, subgroups and individual prediction",
           "route": "/learn/psychiatry/76",
-          "addedWords": 1619,
+          "addedWords": 1613,
           "readings": 3,
           "textStudySequence": true
         },
@@ -11729,7 +11729,7 @@
           "id": "77",
           "title": "The published record as a biased sample: reporting bias, meta-analysis and certainty",
           "route": "/learn/psychiatry/77",
-          "addedWords": 1805,
+          "addedWords": 1793,
           "readings": 5,
           "textStudySequence": true
         },
@@ -11737,7 +11737,7 @@
           "id": "78",
           "title": "What the control condition does: non-specific factors, expectancy and therapist effects",
           "route": "/learn/psychiatry/78",
-          "addedWords": 1873,
+          "addedWords": 1865,
           "readings": 4,
           "textStudySequence": true
         },
@@ -11745,15 +11745,15 @@
           "id": "79",
           "title": "Systems reasoning: how services and conditions shape outcomes",
           "route": "/learn/psychiatry/79",
-          "addedWords": 1918,
+          "addedWords": 1907,
           "readings": 5,
           "textStudySequence": true
         },
         {
           "id": "80",
-          "title": "Capstone: adjudicating a claim — provenance, comparison, measurement, delivery, system, unknown",
+          "title": "Capstone: adjudicating a claim, provenance, comparison, measurement, delivery, system, unknown",
           "route": "/learn/psychiatry/80",
-          "addedWords": 2080,
+          "addedWords": 2071,
           "readings": 4,
           "textStudySequence": true
         },
@@ -12517,7 +12517,7 @@
           "id": "03",
           "title": "Soundness",
           "route": "/learn/philosophy/03",
-          "addedWords": 276,
+          "addedWords": 278,
           "readings": 0,
           "textStudySequence": false
         },
@@ -13143,6 +13143,303 @@
         "/learn/philosophy/110"
       ],
       "extendedRoutes": []
+    },
+    {
+      "id": "calculus",
+      "title": "Calculus",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 4,
+      "remainingRequestedUnits": 96,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 2,
+      "supplementalSequences": 0,
+      "lessonCount": 20,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "Rates, limits and the definition of the derivative",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Average and instantaneous change, limits, continuity, and differentiating from first principles",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Rules of differentiation and where a curve turns",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "The power, product, quotient and chain rules, second derivatives, extrema, and antiderivatives",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/calculus/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/calculus/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/calculus/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/calculus/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/calculus/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/calculus/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "Functions as rules and their graphs",
+          "route": "/learn/calculus/01",
+          "addedWords": 666,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "02",
+          "title": "Slope and average rate of change",
+          "route": "/learn/calculus/02",
+          "addedWords": 664,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "03",
+          "title": "Secant lines approaching a tangent",
+          "route": "/learn/calculus/03",
+          "addedWords": 688,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "04",
+          "title": "Limits: what approaches what",
+          "route": "/learn/calculus/04",
+          "addedWords": 675,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "05",
+          "title": "One-sided limits and when a limit fails to exist",
+          "route": "/learn/calculus/05",
+          "addedWords": 693,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "06",
+          "title": "Continuity and what breaks it",
+          "route": "/learn/calculus/06",
+          "addedWords": 689,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "07",
+          "title": "The derivative as an instantaneous rate",
+          "route": "/learn/calculus/07",
+          "addedWords": 715,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "08",
+          "title": "Computing a derivative from the definition",
+          "route": "/learn/calculus/08",
+          "addedWords": 671,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "09",
+          "title": "Notation and units of a derivative",
+          "route": "/learn/calculus/09",
+          "addedWords": 687,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "10",
+          "title": "The tangent line and linear approximation",
+          "route": "/learn/calculus/10",
+          "addedWords": 692,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "11",
+          "title": "The power rule",
+          "route": "/learn/calculus/11",
+          "addedWords": 690,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "12",
+          "title": "Sums, constant multiples and polynomials",
+          "route": "/learn/calculus/12",
+          "addedWords": 623,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "13",
+          "title": "The product rule",
+          "route": "/learn/calculus/13",
+          "addedWords": 632,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "14",
+          "title": "The quotient rule",
+          "route": "/learn/calculus/14",
+          "addedWords": 614,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "15",
+          "title": "The chain rule",
+          "route": "/learn/calculus/15",
+          "addedWords": 707,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "16",
+          "title": "Higher derivatives and what they describe",
+          "route": "/learn/calculus/16",
+          "addedWords": 657,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "17",
+          "title": "Increasing, decreasing and critical points",
+          "route": "/learn/calculus/17",
+          "addedWords": 669,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "18",
+          "title": "Concavity and inflection points",
+          "route": "/learn/calculus/18",
+          "addedWords": 654,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "19",
+          "title": "Optimization: a worked process",
+          "route": "/learn/calculus/19",
+          "addedWords": 655,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "20",
+          "title": "Antiderivatives and the idea of accumulation",
+          "route": "/learn/calculus/20",
+          "addedWords": 677,
+          "readings": 0,
+          "textStudySequence": false
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/calculus/01",
+        "/learn/calculus/02",
+        "/learn/calculus/03",
+        "/learn/calculus/04",
+        "/learn/calculus/05",
+        "/learn/calculus/06",
+        "/learn/calculus/07",
+        "/learn/calculus/08",
+        "/learn/calculus/09",
+        "/learn/calculus/10",
+        "/learn/calculus/11",
+        "/learn/calculus/12",
+        "/learn/calculus/13",
+        "/learn/calculus/14",
+        "/learn/calculus/15",
+        "/learn/calculus/16",
+        "/learn/calculus/17",
+        "/learn/calculus/18",
+        "/learn/calculus/19",
+        "/learn/calculus/20"
+      ],
+      "extendedRoutes": []
     }
   ],
   "guideRoutes": [
@@ -13162,12 +13459,12 @@
   ],
   "media": {
     "scope": "All published modern lessons, extended lessons and book guides; excludes decorative brand/art. Legacy repeated scene art is retained but not counted as newly authored topic-specific instruction.",
-    "totalLearningEntries": 1140,
+    "totalLearningEntries": 1160,
     "originalTopicIllustrationsAdded": 4,
     "controllableAnimatedDiagramsAdded": 4,
-    "lessonsWithMetadataVerifiedVideo": 8,
-    "uniqueVerifiedVideoSources": 4,
-    "modernLessonsWithVideo": 3,
+    "lessonsWithMetadataVerifiedVideo": 9,
+    "uniqueVerifiedVideoSources": 5,
+    "modernLessonsWithVideo": 4,
     "missingNewTopicSpecificIllustration": [
       "/learn/russian/03",
       "/learn/russian/04",
@@ -14235,6 +14532,26 @@
       "/learn/philosophy/108",
       "/learn/philosophy/109",
       "/learn/philosophy/110",
+      "/learn/calculus/01",
+      "/learn/calculus/02",
+      "/learn/calculus/03",
+      "/learn/calculus/04",
+      "/learn/calculus/05",
+      "/learn/calculus/06",
+      "/learn/calculus/07",
+      "/learn/calculus/08",
+      "/learn/calculus/09",
+      "/learn/calculus/10",
+      "/learn/calculus/11",
+      "/learn/calculus/12",
+      "/learn/calculus/13",
+      "/learn/calculus/14",
+      "/learn/calculus/15",
+      "/learn/calculus/16",
+      "/learn/calculus/17",
+      "/learn/calculus/18",
+      "/learn/calculus/19",
+      "/learn/calculus/20",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -14957,7 +15274,6 @@
       "/learn/finance/28",
       "/learn/finance/29",
       "/learn/finance/30",
-      "/learn/finance/31",
       "/learn/finance/32",
       "/learn/finance/33",
       "/learn/finance/34",
@@ -15374,6 +15690,26 @@
       "/learn/philosophy/108",
       "/learn/philosophy/109",
       "/learn/philosophy/110",
+      "/learn/calculus/01",
+      "/learn/calculus/02",
+      "/learn/calculus/03",
+      "/learn/calculus/04",
+      "/learn/calculus/05",
+      "/learn/calculus/06",
+      "/learn/calculus/07",
+      "/learn/calculus/08",
+      "/learn/calculus/09",
+      "/learn/calculus/10",
+      "/learn/calculus/11",
+      "/learn/calculus/12",
+      "/learn/calculus/13",
+      "/learn/calculus/14",
+      "/learn/calculus/15",
+      "/learn/calculus/16",
+      "/learn/calculus/17",
+      "/learn/calculus/18",
+      "/learn/calculus/19",
+      "/learn/calculus/20",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -21947,8 +22283,8 @@
         "route": "/learn/finance/31",
         "newTopicIllustration": false,
         "newControllableAnimation": false,
-        "videoId": null,
-        "videoMetadataAndProviderEmbedVerified": false,
+        "videoId": "Rm6UdfRs3gw",
+        "videoMetadataAndProviderEmbedVerified": true,
         "captionsVerified": false,
         "playbackVerified": false
       },
@@ -26135,6 +26471,206 @@
       {
         "key": "philosophy/110",
         "route": "/learn/philosophy/110",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/01",
+        "route": "/learn/calculus/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/02",
+        "route": "/learn/calculus/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/03",
+        "route": "/learn/calculus/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/04",
+        "route": "/learn/calculus/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/05",
+        "route": "/learn/calculus/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/06",
+        "route": "/learn/calculus/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/07",
+        "route": "/learn/calculus/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/08",
+        "route": "/learn/calculus/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/09",
+        "route": "/learn/calculus/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/10",
+        "route": "/learn/calculus/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/11",
+        "route": "/learn/calculus/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/12",
+        "route": "/learn/calculus/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/13",
+        "route": "/learn/calculus/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/14",
+        "route": "/learn/calculus/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/15",
+        "route": "/learn/calculus/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/16",
+        "route": "/learn/calculus/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/17",
+        "route": "/learn/calculus/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/18",
+        "route": "/learn/calculus/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/19",
+        "route": "/learn/calculus/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "calculus/20",
+        "route": "/learn/calculus/20",
         "newTopicIllustration": false,
         "newControllableAnimation": false,
         "videoId": null,
