@@ -68,4 +68,21 @@ progress::-webkit-progress-bar{background:#270b21;border-radius:100px;}progress:
 
 .lesson-depth {border-color:#efb4d3;background:linear-gradient(135deg,#6a2149c7,#451431c7);}
 .lesson-depth strong {color:#ffe5f4;}
+/* Professor Citachka notes.
+   A teacher's asides, kept visually separate from the lesson prose so a reader can
+   tell what to study from what is worth knowing. Every colour pair is dark ink on a
+   pale chip or pale ink on the plum panel, so no card drops below readable contrast. */
+.professor-tips {border-color:#f0bcd8;background:linear-gradient(135deg,#5d1b3feb,#3a1129eb);}
+.professor-tips h2 {display:flex;align-items:center;gap:11px;}
+.professor-tips h2::before {content:"";width:13px;height:13px;flex:0 0 13px;border-radius:50%;background:#ff2e8d;box-shadow:0 0 0 4px #ff2e8d33;}
+.professor-tip-list {list-style:none;display:grid;gap:14px;margin:18px 0 0;padding:0;}
+.professor-tip {display:grid;grid-template-columns:auto minmax(0,1fr);gap:15px;align-items:start;padding:16px 19px;border:1px solid #97537a;border-radius:16px;background:#3a132ce6;}
+.professor-tip p {margin:0;color:#ffe3f2;line-height:1.62;}
+.professor-tip-kind {display:inline-block;padding:5px 11px;border-radius:999px;background:#ffb3d6;color:#3a0f26;font-size:13px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;}
+.professor-tip-fun .professor-tip-kind {background:#ffe3b8;color:#4a2a06;}
+.professor-tip-relevance .professor-tip-kind {background:#cfe0ff;color:#14294f;}
+.professor-tip-warning .professor-tip-kind {background:#ffc9c9;color:#4d1414;}
+/* Stack the chip above the note on narrow screens. The class is doubled so the
+   production minifier's reordering of media blocks cannot let the wide rule win. */
+@media(max-width:760px){.professor-tip.professor-tip{grid-template-columns:minmax(0,1fr);gap:9px;padding:15px 16px;}.professor-tip.professor-tip .professor-tip-kind{justify-self:start;}}
 .lesson-topbar .read-aloud-controls {display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-left:auto;}.read-aloud-controls button {min-height:46px;padding:8px 13px;border:1px solid #ffd6eb;border-radius:12px;background:#f3afd2;color:#46122f;font-size:16px;font-weight:900;cursor:pointer;}.read-aloud-controls button span{margin-right:5px;}.read-aloud-controls .audio-settings-toggle{background:#612044;color:#fff1fa;}.read-aloud-controls label{display:inline-flex;align-items:center;gap:7px;color:#fff1fa;font-size:15px;font-weight:800;}.read-aloud-controls select{min-height:42px;border:1px solid #ffd6eb;border-radius:10px;padding:5px 8px;background:#fff1fa;color:#46122f;font:inherit;}.read-aloud-controls p{width:100%;margin:2px 0 0;color:#ffd9eb;font-size:14px!important;line-height:1.4;}@media(max-width:760px){.lesson-topbar .read-aloud-controls{width:100%;justify-content:flex-start;margin:0;padding:0 0 12px;}.read-aloud-controls button{min-height:48px;}.read-aloud-controls label{width:100%;justify-content:space-between;}}
