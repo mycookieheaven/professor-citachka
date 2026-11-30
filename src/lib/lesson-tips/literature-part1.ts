@@ -11,643 +11,283 @@ export const subject = 'literature';
 
 export const tips: Record<string, ProfessorTip[]> = {
   '01': [
-    {
-      kind: 'key',
-      text: "Author and narrator are two different offices. Charlotte Brontë builds the voice; Jane Eyre speaks it. A narrated memory is evidence about Jane as a teller before it is evidence about anything else.",
-    },
-    {
-      kind: 'warning',
-      text: "Brontë speaking without mediation is the distractor, and it is the trap in miniature. It turns a crafted fictional voice into a biographical confession and makes every sentence a statement of the author's beliefs.",
-    },
-    {
-      kind: 'relevance',
-      text: "The distinction travels. A memoir, a signed column, a company apology and a witness statement all construct a speaker, and asking who is speaking, and to whom, is the first question worth putting to any of them.",
-    },
-    {
-      kind: 'fun',
-      text: "Jane Eyre reached readers in 1847 under the name Currer Bell, so even the name on the title page was a construction rather than the author speaking plainly to her public.",
-    },
+    {kind: 'key', text: "Two offices share the pronoun in a first-person novel. Charlotte Brontë constructs the voice; Jane Eyre speaks it. A narrated memory is therefore testimony from a positioned teller, limited to what she could see, hear or reconstruct afterwards, before it is evidence about anyone else in the book. Holding that order steady prevents a chapter of recollection from being read as transparent truth."},
+    {kind: 'key', text: "Narrative access is a formal fact you can name. Jane reports her own embarrassment and her own reasoning directly, but other people reach us as bodies, gestures and speech that she interpreted. When you write about Rochester's motives, state what Jane inferred and from which signs, rather than what the novel is said to know."},
+    {kind: 'warning', text: "Charlotte Brontë speaking without mediation is the distractor, and it costs you the fiction. If every sentence Jane utters counts as Brontë's own declaration, then a character's self-deception becomes the author's error and no crafted choice remains to analyse. The correction names the whole method: separate the writer from the voice inside the work."},
+    {kind: 'fun', text: "Jane Eyre appeared in 1847 under the name Currer Bell, one of three pseudonyms the Brontë sisters used. The title page therefore already staged a speaker who was not the author's legal name, which makes this lesson unusually easy to see: the book arrived with a constructed byline as well as a constructed narrator. Readers who admired the book could not know whose daughter they were reading, which is exactly the gap this lesson asks you to keep open."},
+    {kind: 'relevance', text: "The distinction travels far beyond fiction. A memoir, a signed newspaper column, a company apology and a witness statement all construct a speaker with a stake, an audience and limits on what that speaker could know. Asking who is speaking, to whom, and on what basis, is the first question to put to any account. Applied to your own essays, it is also a question about position: what are you writing from, and to whom, and what could you not possibly know from there?"},
   ],
   '02': [
-    {
-      kind: 'key',
-      text: "Observation names a detail you can point to: the curtain between Jane and the household. Inference says what it may mean: a refuge. Criticism is the visible bridge between the two, plus a limit on how far it reaches.",
-    },
-    {
-      kind: 'warning',
-      text: "The overreach here is the claim that Jane can never want companionship. One physical object cannot establish a permanent fact about a person, so say what the curtain supports and stop at that point.",
-    },
-    {
-      kind: 'relevance',
-      text: "Separating observation from inference is what a good report does in law, medicine or journalism. The detail is not the conclusion, and arguments fail when the two are presented as though they were one thing.",
-    },
+    {kind: 'key', text: "Observation is the sentence you can check by turning to a page; inference is the sentence you cannot. A working paragraph needs both, plus a visible joiner. The curtain between Jane and the household is an observation. Calling it a refuge is an inference. Explaining why a physical barrier could permit a refuge is the reasoning that earns credit."},
+    {kind: 'key', text: "In this scene the barrier is not scenery but an action. Jane draws the curtain and takes a book behind it, so the separation is something she makes rather than only something she suffers. That detail supports a claim about controlled distance and rules out the simpler claim that the room merely excludes her. Observations about action are stronger evidence than observations about furniture, because the novel is recording a choice."},
+    {kind: 'warning', text: "Jane can never want companionship is the distractor, and the word to notice is never. One object in one scene cannot establish a permanent fact about a person's desires, so the claim exceeds anything the curtain can show. When a draft feels thin, hunt for the universal quantifier first; scope is usually where the overreach hides."},
+    {kind: 'warning', text: "The opposite failure is inference with no observation attached. A paragraph announcing that the household is oppressive, or that the scene is charged with tension, and then quoting nothing, gives the reader no way to check it. Locate the wording before you evaluate it; interpretation that cannot be pointed at is not subtlety, it is an opinion."},
+    {kind: 'relevance', text: "The habit is general rather than literary. A laboratory report, a case note and a market summary all separate what was measured from what is thought to follow. Naming the datum, then naming the limit of what it supports, is the difference between a claim someone can test and a claim someone must simply accept. The test is whether another reader can reproduce your step from datum to conclusion without asking you what you meant."},
   ],
   '03': [
-    {
-      kind: 'key',
-      text: "Setting includes who may enter a room, not only what the room looks like. In Jane's childhood household the question is the rule of access, and that rule is where the description of an interior becomes a statement about power.",
-    },
-    {
-      kind: 'warning',
-      text: "Reading the room as decoration, or as nothing but the colour of its wallpaper, is the distractor this lesson targets. It leaves the exclusion unexamined and converts a social arrangement into interior style.",
-    },
-    {
-      kind: 'relevance',
-      text: "Access is still how institutions display their arrangements: who sits at the table, who waits outside, who is admitted at all. Treating space as a permission system works on a school or an office as readily as on a novel.",
-    },
+    {kind: 'key', text: "Setting is not only where a scene happens but what it permits. Rooms, property, doors and keys decide who may enter, who is served first and who is sent away, so description can carry the social argument of a whole chapter. Reading the room as background keeps you at the level of atmosphere; reading it as constraint shows why a character's options are so narrow."},
+    {kind: 'key', text: "Put the access question to the scene directly. Who holds the key, who is admitted, who is spoken to as an inferior while standing inside the same walls? A dependent child in a large house inhabits a map of permissions, and that map explains behaviour which otherwise looks merely timid, sulky or angry. A question about setting that never mentions access will describe the wall and miss the rule written on it."},
+    {kind: 'warning', text: "Only the colour of its wallpaper is the distractor, and it stands for a real habit: treating descriptive writing as decoration to be admired and then skipped. The consequence is that you lose the causal link between a physical arrangement and a character's limited choices, which is exactly what a question about exclusion asks you to demonstrate."},
+    {kind: 'key', text: "Exclusion is usually spatial before it is stated. Watch thresholds, corridors and separate stairs in a household scene, and note who crosses them and who is stopped. The correction in this lesson does the analytical work: spatial access connects description to power, and power explains why a character acts or submits where she does."},
+    {kind: 'relevance', text: "The same reading applies to institutions you know. A waiting room, an open-plan office, a school's staff corridor and an online account all distribute access, and the distribution is an argument about who belongs. Describing the arrangement is observation; explaining what the arrangement makes possible or impossible is the interpretation worth writing."},
   ],
   '04': [
-    {
-      kind: 'key',
-      text: "Character can be built from conduct rather than handed out in adjectives. Darcy's behaviour at the assembly establishes rudeness in that encounter, so the claim should be scaled to the evidence the encounter actually supplies.",
-    },
-    {
-      kind: 'warning',
-      text: "The trap is the phrase about an unchangeable character in every situation. A local observation does not license a permanent diagnosis, and the distractor earns its plausibility by sounding like a firm and finished judgement.",
-    },
-    {
-      kind: 'relevance',
-      text: "Judging from one encounter is ordinary, and ordinary is exactly why it needs watching. Interviews, first dates and trials all over-read a short sample, and naming the sample is what keeps a judgement revisable.",
-    },
+    {kind: 'key', text: "Characterisation arrives by two routes: description handed to you, and judgment you build from conduct. Novels with no narrator, and chapters that refuse to summarise, leave you the second route only. One action at one assembly supports a limited verdict about that encounter, and the limit is part of the accuracy of your claim."},
+    {kind: 'key', text: "Darcy behaves dismissively at the assembly, and Elizabeth has solid evidence of rudeness there. What she does not have is evidence about his reasons, his history or his conduct in other rooms. Separating the conduct she witnessed from the motives she supplied is the difference between an observation and a character indictment."},
+    {kind: 'warning', text: "An unchangeable character in every situation is the distractor. A local observation does not justify a permanent universal diagnosis, and the word every is the tell. If your paragraph about one dance could be pasted into an essay about any other scene, it has stopped describing this scene and started describing a type."},
+    {kind: 'warning', text: "Later revision does not erase the earlier evidence. If the novel subsequently shows Darcy generous, that generosity does not cancel the rudeness at the assembly; both stand as conduct under different conditions. Reading backwards and deciding the first scene was never really what it looked like replaces the reader's judgment with the ending's."},
+    {kind: 'relevance', text: "The discipline is useful outside books. A single filmed exchange, a bad meeting or a curt email is evidence about that occasion. Judging a colleague, a public figure or a classmate on one moment is the same scope error the distractor makes, and the repair is identical: widen the sample before you widen the verdict. The same repair works in the classroom, where a judgment about a classmate's ability on one bad day is rarely a judgment about their ability."},
   ],
   '05': [
-    {
-      kind: 'key',
-      text: "Irony is a gap between what a sentence says and what its context lets it mean. Austen's opening sounds like a universal law about rich men, and Mrs Bennet's hopes show a family interest dressed in the costume of that law.",
-    },
-    {
-      kind: 'warning',
-      text: "Anything faintly amusing is not thereby ironic. The test is whether a literal reading becomes inadequate in context, which is why the distractor fails: nobody claims wealthy men are scientifically shown to want wives.",
-    },
-    {
-      kind: 'relevance',
-      text: "Advertising, political speech and household politeness all run on this gap. Naming the context that makes a literal reading inadequate protects you from taking a claim at its word when the surrounding situation withdraws it.",
-    },
+    {kind: 'key', text: "Irony is a gap between what a sentence says and what a context lets it mean. The gap is not in the words alone, so labelling a line ironic because it is amusing gets you nothing. Identify the context that makes a literal reading fail, then show how the failure arises, and you have an argument rather than a taste. A literal reading and an ironic one are rival explanations, so prefer the one that accounts for more of the surrounding paragraphs."},
+    {kind: 'key', text: "Austen's opening sentence proposes a universal rule about wealthy men and marriage. Mrs Bennet's hopes then supply the interests that make the rule useful to a family with daughters to place. The generalization is undercut by the very conversation that follows it, so the irony is that a local interest has dressed itself as a law of human nature."},
+    {kind: 'warning', text: "Every wealthy man is scientifically shown to want marriage is the distractor, and it fails because it accepts the sentence's own register. A reader who takes the axiomatic phrasing as the narrator's settled doctrine has missed that the next paragraph puts a mother's calculation in place of a cosmic truth. Literal reading is the error this item tests."},
+    {kind: 'key', text: "Ask who could be speaking. The famous sentence is fluent in the language of the marriage market, which is to say it sounds like the world it describes rather than like a commentator standing above it. That doubleness is what makes the irony structural rather than a single joke, and it recurs whenever the novel lets a social formula speak in its own voice."},
+    {kind: 'relevance', text: "Irony is a daily risk as well as a literary device. A compliment that means the opposite, a headline that reports a claim it does not hold, and an apology that blames the reader all depend on a context their wording suppresses. Miss the gap and you attribute to the writer a belief the sentence was quietly mocking. In each case the sentence is true on its surface and false in its point, which is why quoting it later without its context misleads."},
   ],
   '06': [
-    {
-      kind: 'key',
-      text: "Story chronology is when events happened; narrative order is when they are told. Nick narrates Gatsby's story afterwards, so his delays and confessions form a second layer to chart rather than a neutral transcript.",
-    },
-    {
-      kind: 'warning',
-      text: "The error to avoid is assuming a narrator met events in the order he reports them. A retrospective teller can withhold, reorder and reinterpret the past, and the plot stops explaining the book once you forget that.",
-    },
-    {
-      kind: 'relevance',
-      text: "Any account written later, an incident report filed next week or a case study assembled after the outcome is known, has this double structure. Two timelines stop the order of learning from being mistaken for the order of events.",
-    },
+    {kind: 'key', text: "Keep two timelines: the order in which events happened, and the order in which the telling releases them. Story chronology is a reconstruction you build from evidence; narrative order is what the text actually does. Comparing them shows what a narrator gains by delaying, repeating or reversing information. You have to build the chronology yourself, because no novel hands you an uncontaminated sequence of events."},
+    {kind: 'key', text: "Nick tells Gatsby's story after the events, so every early chapter is a selection made by someone who already knows the ending. A timeline drawn separately from his revelations lets you see which facts arrive late and which impressions he plants early. What looks like atmosphere is often a decision about when you were allowed to know something."},
+    {kind: 'warning', text: "Assuming the narrator experienced everything in telling order is the distractor, and it quietly ruins analysis of any retrospective book. A narrator who knows the ending can arrange ignorance, foreshadow, withhold a name or let you misjudge a character on purpose. Confusing his knowledge with his sequence turns design into accident."},
+    {kind: 'key', text: "Retrospection also shapes moral judgment. If you learn of a death before you learn of a selfish act, you weigh the act differently than if the order were reversed. Working out the order of disclosure explains reactions that seem disproportionate, because the reader has been supplied with a verdict before the evidence that would complicate it."},
+    {kind: 'relevance', text: "The distinction is not confined to novels. A news report, a case file and a family anecdote all reorder events, and the order carries an argument. Reconstructing what happened and then comparing it with how it was told is one of the most portable analytical moves you can learn, and it requires no theory, only patience."},
   ],
   '07': [
-    {
-      kind: 'key',
-      text: "An image is one sensory moment; a motif is that moment returning in related circumstances. A door in a single scene is scenery, while thresholds recurring at moments of exclusion become evidence for a pattern of restricted belonging.",
-    },
-    {
-      kind: 'warning',
-      text: "Assigning a single object a universal meaning is the commonest fault in motif work. Recurrence and its changing circumstances supply the evidence, and without them the claim rests on a symbol dictionary rather than on this text.",
-    },
-    {
-      kind: 'relevance',
-      text: "Tracking recurrence is how you read anything long: a season of television, a person's habits, a company's annual reports. Noting when a repeated element changes its surroundings separates a real pattern from a coincidence.",
-    },
+    {kind: 'key', text: "An image works on the senses; a motif works by returning. One door in one corridor is furniture. A repeated threshold at moments of exclusion is a pattern, and a pattern is evidence. The moment you can show recurrence in related circumstances you have something to argue from, and the argument can be tested. One appearance gives you an atmosphere; three appearances in comparable circumstances give you an argument."},
+    {kind: 'key', text: "Track each return of the image and record what changes around it. Same object, different pressure, is the interesting case: a doorway that is open in a scene of welcome and shut in a scene of dismissal tells you more than either appearance alone. Repetition supplies the pattern; variation supplies the meaning. Record the page for each return, so that a reader can see the pattern rather than take your word for it."},
+    {kind: 'warning', text: "A single object assigned a universal meaning is the distractor, and it is the most common way symbolism goes wrong. Importing a fixed dictionary, so that a door always means opportunity or water always means rebirth, lets you write a paragraph without reading the passage. The corrected method asks for repetitions and their circumstances before any generalization."},
+    {kind: 'warning', text: "There is a matching error on the sceptical side: noticing a word twice and declaring a motif. Coincidence needs a test. Ask whether the recurrences fall in comparable situations, whether the narration draws attention to them, and whether your reading explains details that a plain reading leaves unexplained. If not, you have found a repetition, not a pattern."},
+    {kind: 'relevance', text: "Pattern recognition of this kind is what most analytical work consists of. A repeated phrase in an argument, a recurring defect in a dataset, a habit that appears whenever a team is under pressure: in each case the first observation is cheap and the judgment depends on recording the conditions of each return before drawing a conclusion."},
   ],
   '08': [
-    {
-      kind: 'key',
-      text: "A metaphor is read by asking which features transfer. With the city is a furnace, heat, pressure or labour may carry across, and the reading should name which of them the surrounding language actually supports.",
-    },
-    {
-      kind: 'warning',
-      text: "Treating every property of a real furnace as transferable produces nonsense, since the line never claims that buildings burn fuel like an oven. Asking where the comparison breaks down is part of interpreting it.",
-    },
-    {
-      kind: 'relevance',
-      text: "Metaphors are how science and policy are explained to non-specialists, and the features they carry across decide what an audience will believe. Asking what a comparison leaves out is a practical skill, not an ornament.",
-    },
+    {kind: 'key', text: "A metaphor describes one thing through another and is not normally a claim that the two are identical. Your job is to decide which features transfer and which stay behind. In the invented line about the city as a furnace, heat, pressure or punishing labour may cross over; the metal casing and the fuel bill do not. State the transfer explicitly, and the interpretation becomes a claim about this sentence rather than about metaphor in general."},
+    {kind: 'key', text: "The surrounding language selects the features. A furnace mentioned beside crowds, summer and tempers imports one set of qualities; the same furnace beside factories, quotas and exhaustion imports another. So interpretation is not a free choice among the properties of ovens, it is a reading constrained by what else the passage is doing."},
+    {kind: 'warning', text: "Assuming every feature of a real furnace transfers is the distractor. Read literally, the line would require buildings to burn fuel behind iron doors, which is not what a sentence about a city claims. Metaphorical comparison is selective by design, so an interpretation that insists on total transfer manufactures absurdity and then blames the text for it."},
+    {kind: 'fun', text: "This example sentence about a furnace was written for the lesson rather than quoted from a published poem, which is a point worth noticing in itself. An invented illustration can show you how a comparison works, but it cannot be attributed to an author's intentions or dated to a movement. Check whether your quotation exists before you build a claim on it."},
+    {kind: 'relevance', text: "Metaphors do real work outside literature. Epidemiologists speak of waves, economists of bubbles and engineers of bottlenecks, and each comparison quietly decides what counts as a problem and what counts as a cure. Naming the transferred feature and the residue is the same skill, applied where the stakes are practical."},
   ],
   '09': [
-    {
-      kind: 'key',
-      text: "A topic names an area, ambition. A theme states a defensible proposition about it: ambition without responsibility can damage dependents. Only the second can be argued for or tested against what Victor actually does.",
-    },
-    {
-      kind: 'warning',
-      text: "One word is not a thesis. If your sentence could serve as a heading in a table of contents, you have named a topic, and the Frankenstein version of that error leaves you with nothing to examine in the novel.",
-    },
-    {
-      kind: 'relevance',
-      text: "This difference shows up wherever a claim has to be defended. A subject heading is not an argument, and a report that only names its subject has not yet said anything that could be shown right or wrong.",
-    },
+    {kind: 'key', text: "A topic names an area; a theme states a proposition about that area which the work can be shown to develop. Ambition is a topic. Ambition without responsibility damages dependents is a theme, because it makes a claim you can test against scenes, and because it can be wrong or partly wrong about the book. The proposition also tells your reader what kind of evidence you will be offering, which is scenes and patterns of conduct."},
+    {kind: 'key', text: "For Frankenstein the test is concrete. Victor acquires knowledge and then leaves the creature without guidance, withholds an explanation when he could give one, and destroys the companion he has promised. The theme earns its place by explaining those linked choices; a paraphrase that stops at loneliness and creation has described the furniture instead."},
+    {kind: 'warning', text: "Answering with the single word ambition is the distractor, and it is a definitional error rather than a small one. A one-word subject names a topic but makes no argument, so it cannot be supported, qualified or contradicted. If your sentence cannot be disagreed with, it is not yet a thematic claim, whatever vocabulary it borrows."},
+    {kind: 'warning', text: "A theme that explains everything predicts nothing. If every event in the novel illustrates ambition without responsibility, watch for passages where ambition produces something valuable or where harm comes from neglect by someone other than the ambitious figure. A defensible theme explains the pattern and admits the exceptions, and the exceptions often sharpen the claim."},
+    {kind: 'relevance', text: "One useful consequence: theme statements behave like theses in any discipline. They need scope, evidence and a rival account. Writing that the novel explores ambition is like writing that a study explores sleep, which tells a reader nothing about what was found. Precision about the proposition is what makes the reading arguable and therefore worth reading."},
   ],
   '10': [
-    {
-      kind: 'key',
-      text: "An analytical paragraph joins a precise claim, a located detail and the reasoning between them. The curtain and the book are the detail; the sentence explaining why a physical boundary permits attention she controls is the reasoning.",
-    },
-    {
-      kind: 'warning',
-      text: "Adding events will not repair a paragraph that retells instead of argues. More summary cannot replace the reasoning between evidence and interpretation, and a longer plot account only postpones the missing step.",
-    },
-    {
-      kind: 'relevance',
-      text: "Lab reports, policy briefs and case notes use the same paragraph shape. A recommendation without a stated warrant gets rejected, however accurate the facts supporting it happen to be.",
-    },
+    {kind: 'key', text: "An analytical paragraph has three moving parts: a precise claim, a located detail and reasoning that links them. The example in this lesson shows the shape at full compression. The claim is that Jane creates a private refuge, the detail is the curtain and book in chapter one, and the reasoning explains how a physical boundary permits attention she controls."},
+    {kind: 'key', text: "Location is part of the evidence, not decoration. Chapter one, the curtain and the book, tell a reader where to look and allow disagreement to be exact. A detail described only as when Jane is reading cannot be checked by anyone, so a paragraph built on it cannot be corrected, which also means it cannot be trusted. Your reader should be able to open the scene at the line you cite and find the words without hunting through a chapter."},
+    {kind: 'warning', text: "More plot events is the distractor, and it is the instinct of every writer who feels a paragraph is too short. A larger number of events adds context but never supplies the missing explanation of why a choice of language matters. Summary answers what happened; analysis answers why this telling of it does the work it does."},
+    {kind: 'warning', text: "A paragraph that only retells events reads fluently and teaches nothing, which is why it survives to the final draft. Its tell is the absence of any sentence beginning with a consequence, such as because, so that or which means. Read your own paragraph and mark every sentence that would survive being deleted: those are usually the summary ones."},
+    {kind: 'relevance', text: "The structure transfers directly. A laboratory write-up, a financial memo and a legal brief all need claim, located evidence and the reasoning in between, and all fail in the same way when the middle is skipped. Learning to see the three parts as separable is what makes a paragraph revisable, because you can repair one part without rewriting the rest."},
   ],
   '11': [
-    {
-      kind: 'key',
-      text: "A frame places one account inside another, and each layer has its own speaker, audience and means of transmission. Walton writing to his sister carries Victor's story, and Victor carries the creature's, so every sentence arrives at a known depth.",
-    },
-    {
-      kind: 'warning',
-      text: "Mediation is not the same as dishonesty. The distractor offers an entirely unfiltered recording, which framed narrative never supplies; the useful question is what a reporting layer selects, not whether it lies.",
-    },
-    {
-      kind: 'relevance',
-      text: "News reaches you through wire copy, an editor and a platform, and that chain of custody explains what has been trimmed. Naming the reporting layer, rather than stopping at the final text, is the habit to keep.",
-    },
+    {kind: 'key', text: "A frame places one account inside another, and every layer has its own speaker, audience and conditions of transmission. Reading framed fiction means counting the layers and asking what each one could have known. The inner story does not arrive raw; it arrives because someone chose to tell it to somebody in particular."},
+    {kind: 'key', text: "In Frankenstein the outer layer is Walton writing letters to his sister, and Victor's history reaches us inside them. Ask how Walton's own ambitions affect what he finds compelling and which parts of the account he chooses to set down. Later the creature speaks too, but his voice still travels through two reports before it reaches a reader."},
+    {kind: 'warning', text: "An entirely unfiltered recording is the distractor. Mediation is not proof of dishonesty, and no frame in this novel announces a lie. The point of identifying the layer is to fix the conditions of the evidence: a letter has an addressee, a purpose and a writer with hopes, and those conditions shape what is included. A filter with opinions is still usable evidence, provided you say what the filter was likely to leave out."},
+    {kind: 'relevance', text: "Quotation works the same way in your own writing. When you cite a paper that cites a study, you are reading a report of a report, and the strengths of the outer summary are not the strengths of the inner evidence. Naming the layer you actually consulted, rather than the one at the centre, is basic scholarly honesty. The same caution applies to summary sections, press releases about research and reviews of books nobody has time to read."},
+    {kind: 'warning', text: "Forgetting the layers produces a specific distortion: a character's account of himself is read as the novel's verdict. Victor's narrative is a defence as well as a history, and it is offered to a listener he wants to warn. Track who is being persuaded at each layer, because persuasion is part of why a story is told in that form."},
   ],
   '12': [
-    {
-      kind: 'key',
-      text: "Reliability asks what a narrator can know, remember and interpret, not whether the narrator is good. Nick repeats party rumours about Gatsby, which establishes that those claims circulated, not that each allegation is true.",
-    },
-    {
-      kind: 'warning',
-      text: "Biased does not mean false in every sentence, and repeating a rumour does not turn it into fact. Use reported confidence as evidence of an atmosphere and look for independent support before treating a claim as biography.",
-    },
-    {
-      kind: 'relevance',
-      text: "Most of what anyone knows about a public figure arrives as hearsay with a confident tone attached. Sorting circulating claims from verified ones is the operation this lesson performs on Nick's party gossip.",
-    },
+    {kind: 'key', text: "Reliability is a question about what a speaker can know, remember and interpret, not a verdict on the speaker's morals. The useful version of the question is always specific: could this narrator have witnessed this, does he have reason to shade it, and would anyone in his position have known what he asserts? Notice that the question can be answered without ever deciding whether the narrator is a good or a bad person."},
+    {kind: 'key', text: "Nick reports party rumours about Gatsby, and those rumours document what guests were saying. They establish a social atmosphere and a circulating claim, not the truth of each allegation. His source matters at the level of the sentence, so the fix is to say what the rumour is evidence of, rather than to add or drop it. Watch also for the moment Nick reports what he has merely heard, because that is where an atmosphere is being documented rather than a fact."},
+    {kind: 'warning', text: "As verified biography because Nick repeats it is the distractor. Reported confidence does not convert hearsay into fact, and a narrator who says people believed something is telling you about the people. The correction is compact and worth memorising: an allegation repeated is evidence of the repetition before it is evidence of the thing alleged."},
+    {kind: 'warning', text: "The equal and opposite error is dismissing everything a flawed narrator says. A biased witness can still be accurate about a date, a face or a sequence, and a snob can report a room correctly. Reliability is distributed across sentences, so a paragraph claiming the narrator is unreliable needs to say which claims survive and why."},
+    {kind: 'relevance', text: "This is the skill that keeps you from being fooled outside books. A leaked memo, an anonymous source and a confident summary slide all arrive with a reliability question attached. Asking who could know, on what basis, and what else would have to be true, is more useful than deciding whether the source feels trustworthy."},
   ],
   '13': [
-    {
-      kind: 'key',
-      text: "Free indirect discourse carries a character's idiom inside third-person narration without a reporting clause. In the invented example, the exclamation about an intolerable man may belong to the woman who shut the letter rather than to a neutral narrator.",
-    },
-    {
-      kind: 'warning',
-      text: "The distractor misreads technique as biography, asking whether the author personally dislikes every man. A device inside narration does not establish an author's private view, and attribution in this technique is often left open on purpose.",
-    },
-    {
-      kind: 'relevance',
-      text: "Reportage and fiction both blend voices this way so that information sounds like a mind. Spotting whose evaluative words sit in a sentence tells you whether you are reading a description or an opinion wearing one.",
-    },
+    {kind: 'key', text: "Free indirect discourse blends third-person narration with a character's idiom, vocabulary and evaluations, without quotation marks or a reporting clause. Nothing announces the shift, which is the point. The sentence looks like ordinary narration and sounds like a particular mind, and the reader must work out whose judgment is in it."},
+    {kind: 'key', text: "In the invented example, she shuts the letter and the narration exclaims that he is an intolerable man. The third-person frame stays intact while the exclamation carries an evaluation that may be hers rather than the narrator's. Attribution remains productively ambiguous, and that ambiguity is often the effect the passage is built to produce."},
+    {kind: 'warning', text: "Whether the author personally dislikes every man is the distractor, and it commits the biographical error twice over. A technique inside narration does not establish an author's private opinion, and a character's exasperation is not evidence of the writer's. Keep the question inside the text, where it can be answered with words on the page."},
+    {kind: 'warning', text: "A second trap is forcing a resolution. Insisting that every blended sentence must be either narrator or character loses what the technique does, since the blend is where the irony lives. Record the features that support each attribution, then state which one your argument needs and what your reading would lose if the other were true."},
+    {kind: 'relevance', text: "The same blending is common in journalism and in everyday talk, where a report of what people are saying slides into an evaluation nobody has attributed. Noticing that slide is a defence against being persuaded by a voice you cannot locate, and it is the same question the literary case trains you to ask. Ask who benefits from the blur, and you have a question about rhetoric rather than about the author's character."},
   ],
   '14': [
-    {
-      kind: 'key',
-      text: "A symbol gathers associations as it recurs, and a strong reading revises its claim when the image changes. Gatsby reaching toward the distant green light supports elusive desire through distance and gesture before any colour code is needed.",
-    },
-    {
-      kind: 'warning',
-      text: "Begin with action and spatial detail, not with a dictionary. A universal rule that green always means money is the distractor here, and importing it early makes the later scenes of the novel hard to notice properly.",
-    },
-    {
-      kind: 'relevance',
-      text: "Brands and campaigns assemble meaning the same way, by repetition in shifting contexts. Reading a logo or a slogan as a fixed code misses how its sense is built across uses, exactly as the green light resists a single key.",
-    },
+    {kind: 'key', text: "An image becomes a symbol by gathering associations across scenes. That means the reading is a cumulative achievement, not a decode performed once. Gatsby reaches toward a distant green light, and the gesture together with the distance supports a claim about elusive desire before any colour vocabulary enters the argument."},
+    {kind: 'key', text: "A strong symbolic reading revises itself when the image changes. If later scenes attach the light, or the reaching, to different feelings and different people, the claim has to be updated rather than repeated. Forcing every appearance into the same code is how a motif becomes a template, and a template stops noticing the passage in front of it."},
+    {kind: 'warning', text: "A universal rule that green always means money is the distractor, and it inverts the method. Begin with action and spatial detail, which the text supplies, and only then ask what associations have accumulated. A colour dictionary imported from outside cannot tell you what this reach, at this distance, in this chapter, is doing."},
+    {kind: 'warning', text: "There is also a risk of over-building. Two linked appearances support a promising reading; a paragraph that chains six moments by association may be demonstrating the critic's ingenuity rather than the novel's design. Test each link by asking whether the connection is visible in the shared language or merely available in the reader's memory."},
+    {kind: 'relevance', text: "Symbolic claims become arguable when you can state what would count against them. If the light means unattainable desire, then a scene where the desire is plainly attained and the light still blazes should complicate the reading. Formulating that condition is the same discipline as designing a check before you run the experiment."},
   ],
   '15': [
-    {
-      kind: 'key',
-      text: "Revisions change wording, emphasis and implied causality, so an argument resting on a disputed phrase has to name its edition. The 1818 and 1831 Frankenstein texts are not word for word identical, and a claim about fate must say which passage it read.",
-    },
-    {
-      kind: 'warning',
-      text: "An audiobook timestamp is not a citation, because timings shift with the performer. Pair the edition with a passage location, since those two identifiers survive reprints, different narrators and different page layouts.",
-    },
-    {
-      kind: 'relevance',
-      text: "Contract drafts, software versions and amended statutes raise the same issue. A quotation without a version cannot be checked, and many disagreements about what a text says are disagreements about which text is being read.",
-    },
+    {kind: 'key', text: "Revisions change wording, emphasis and implied causality, so an argument that rests on exact language needs to name the edition it quotes. Locate the passage and the version before comparing your reading with someone else's. Without both, a disagreement about words may be a disagreement about which book each reader opened."},
+    {kind: 'key', text: "Frankenstein is the standard case. The 1818 and 1831 texts are not word for word identical, so a claim about fate or about Victor's responsibility should say which printing it uses and where the passage falls. Two readers quoting honestly can still be quoting different sentences and concluding differently from the same novel."},
+    {kind: 'warning', text: "Only an audiobook timestamp is the distractor, and it fails for a plain reason: timestamps vary with the performance, the narrator's pace and the device settings. Edition and passage location identify textual evidence; a time code identifies a recording of somebody's reading of it. Confusing the two makes your citation unverifiable."},
+    {kind: 'relevance', text: "Version control is not a literary peculiarity. Software releases, policy documents, contracts and app terms all change between versions, and quoting the wrong one can be a serious error. The habit this lesson builds, of recording which version you used, is the same habit that keeps a citation honest in any field. A quotation that cannot be traced to a version is a quotation that cannot be checked, however familiar it sounds."},
+    {kind: 'key', text: "There is a subtler consequence for interpretation. If a revised edition makes a character's agency stronger or weaker, then claims about the novel's attitude to responsibility may shift with the text as well. That is not relativism; it is a reason to say which text you mean, so that your claim is precise enough to be tested."},
   ],
   '16': [
-    {
-      kind: 'key',
-      text: "Historical context explains the pressures on a decision without excusing its harm or dictating one reading. Inheritance restrictions help explain the Bennet family's anxiety, and the explanation leaves their choices still open to judgement.",
-    },
-    {
-      kind: 'warning',
-      text: "Proving that all choices were unavoidable is context abused. Constraints shape what was available without erasing agency, and a reading that converts explanation into inevitability has quietly stopped analysing the novel.",
-    },
-    {
-      kind: 'relevance',
-      text: "Economic and legal conditions still set the terms of apparently private choices about housing, care and work. Using context to explain a pattern while refusing to excuse it is the ordinary standard in social history.",
-    },
+    {kind: 'key', text: "Historical context explains the pressures under which choices were made and the meanings available to the people making them. It does not excuse harm, and it does not determine a single interpretation. The method moves back and forth between the constraint and the particular wording, so that neither one is allowed to swallow the other."},
+    {kind: 'key', text: "Inheritance restrictions help explain the Bennet family's anxiety, because property settled away from the daughters leaves them dependent on marriage. That fact illuminates Mrs Bennet's urgency and Charlotte's decision. It does not require a reader to endorse restrictive gender roles, and it does not reduce every character to an economic calculation."},
+    {kind: 'warning', text: "Proving that all choices were unavoidable is the distractor. Context constrains a choice without erasing it, and a novel full of people who could do nothing differently would have no drama. The correction is the sentence to keep: context constrains choices but does not erase agency or complexity, which is why characters can still be criticised."},
+    {kind: 'warning', text: "The opposite failure is ahistorical moralising, where characters are scolded for not holding views that their world did not supply. That move feels principled and explains very little. Ask instead what options the situation made available, then judge what the character did with the options actually present, which is a smaller and more defensible question."},
+    {kind: 'relevance', text: "Context as pressure rather than verdict is a widely useful frame. Reading a policy, a court judgment or a corporate decision in its conditions of constraint lets you criticise it precisely, because you can distinguish what was structurally difficult from what was simply chosen. That distinction is what makes criticism credible rather than merely loud."},
   ],
   '17': [
-    {
-      kind: 'key',
-      text: "A counterreading is a plausible rival account of the same evidence, and it must be stated in its strongest form. The parties can suggest enjoyment as well as longing, so contrast the public spectacle with the solitary reaching rather than denying what guests feel.",
-    },
-    {
-      kind: 'warning',
-      text: "Ignoring an alternative because it threatens the thesis is the distractor, and it usually means the thesis is doing too little work. Test the rival against the same details and qualify the claim; precision is what survives the comparison.",
-    },
-    {
-      kind: 'relevance',
-      text: "A good decision memo has this structure. Naming the strongest objection and answering it is what separates an argument from an advertisement for a conclusion you had already reached before reading.",
-    },
+    {kind: 'key', text: "A counterreading is a plausible competing account of the same evidence, not a weak objection you can dispatch in a sentence. Its function is to test the scope of your claim. If a rival explanation accounts for a detail more economically than yours, the honest response is to revise rather than to restate more loudly. A rival that explains more of the text than your thesis does is not a threat to the essay; it is the essay's next draft."},
+    {kind: 'key', text: "The worked case is Gatsby's parties. They can suggest longing, and they can equally suggest enjoyment: guests are dancing, eating, listening to music, having a good evening. Contrasting the public spectacle with the solitary reaching does not require denying anyone's pleasure, and the contrast is stronger when it grants the pleasure first."},
+    {kind: 'key', text: "Address the strongest version. A counterreading aimed at a claim nobody made is worse than no counterreading, because it looks like fairness while adding nothing. State the rival in its most defensible form, using the same details your own argument uses, and then say exactly which detail it explains worse. Useful practice: write the rival in two sentences before you write your reply, and check that the two sentences would convince a reader who disagreed with you."},
+    {kind: 'warning', text: "Ignoring an alternative because it threatens the thesis is the distractor, and it produces essays that collapse at the first question. A thesis that cannot survive contact with a serious alternative was never a reading of the book; it was a preference. Precision grows from the encounter, and a qualified claim is usually more interesting than an absolute one."},
+    {kind: 'relevance', text: "This is how disagreements are conducted well anywhere. Naming the best case against your position, and the condition under which you would change your mind, is what distinguishes a considered judgment from a defended one. The habit costs a paragraph and buys the reader's trust in everything else you say. It also protects you afterwards, because a claim that named its own limits cannot be embarrassed by evidence you had already considered."},
   ],
   '18': [
-    {
-      kind: 'key',
-      text: "Comparison needs a shared question and real differences. Adult Jane and Nick both look back, so the analytical question is how retrospective selection shapes moral judgement, while position, knowledge and social vulnerability keep the cases apart.",
-    },
-    {
-      kind: 'warning',
-      text: "Noting that both books contain narrators is the distractor, and it is not yet an argument. A broad similarity opens the inquiry; the comparative claim begins when you say what the resemblance explains and where it stops.",
-    },
-    {
-      kind: 'relevance',
-      text: "Benchmarks, reviews and case comparisons fail in this way, by listing resemblances without a question. The shared question is what makes a comparison informative rather than a catalogue of things noticed.",
-    },
+    {kind: 'key', text: "Comparison needs a shared question before it needs two texts. What are both works being asked to answer, and what difference does each answer make? A shared question about how retrospective telling shapes moral judgment gives an essay a spine, while a shared feature such as both books having narrators gives it only a topic sentence."},
+    {kind: 'key', text: "Adult Jane and Nick both look back, so both novels stage a teller who knows more than the self he or she describes. The interesting comparison is in how that selection shapes judgment: what each narrator emphasises, what he or she defers, and what the reader is invited to feel before the facts have arrived. Ask what each teller gains from the order chosen, and the comparison starts producing claims rather than observations."},
+    {kind: 'warning', text: "Only noting that both books contain narrators is the distractor. A broad similarity is an opening, not a developed comparative argument, and a list of likenesses with two titles in it is not an essay. The correction asks for the consequence of the likeness: what does the shared feature let each work do, and where do the results diverge?"},
+    {kind: 'key', text: "Preserve the differences while making the comparison. Jane is a dependent woman recounting her own life in the first person; Nick is a male observer recounting someone else's. Their positions, knowledge and social vulnerability differ, and those differences belong in the argument because they change what retrospective judgment is for in each book."},
+    {kind: 'relevance', text: "Comparative reasoning shows up in every discipline, and it always needs a basis of comparison. Two trials, two policies or two products are not comparable merely because they share a category label. Fixing the question first, then showing where the cases genuinely align and where they do not, is what turns juxtaposition into analysis."},
   ],
   '19': [
-    {
-      kind: 'key',
-      text: "A critical lens foregrounds relations: class, gender, form, colonial power. It generates questions, and every question it generates must still be answered from sentences, as a class reading of Austen must answer from property and marriage.",
-    },
-    {
-      kind: 'warning',
-      text: "A framework that fixes its answer before reading is the distractor, and it produces the same essay about every text. Test the lens against passages and let a passage that resists the framework change what you claim.",
-    },
-    {
-      kind: 'relevance',
-      text: "Analytical frames are used in policy and management too, where a cost lens and an equity lens each hide what the other would see. Running two lenses on one case is a check on the first, not a betrayal of it.",
-    },
+    {kind: 'key', text: "A critical lens foregrounds particular relations, whether class, gender, form or colonial power, and its value is that it makes certain questions visible. Treat it as a tool for inquiry rather than a conclusion. A lens that supplies the answer before you have read the passage has stopped being a method and become a slogan."},
+    {kind: 'key', text: "Applied honestly, lenses can cooperate. A class reading of Austen examines property, inheritance and marriage as economic arrangements; a formal reading examines irony and free indirect discourse. Neither replaces attention to actual sentences, and the strongest paragraphs often show the two readings depending on one another."},
+    {kind: 'warning', text: "Determining the answer before reading is the distractor. A framework should be tested through passages rather than imposed regardless of them, and the test is whether your chosen lens can survive a passage that seems to resist it. If you must ignore three scenes to keep the lens clean, the lens is doing too much work. A short test: name the passage in which your lens fails most obviously, and make it answer rather than disappear."},
+    {kind: 'warning', text: "Lenses come with a second hazard: the disconfirming passage you skip. The lesson names it directly, and it is the failure that most often separates a persuasive reading from a predictable one. Read for the moment that complicates the frame, then either revise the claim or explain why the complication is less decisive than it looks."},
+    {kind: 'relevance', text: "Frameworks are everywhere outside literary study: economic models, diagnostic categories, management theories. Each reveals and conceals, and each becomes dangerous when its predictions stop being checked against cases. Asking what a framework would predict here, and what it cannot see, is the same discipline in a different vocabulary."},
   ],
   '20': [
-    {
-      kind: 'key',
-      text: "Revision fits a claim to its evidence. Nick always lies becomes a located claim that his handling of party rumour requires distinguishing reporting from verification, and the narrower sentence can be tested against chapters.",
-    },
-    {
-      kind: 'warning',
-      text: "Qualification is not weakness. The distractor is the absolute claim about every sentence Nick speaks, and its problem is that no evidence could fully support it or cleanly defeat it, which makes it unfalsifiable rather than bold.",
-    },
-    {
-      kind: 'relevance',
-      text: "What separates a claim a reviewer can check from one that merely sounds confident is scope. Narrowing it, answering a counterexample and admitting what stays unresolved is what makes a report usable by someone else.",
-    },
+    {kind: 'key', text: "Revision improves the fit between claim and evidence. Replace an unsupported universal with a statement that names its scope, bring in the strongest counterexample you know, and say what remains unresolved. The goal is not a weaker claim but a more exact one, and exactness is what makes a reading checkable. Nothing in that operation weakens the argument; it makes the boundary of the argument visible, which is a different thing."},
+    {kind: 'key', text: "Watch the worked repair. Nick always lies becomes the claim that his presentation of party rumour requires readers to distinguish reporting from verification. The first version cannot be tested and would be falsified by a single accurate sentence; the second names a practice, points to passages and predicts something about how the novel reads."},
+    {kind: 'warning', text: "An absolute claim about every sentence Nick speaks is the distractor, and its flaw is logical as well as literary. A universal statement about an entire narration is nearly impossible to evidence from a chapter, so it invites a decisive counterexample. Scope is not hedging; it is the difference between a claim that can survive scrutiny and one that cannot."},
+    {kind: 'key', text: "Naming what remains unresolved is a mark of rigour rather than a confession of failure. If two passages pull in different directions, saying so, and saying what further evidence would decide between them, is more trustworthy than a smooth conclusion that quietly deletes one of them. Readers notice the difference between a managed difficulty and a hidden one."},
+    {kind: 'relevance', text: "This is the discipline that makes a conclusion usable by someone else. A qualified, located claim can be replicated, disputed and built upon; a sweeping one can only be accepted or rejected. Whether you are writing about a novel, a trial or a quarterly result, precision is what allows another person to stand where you stood."},
   ],
   '21': [
-    {
-      kind: 'key',
-      text: "A speech act can fail to mean what its speaker intends. Darcy's declared affection and his stated objections to her family arrive in the same breath, so intention and insult are not rival explanations; both belong to the proposal.",
-    },
-    {
-      kind: 'key',
-      text: "The proposal opens with In vain have I struggled: the first subject of the sentence is Darcy's own difficulty, not Elizabeth's wishes. Word order announces whose effort counts before any question is put to her.",
-    },
-    {
-      kind: 'warning',
-      text: "The temptation is to argue that Elizabeth is wrong about Wickham, therefore the whole speech is justified. That transfers a correction across unrelated claims; split the paragraph into separate propositions and let each find its own evidence.",
-    },
-    {
-      kind: 'relevance',
-      text: "Apologies and negotiations fail this way all the time: a sincere offer delivered with condescension is heard as insult, and the giver's sincerity is no veto over how the offer landed.",
-    },
+    {kind: 'key', text: "A proposal is an action performed in words, so its meaning depends on more than the proposer's feeling. Darcy intends a declaration of affection; Elizabeth hears affection entangled with a judgment of her inferiority. The difference is not that he speaks badly, but that the same speech performs two different acts for its two participants."},
+    {kind: 'key', text: "Look at how the declaration opens: in vain have I struggled, it will not do. The struggle is unnamed and takes the first position, so his own difficulty becomes the subject before Elizabeth's wishes are even a question. That is a formal observation about word order, and it is the kind of detail a reading can stand on. The phrasing also leaves Elizabeth's wishes unnamed, so the sentence models the very presumption her reply objects to."},
+    {kind: 'key', text: "The exchange also distributes authority. Darcy treats the overcoming of his reservations as a recommendation, and reads Elizabeth's silence as encouragement while the reader has just been told she is astonished. The mismatch exposes an inference he has made; it does not show that silence means any one thing when a person is offered a proposal."},
+    {kind: 'warning', text: "A sincere feeling guarantees a respectful proposal is the distractor. Sincerity is evidence about his purpose, not a veto over the insulting implications his listener identifies. Evaluate wording, narrative framing and response together, and keep the two judgments side by side instead of letting the stronger feeling settle both."},
+    {kind: 'warning', text: "A later correction does not transfer across unrelated claims. Learning that Elizabeth was wrong about Wickham does not make the proposal respectful, and her note that a more gentlemanlike manner would not have altered her answer shows that politeness was never the only issue. Split the propositions and give each its own evidence."},
   ],
   '22': [
-    {
-      kind: 'key',
-      text: "Admissions, explanations and checkable allegations are three different kinds of claim. Darcy concedes discouraging Bingley and concealing Jane's presence, and that candour establishes what he did, not that his defence succeeds.",
-    },
-    {
-      kind: 'warning',
-      text: "The credibility halo is the trap: because a speaker admits an embarrassing fact, everything else he says must be honest. The inverse is equally lazy. Mark each sentence as admission, interpretation or checkable claim before weighing the letter.",
-    },
-    {
-      kind: 'relevance',
-      text: "Testimony at a hearing or in a workplace investigation follows the same rule. One concession raises credibility without proving the rest, and a named witness such as Colonel Fitzwilliam is a route to checking rather than a completed check.",
-    },
-    {
-      kind: 'key',
-      text: "Order is argument. The letter separates the Bingley material from the Wickham history, and that division assigns unequal moral weight before the defence begins, so read the sequence as a position rather than a neutral table of contents.",
-    },
+    {kind: 'key', text: "Build a claim map before you judge the letter. Darcy admits discouraging Bingley's attachment and concealing Jane's presence in London; he interprets Jane's composure as indifference; he alleges a history with Wickham. An admission, an interpretation and an allegation are three different evidential objects, and the letter is organised to give them unequal weight."},
+    {kind: 'key', text: "The medium matters. A spoken confrontation becomes an object Elizabeth can hold, revisit and inspect at her own pace, which changes what she is able to notice. Darcy controls the initial sequence and vocabulary, but he cannot control every later reading of the document, and the chapter's later scenes depend on that loss of control."},
+    {kind: 'key', text: "He names Colonel Fitzwilliam, which offers a possible check on the Wickham history. A named witness is more testable than a vague assurance, and it is not the same as hearing that witness. Keep proposed corroboration distinct from obtained corroboration, since the second is what would actually move the claim. A letter that offers a route to checking itself is inviting scrutiny, and an invitation is easier to test than a claim of honour."},
+    {kind: 'warning', text: "Avoid the credibility halo in both directions. Because a speaker admits an embarrassing fact, every later claim must be honest; because a speaker benefits from acceptance, every statement must be false. Candor about one action can raise credibility without validating a whole defense, and self-interest can accompany accurate reporting."},
+    {kind: 'key', text: "The argument about Jane differs in kind from the account of Wickham. A history with intended provision, a monetary alternative and later demands can in principle be checked; a belief about another person's inward feeling rests on interpretation of her manner. Recognising which is which tells you what additional evidence to ask for rather than assuming length proves truth."},
   ],
   '23': [
-    {
-      kind: 'key',
-      text: "Recognition in this chapter is a process, not a moment. Elizabeth rereads the same document, reclassifies old observations and revises what she trusts, so the line about never knowing herself marks a stage rather than the end of the work.",
-    },
-    {
-      kind: 'warning',
-      text: "The intensity of shame does not validate a conclusion. Emotion can accompany a justified revision without proving it, so ask which comparison, the letter against remembered conduct, actually changed the evidence available to her.",
-    },
-    {
-      kind: 'key',
-      text: "Charlotte's earlier remark about Jane's reserve becomes relevant only now. An old observation acquires new significance with no new event, which is why a timeline of the story cannot explain how Elizabeth's judgement changes.",
-    },
-    {
-      kind: 'relevance',
-      text: "Belief revision works this way outside novels: a document, a rereading, a remembered remark that suddenly fits. Noticing which old detail has changed meaning is more useful than waiting for one dramatic conversion.",
-    },
+    {kind: 'key', text: "Recognition here is a process rather than an event. Elizabeth resists, rereads, remembers particulars, accuses herself and only then reinterprets. Quoting the famous declaration of self-knowledge as if it closed the question skips the labour the chapter stages, and the labour is where the evidence lives. Notice too that the process is uneven, since different charges are revised at different speeds and with different degrees of confidence."},
+    {kind: 'key', text: "Read the sentence in its surroundings. Until this moment I never knew myself arrives after she has traced her favourable response to Wickham and her unfavourable response to Darcy to gratification and wounded pride. The absolute phrasing gives the moment force; the repeated acts of comparison give it support, and the two are doing different jobs."},
+    {kind: 'key', text: "An old observation can be reclassified without any new event occurring. Elizabeth recalls Charlotte's earlier remark about Jane's reserve, and that memory becomes relevant to Darcy's claim that he misread her sister. Nothing happened in the chronology; a detail already known acquired a new relation, which is how most real changes of mind work."},
+    {kind: 'warning', text: "The intensity of shame does not prove that every new conclusion is correct. An emotion can accompany a justified revision without validating it, so identify the comparisons that actually altered her evidence. This is also why her absolute self-condemnation should be analysed as rhetoric rather than accepted as an objective assessment."},
+    {kind: 'warning', text: "Resist the moral swap in which Elizabeth was simply bad and Darcy simply good. His first proposal still contained contemptuous assumptions about her family, and that observation survives the correction about Wickham. Ask of each chapter what has changed and what criticism remains intact, because a wholesale exchange of heroes loses the novel's distinctions."},
   ],
   '24': [
-    {
-      kind: 'key',
-      text: "A beautiful estate can organize an impression of taste and stewardship without certifying the owner's character. The approach to Pemberley prepares a revision in Elizabeth's judgement, and preparation is not yet evidence about Darcy.",
-    },
-    {
-      kind: 'warning',
-      text: "Mrs Reynolds is neither an objective database nor a paid liar. Long service is what lets her report conduct, and her position is exactly the limitation to record beside her testimony rather than a reason to discard it.",
-    },
-    {
-      kind: 'relevance',
-      text: "Property and presentation persuade in ordinary life: an immaculate office or a well kept garden says something about care and nothing conclusive about ethics. Naming the association stops an impression from passing as proof.",
-    },
-    {
-      kind: 'key',
-      text: "Elizabeth's imagining herself mistress of Pemberley is interrupted by the recollection of relations she would have had to exclude. The fantasy does not run unbroken, and that interruption is what a purely mercenary reading has to explain away.",
-    },
+    {kind: 'key', text: "Judgment in this chapter is distributed across several kinds of evidence: landscape description, Elizabeth's thoughts, Mrs Reynolds's testimony and Darcy's conduct towards visitors. Each supplies something different, and an argument that treats them as one impression will over-credit the scenery and under-notice the interest of the testimony."},
+    {kind: 'key', text: "The approach praises natural beauty as little counteracted by an awkward taste. The syntax is doing the work: improvement appears as restraint, and taste looks like a virtue because it has not violated its setting. That aesthetic judgment about an estate then shades into a judgment about its owner, which is precisely where inference needs watching."},
+    {kind: 'warning', text: "Independent proof that a wealthy owner must be morally good is the distractor. Description creates associations, not a logical guarantee, and the chapter itself supplies other evidence that is still situated. Beauty can be evidence of stewardship and cannot be evidence of character, and the difference is what makes the paragraph defensible."},
+    {kind: 'key', text: "Elizabeth's imagining herself as its mistress sits beside her praise of the place, and the proximity invites two readings. One links the restrained landscape to a newly attractive conception of Darcy; the other asks whether possession is influencing her appraisal. Calling her principled does not refute the second, and the second does not reduce her judgment to venality."},
+    {kind: 'key', text: "The housekeeper is a witness with a position. Her account of the master she serves carries affection and interest, so it is neither worthless nor disinterested; it is testimony to be weighed. Ranking the kinds of evidence, rather than stacking them, is what allows the chapter to revise a judgment the reader was encouraged to form early."},
   ],
   '25': [
-    {
-      kind: 'key',
-      text: "A private belief and a public correction are different operations. Miss Temple listens, writes to Mr Lloyd and promises public clearance, so repair must reach the audience before whom Jane was accused, not only the person who chose to believe her.",
-    },
-    {
-      kind: 'warning',
-      text: "The scene does not establish that calm speakers are truthful and distressed ones unreliable. Jane's comment concerns how her account sounded and was received, and turning that into a general law reproduces the bias under inspection.",
-    },
-    {
-      kind: 'relevance',
-      text: "Schools, workplaces and courts still separate a sympathetic listener from an actual finding. The three stages of this chapter, private reassurance, inquiry and public vindication, describe what a fair process has to include.",
-    },
-    {
-      kind: 'key',
-      text: "The tea scene makes care material. An inadequate ration is supplemented with cake from Miss Temple's own store, so a generous individual works around a rule without altering it, and one comfortable evening proves nothing about Lowood as a system.",
-    },
+    {kind: 'key', text: "The contrast in these chapters is about evidence and power at once. Brocklehurst repeats Mrs Reed's charge because her word carries weight; Miss Temple gives Jane a hearing and writes to Mr Lloyd for confirmation. A truthful account and an account that can be heard are two different achievements, and the chapter separates them."},
+    {kind: 'key', text: "Temple instructs Jane to add nothing and exaggerate nothing. Jane then arranges her account coherently and restrains its bitterness, and notices that it sounds more credible. The detail is the point: the same events, told in a more controlled manner, travel further, and Jane registers that fact while she is performing it."},
+    {kind: 'key', text: "Repair happens in stages. First a private hearing, then an inquiry to a named correspondent, then a public vindication before the audience that witnessed the humiliation. Personal trust and institutional correction operate at different scales, and the sequence shows why a single sympathetic adult is not yet a remedy. Keep the three stages in order when you write, because the order is the argument about what a correction requires."},
+    {kind: 'warning', text: "Once one adult believes Jane the accusation has automatically disappeared is the distractor. Belief in private does nothing for a child's standing in a schoolroom where the charge was made. The correction is the sentence worth carrying: repair must address the audience before whom the injury occurred, or it leaves the injury intact."},
+    {kind: 'warning', text: "Do not conclude from Jane's improved credibility that her account was shaped for effect. The lesson's careful formulation is that a true account can be received differently depending on tone and listener. Noticing the burden placed on an injured child to sound composed is a criticism of the conditions of hearing, not of her honesty."},
   ],
   '26': [
-    {
-      kind: 'key',
-      text: "The creature's education runs from observation to inference to conduct. Tears beside visible plenty are a puzzle, hunger understood is an inference, and leaving the food alone then gathering wood are decisions, which is the sequence to trace.",
-    },
-    {
-      kind: 'warning',
-      text: "Resist making him naturally evil for taking food or naturally perfect for supplying wood. Both verdicts erase the represented sequence of ignorance, discovery and choice, and both convert one moment into a settled character judgement.",
-    },
-    {
-      kind: 'relevance',
-      text: "Understanding another person's deprivation depends on your own baseline of ordinary life. He misreads the cottage as luxurious because want had set his comparison point, and that error is worth recognizing in yourself as well.",
-    },
-    {
-      kind: 'fun',
-      text: "His earliest words are household objects: fire, milk, bread and wood. The material life he is shut out from is also what teaches him to speak, an efficient irony in a chapter about entry, need and exclusion.",
-    },
+    {kind: 'key', text: "His first reading of the cottage is shaped by his own deprivation. He calls it delightful and its inhabitants luxurious, so their tears make no sense to him. The chapter is about an interpretive baseline: what counts as plenty depends on the comparison a reader brings, and his had been formed by almost nothing. An inference is only as good as the baseline behind it, which is why the chapter spends time on what he had seen before."},
+    {kind: 'key', text: "Then comes the correction, and notice what kind it is. He does not discover a different house; he discovers a relationship between visible resources and unmet need, when the younger cottagers put food before their father and go without. Sustained attention reorganises the same details rather than replacing them. That is a more interesting event than the arrival of new facts, since it shows attention changing the evidence already in front of him."},
+    {kind: 'key', text: "The sequence connects interpretation to conduct in three steps. Observation of the household, inference that his taking of their food causes harm, then restraint. Gathering wood afterwards goes further and becomes assistance, so the chapter shows a change of mind producing a change in action rather than remaining an insight."},
+    {kind: 'warning', text: "He gains complete knowledge of every household member's history is the distractor. The lesson insists that other causes of the family's sadness remain outside his knowledge at this point, and that his admiration idealises them. Learning within an imperfect perspective is the accurate description, and it is more interesting than a passage into omniscience."},
+    {kind: 'key', text: "The wood supply separates useful action from recognition. Felix can spend time repairing and cultivating after finding the wood, so the assistance has a real effect, yet the household cannot connect the benefit to its hidden giver. That gap matters later, when he expects benevolence to secure welcome. A benefit received does not create mutual knowledge, and he has yet to learn the difference between being helped and being known."},
   ],
   '27': [
-    {
-      kind: 'key',
-      text: "The creature reads Paradise Lost as true history and compares himself first with Adam. The comparison turns analytical when he names both a likeness, solitary origin, and a difference, since Adam receives care and instruction while he is abandoned.",
-    },
-    {
-      kind: 'warning',
-      text: "Quoting the Satan reference without its context turns analysis into a symbol dictionary, and the same fault appears in the claim that Shelley proves education makes people evil. If your paragraph could stand without chapter 15, it is too generic.",
-    },
-    {
-      kind: 'relevance',
-      text: "People still interpret their lives through borrowed stories: a diagnosis, a genre of memoir, a template of success. Asking which relations a comparison carries and where it breaks down keeps a model useful instead of distorting.",
-    },
-    {
-      kind: 'fun',
-      text: "Shelley has him read three named books, Paradise Lost, Plutarch's Lives and the Sorrows of Werter. Their effects differ, one cosmic, one civic, one inward, so the chapter refuses the idea that reading teaches a single settled lesson.",
-    },
+    {kind: 'key', text: "An analogy transfers selected relations rather than asserting equivalence. The creature compares himself with Adam through solitary origin, then immediately specifies the difference: Adam receives care and instruction, while he is abandoned. The likeness frames a question about what a creator owes a created being, and the limit keeps the question sharp."},
+    {kind: 'key', text: "Moving from Adam to Satan marks a change in feeling rather than a verdict. When another's happiness awakens envy, a different available model fits better. A reader selecting among cultural stories to name what has happened to him is doing something ordinary, and the instability of the identification is evidence about his situation, not about the novel's final classification of him."},
+    {kind: 'key', text: "He says he receives Paradise Lost as true history, which is a statement about a reader without a guide to genres and conventions. That matters for the argument: books enlarge his imaginable world and also supply immense narratives against which ordinary deprivation becomes a cosmic drama of origin and exclusion. Reading has plural effects here, not one lesson."},
+    {kind: 'key', text: "The meeting with the blind De Lacey tests a hope rather than a text. Eloquence gains him a provisional hearing, and the family's return ends it, which shows that possessing ethical vocabulary does not secure an audience willing to grant time. Prejudice and failed communication belong together in an accurate account of that scene."},
+    {kind: 'warning', text: "Avoid announcing that Shelley proves education makes people evil. Quoting the Adam reference without its stated differences turns analysis into a symbol dictionary, and treating De Lacey's blindness as automatic moral purity flatters one character while missing the interruption that tests the whole hope. If your paragraph could be written without opening the chapter, it is still too general."},
   ],
   '28': [
-    {
-      kind: 'key',
-      text: "I am malicious because I am miserable is a causal explanation, not a justification. It connects conduct to suffering and settles neither whether misery always produces malice nor whether harm is thereby permissible.",
-    },
-    {
-      kind: 'warning',
-      text: "Keep duty, proposed action, predicted outcome and means of agreement on separate lines. Turning the companion into a cure or a reward repeats the negotiators' assumption instead of analysing it, and it hides that threats produced the bargain.",
-    },
-    {
-      kind: 'relevance',
-      text: "Bargains made under threat resemble agreement and are not consent. Recognizing that difference is the same task in contract negotiation, plea bargaining and any settlement reached with someone who has no alternative.",
-    },
-    {
-      kind: 'key',
-      text: "The imagined companion never speaks in chapter 17. She is described entirely through the desires of two men, which is the strongest reason to ask who is absent from the negotiation that decides her future.",
-    },
+    {kind: 'key', text: "I am malicious because I am miserable is a causal account, and grammar is doing the argument. It connects present conduct to suffering, which explains an origin. It does not show that all misery produces malice, and it certainly does not show that a harmful action is permissible, so explanation and justification have to be kept on separate lines."},
+    {kind: 'key', text: "The future companion is an absent stakeholder. She has no voice in the negotiation, and the prediction that she will share his diet, exile and affection is a forecast about someone who does not exist. Her expected agreement is an assumption made by two speakers, not testimony and not a demonstrated fact. Read the prediction as a wish about the future rather than a description of a person, and the ethical gap becomes visible at once."},
+    {kind: 'key', text: "The threat changes the status of the agreement. Revenge can help explain why Victor consents, while pressure means the settlement is not a free negotiation between equals. Coercion of this kind constrains meaningful choice, so using the outcome as evidence of a fair bargain mistakes the effect of fear for the result of argument."},
+    {kind: 'warning', text: "Do not turn the companion into a reward, a cure or a guaranteed instrument of another person's happiness; that repeats the negotiation's assumption instead of examining it. And do not conclude that because the bargain is coerced Victor owes no care at all. The inadequacy of one proposed remedy does not settle responsibility for abandonment."},
+    {kind: 'key', text: "Victor's objection is worth taking seriously even though he is the weaker arguer in the scene. He asks whether longing might return after exile, identifying instability in the prediction. His disgust repeatedly interrupts his compassion, and a prejudiced speaker can still raise a logically relevant risk, so evaluate the objection rather than the source."},
   ],
   '29': [
-    {
-      kind: 'key',
-      text: "Walton's return is a change of action, not a narrated conversion. He consents to sail south if the ship is freed and describes his disappointed hopes through blame, so the ending shows a limit placed on ambition without a change of heart.",
-    },
-    {
-      kind: 'warning',
-      text: "Two opposite errors: claiming Victor's story cures Walton, which ignores his resentful language and Victor's exhortation to the crew, and claiming nothing is resolved, which ignores the literal return. Some actions settle while motives do not.",
-    },
-    {
-      kind: 'key',
-      text: "Announcing that he will end his life and moving away into darkness is not the same as a witnessed death. The letter reports movement, so symbolic finality and observed event require separate handling in any argument about closure.",
-    },
-    {
-      kind: 'relevance',
-      text: "An organisation can reverse course after an objection without its leaders conceding the point. Reading action against stated attitude is how you judge whether a reversal is real or a retreat that will be quietly undone.",
-    },
+    {kind: 'key', text: "The sailors ask Walton to promise a return south if the ship becomes free. That is a demand about future action, not merely an expression of present fear, and a promise is itself an act. This distinction is what allows the ending to be assessed without speculating about anyone's inner transformation. A demand with a condition attached also shares responsibility, since the crew names the circumstance that would release them."},
+    {kind: 'key', text: "On September 7 he reports consenting, and then describes his disappointed hopes through blame and resentment. The discrepancy is the lesson. An altered course of action and the language used to describe that alteration have come apart, so a narrative of conversion cannot be read directly off the decision itself. Language that blames is evidence about the reporter, so quote the phrases and treat them as material rather than as stage directions."},
+    {kind: 'warning', text: "Only inward approval matters, so returning south has no ethical significance is the distractor. The action matters because it limits risk to people who did not choose the voyage. Its ethical weight does not depend on Walton feeling generous about the crew whose demand produced it, which is why the ending can be credited without being idealised."},
+    {kind: 'key', text: "The creature announces an intention to end his life and departs, and Walton reports his movement away into darkness and distance rather than a witnessed completion. An intention declared is not an event observed, so symbolic finality should not be converted into verified biography. Keep the limits of the narration visible even when the ending strongly invites you to close the question."},
+    {kind: 'key', text: "The reporting route changes at the close. After Victor's death the creature speaks with Walton directly, so Walton reports hearing him rather than relying only on Victor's representation. Mediation does not disappear, since everything still arrives in a letter to his sister, but the reader's access has materially shifted and the change should be marked."},
   ],
   '30': [
-    {
-      kind: 'key',
-      text: "The capstone asks one question of three texts: how does a hearer decide whose account deserves belief? A thesis that calm speech wins belief breaks on the three cases, and that break is the revision the comparison is meant to force.",
-    },
-    {
-      kind: 'warning',
-      text: "Avoid false symmetry. Elizabeth receiving a gentleman's defence, a schoolgirl answering an accusation and an isolated being asking admission hold unequal freedom to refuse the encounter, so a sentence true of all three conceals the difference.",
-    },
-    {
-      kind: 'relevance',
-      text: "Assessing testimony is a live task in human resources, medicine and journalism. The comparative hinge, an explicit relationship such as contrast or qualification, is what turns three examples into one transferable finding.",
-    },
-    {
-      kind: 'key',
-      text: "Organize by the shared question rather than by book. One paragraph on opportunities to speak, one on what counts as verification and one on whether belief produces repair will argue; three miniature book reports will not.",
-    },
+    {kind: 'key', text: "This capstone asks you to compare, not to merge. The shared problem is how a hearer decides whose account deserves belief, and the three passages answer it differently. Jane Bennet's reserve, Jane Eyre's hearing and the creature's appeal to De Lacey are not three versions of one message, and the differences are the substance of the essay."},
+    {kind: 'key', text: "Calmness performs three different functions. With Temple it operates as a credibility norm that Jane must meet; with De Lacey it is a temporarily persuasive mode that the family's return interrupts; in Darcy's account of Jane Bennet it becomes a misleading sign of inward reserve. One feature, three consequences, which is exactly what a comparative hinge is for."},
+    {kind: 'key', text: "Preserve the asymmetry. A schoolgirl answering an accusation, a gentleman defending himself in a letter and an isolated being seeking admission to a household do not have equal freedom to refuse the encounter, and the arrangements of telling differ too: first person, third person around a reproduced letter, and an account nested inside two further reports."},
+    {kind: 'warning', text: "Drafting that calm speech wins belief in all three novels is the thesis to test rather than polish. The distractor version, that every work contains misunderstood characters, fails for a simple reason: a resemblance cannot explain its own results. Show how the conditions of hearing differ, and then say what that difference does to the shared claim."},
+    {kind: 'warning', text: "Quotations must be transcribed from the texts with chapter locations, and paraphrases must never be placed in quotation marks. Combining that with a modern diagnosis of a character, or with an authorial intention the passage cannot establish, is the fastest way to lose credit on an otherwise strong comparison. Transcribe carefully, since a misquoted word in a comparison of three texts is the kind of error a marker finds in seconds."},
   ],
   '31': [
-    {
-      kind: 'key',
-      text: "Two speakers share the pronoun. The sentence sourcing his name from a tombstone and his sister belongs to the adult narrator, while the plea not to have his throat cut belongs to the boy, and the gap is the chapter's method.",
-    },
-    {
-      kind: 'warning',
-      text: "Do not read I as Dickens, and do not force the narrator into truthful or lying. This chapter is accurate in facts and adult in judgement with a child's perceptions inside both, which is the middle case worth describing.",
-    },
-    {
-      kind: 'relevance',
-      text: "The two questions, who could know this and when, apply to a memoir, a witness statement or an email written the next morning. The gap between the person who lived a thing and the person now explaining it is always audible.",
-    },
-    {
-      kind: 'fun',
-      text: "Dickens opens with a boy taking his own name from a gravestone. Identity arrives as a document before the child has any feeling about it, which is precisely why the sentence cannot be the frightened boy's thought.",
-    },
+    {kind: 'key', text: "Two speakers share the pronoun in a first-person novel: the person who lived the events and the person who now tells them. Great Expectations opens with the older Pip describing a churchyard scene in which he was a small, terrified boy, and the chapter hands you both at once. Separating them changes what you are allowed to conclude."},
+    {kind: 'key', text: "Take the question of available knowledge to the second sentence. Pip gives Pirrip as his father's family name on the authority of his tombstone and his sister, and notes that he never saw either parent. Gravestones and a sister's testimony are adult documentary facts, so a child's inference arrives dressed in an adult archival idiom."},
+    {kind: 'key', text: "The description of the man is different in kind. A fearful man, all in coarse grey, with a great iron on his leg is exactly the inventory a small boy's line of sight supplies: cloth, iron, broken shoes. The crime, the sentence and the name are absent, and they are absent because the child standing in the churchyard did not know them."},
+    {kind: 'warning', text: "The plea not to have his throat cut is immediate speech inside the scene, and it is the distractor precisely because it is vivid. Vividness is not the test. Label each sentence by the knowledge it requires, and the plea belongs to the boy at the moment while the tombstone sentence belongs to the man who later assembled it."},
+    {kind: 'key', text: "A counterreading deserves a hearing: the older voice never intrudes as a separate character, so some readers speak of one Pip whose voice simply deepens. The test is not which atmosphere you prefer but which sentences require knowledge the child demonstrably lacked. Answer that, and the two voices stop being a stylistic preference and become evidence."},
   ],
   '32': [
-    {
-      kind: 'key',
-      text: "In third person the question is what the narration is permitted to know. A plain dress is reportable by any observer, a theoretic mind is an inward claim, and a Saint Theresa born here and there is a generalisation no character could verify.",
-    },
-    {
-      kind: 'warning',
-      text: "Third person is not neutral report, and an omniscient narrator is not automatically right. Prefix a sentence with I think; if it becomes obviously contestable, it was never the innocent fact it appeared to be.",
-    },
-    {
-      kind: 'relevance',
-      text: "Reports, appraisals and news copy mix the same three classes: what was seen, what a source felt and what the writer generalises. Separating them tells a reader which parts could in principle be checked.",
-    },
-    {
-      kind: 'fun',
-      text: "The dress sentence leans on relief, a term from painting and sculpture, then compares her sleeves to drapery in Italian paintings. The vocabulary alone reveals a speaker whose range of reference no neighbour in the town shares.",
-    },
+    {kind: 'key', text: "In third-person fiction the question is not who says I but what the narration is permitted to know. Middlemarch reports a dress, enters a mind, summarises a friend's temperament and then issues a generalisation about human types. Those are different warrants doing different work, and flattening them over-credits the largest claims."},
+    {kind: 'key', text: "Work the first description closely. Miss Brooke had that kind of beauty which seems to be thrown into relief by poor dress. The verb is hedged, so the beauty is an effect on a viewer rather than a property of a body; relief is a term from painting and sculpture; and the next sentence compares her sleeves to drapery in Italian paintings."},
+    {kind: 'key', text: "The Saint Theresa sentence belongs to yet another order. Announcing that here and there is born a Saint Theresa, foundress of nothing, makes a claim about history and human types that no character in the room could verify. A reader who treats that as the same kind of statement as a description of a dress will mistake scope for certainty."},
+    {kind: 'warning', text: "Test which sentence a bystander could have produced. The dress sentence describes a visible effect and is available in principle to anyone watching. The sentence about Celia mildly acquiescing, infusing her sister's sentiments with a common-sense able to accept momentous doctrines without eccentric agitation, names an inward disposition and a habitual temper."},
+    {kind: 'key', text: "The narrator's range is a convention of the telling, not evidence about real minds. Learning, interiors and other people's temperaments are all available to this voice by design. Because chapter one also shows Celia judging her sister with practical sense, the aesthetic framing is one account among several, and later chapters test it."},
   ],
   '33': [
-    {
-      kind: 'key',
-      text: "Borrowed idiom, borrowed deixis, third-person past-tense grammar: that is free indirect discourse. In the real evils sentence, at present and with her anchor the judgement inside Emma's moment rather than the narrator's survey.",
-    },
-    {
-      kind: 'warning',
-      text: "Past tense and third person cannot identify this technique, since plain narration uses them too. Look for wording that could only come from inside a mind, and accept that agreement between narrator and character stays deliberately open.",
-    },
-    {
-      kind: 'relevance',
-      text: "Irony in a profile or a review often works this way, the writer's sentence carrying a subject's self-assessment. Noticing whose words sit in the sentence tells you whether you are being given a fact or shown a viewpoint.",
-    },
-    {
-      kind: 'key',
-      text: "The chapter offers a usable test: rewrite the sentence as direct speech. If having rather too much my own way sounds like the character, you have a candidate; if it sounds like nobody at all, you have an overreading.",
-    },
+    {kind: 'key', text: "Free indirect discourse is third-person narration that borrows a character's vocabulary, feelings and question forms without quotation marks or a reporting clause. Nothing announces the shift, which is why it is easy to miss. The sentence looks like ordinary narration and sounds like a mind, and your task is to locate the mind."},
+    {kind: 'key', text: "Take the sentence about Emma's real evils, the power of having rather too much her own way and a disposition to think a little too well of herself. Read literally, the narrator agrees that her independence is an evil. Read again, and the moral accounting may belong to Emma's own scale, which the chapter has just shown to be unreliable."},
+    {kind: 'key', text: "Three tests make the case arguable. Deictic anchoring: at present and with her place the sentence inside Emma's moment rather than a retrospective survey, although the grammar stays past tense and third person. Evaluative vocabulary: evils, disadvantages, alloy, enjoyments and misfortunes form a coherent bookkeeping of pleasure and cost that the chapter attributes to Emma."},
+    {kind: 'warning', text: "Past tense and third person cannot be the marker, since plain narration shares both. Use a negative control instead: a sentence that could only be written by a narrator with knowledge beyond the scene cannot be free indirect discourse, because no character inside the story could have produced it. That control is what turns a hunch into an argument."},
+    {kind: 'key', text: "Whichever reading you adopt has to explain the hedges. The narrator writes that Emma seemed to unite some of the best blessings of existence, and closes with the observation that the danger was so unperceived that it did not rank as a misfortune with her. State double-voicedness as a hypothesis, then show what the other reading leaves unexplained."},
   ],
   '34': [
-    {
-      kind: 'key',
-      text: "The frame carries opinions. Lockwood calls the country a misanthropist's Heaven and decides that he and Heathcliff are a suitable pair, an interpretation that reveals the interpreter rather than reporting a mutual understanding.",
-    },
-    {
-      kind: 'warning',
-      text: "Frames are interested more often than false, so is he lying is the wrong question. Ask what this teller knows, wants and values, and mark the levels: Lockwood's report, Nelly's narration and anything she reports at second hand.",
-    },
-    {
-      kind: 'relevance',
-      text: "Every account of an event reaches you through someone with a position. The chain of custody, who speaks at which level and with what stake, is what a careful investigation reconstructs and a careless summary erases.",
-    },
-    {
-      kind: 'fun',
-      text: "The chapter's first hard fact is a date, 1801, and the forecast about being troubled with his landlord inherits the diarist's mood. A frame supplies atmosphere as well as information, and everything after it keeps that temperature.",
-    },
+    {kind: 'key', text: "Wuthering Heights reaches us at several removes: a dated diary by an outsider, which frames a long account by the housekeeper Nelly Dean, which in turn contains letters, servants' reports and characters' own narrations. Reading framed fiction means tracking the chain of custody of every piece of information, at every level, with every stake in view."},
+    {kind: 'key', text: "Chapter one gives the only sustained access to Lockwood's voice, and two sentences on the same page sort neatly. Wuthering Heights is the name of Mr. Heathcliff's dwelling is a report any visitor could confirm, and it explains the provincial adjective in the name. The same page also offers an interpretation, and a self-flattering one."},
+    {kind: 'key', text: "Calling the country a perfect misanthropist's Heaven, and himself and Heathcliff a suitable pair to divide the desolation between them, tells you about the interpreter. He wants to be thought a misanthrope, he assumes a reciprocity nobody offered, and he has just been received with a growling dog, an unfriendly servant and a grudging welcome."},
+    {kind: 'warning', text: "A reliable report of a mutual understanding that the novel goes on to confirm is the distractor. Nothing in the scene grants reciprocity; Lockwood invents a kinship the household has refused him. The value of the sentence is diagnostic, since it measures the judge, and treating a frame as a neutral delivery system is the error being tested."},
+    {kind: 'key', text: "His comic obtuseness is deliberately useful. Because he misreads Heathcliff so confidently and so wrongly, the reader learns to be suspicious of confident judgment in this book, including judgment delivered by the frame that carries the whole story. When a narrator judges another character, ask what the judgment reveals about the judge."},
   ],
   '35': [
-    {
-      kind: 'key',
-      text: "Irony here works by presupposition. The sentence assumes heroines form a recognisable type and that infancy might reveal one, and the chapter then denies each assumption, so the joke is aimed at a convention as much as at a girl.",
-    },
-    {
-      kind: 'warning',
-      text: "Saying the opposite is only one form of irony, and an ironic narrator need not be unreliable. This narrator is consistent and authoritative, and a voice unable to hold a norm steadily could not produce irony at all.",
-    },
-    {
-      kind: 'relevance',
-      text: "Satire and corporate statements share the structure, a literal sentence whose point depends on conventions the writer is quietly mocking. Testing the literal reading for coherence is the practical check on either.",
-    },
-    {
-      kind: 'key',
-      text: "The lesson offers a loss test. Write the literal reading out in full and ask what the chapter would lose if you adopted it; if the only loss is that the tone feels mocking, you have a preference rather than an interpretation.",
-    },
+    {kind: 'key', text: "Irony occurs when a sentence's literal sense and its point diverge, or when an outcome overturns an expectation the text has encouraged. Both kinds appear in these opening pages. The wording stays calm and the meaning does not, and the reader's work is to identify the context that makes a literal reading inadequate. The two kinds coexist here, and the mock-serious register invites the reader to look for both at the same time."},
+    {kind: 'key', text: "Test the famous first sentence by asking what it presupposes. It assumes that heroines exist as a recognisable type, that infancy might reveal one, and that a novel's interest depends on its heroine being exceptional. The rest of the chapter spends its energy denying each of those assumptions, which is what makes the sentence a joke rather than a prediction."},
+    {kind: 'key', text: "The deflation arrives in mock-serious register. Catherine's father was a clergyman, without being neglected, or poor; he had never been handsome; and the girl was often inattentive, and occasionally stupid. Then comes the caveat that she was not always stupid, by no means, which only works if the surrounding account is being delivered with a straight face."},
+    {kind: 'warning', text: "Third person does not mean narrator, and this distractor is worth remembering precisely because the previous lesson showed the opposite case. Person is not the test. What settles this instance is the knowledge the sentence requires, the conventions of fictional heroism, which Catherine cannot be measuring herself against from inside her own infancy."},
+    {kind: 'key', text: "Decide whom the irony touches. Reading it as mockery of a provincial girl is available, and the chapter's defence of her good nature together with her later courage makes that reading costly, though not impossible. Reading it as mockery of the convention that heroines are born rather than made explains more of the wording and costs less elsewhere."},
   ],
   '36': [
-    {
-      kind: 'key',
-      text: "Drama characterises by conduct under cost. Goneril bids in quantities of love and risks nothing, Cordelia answers with a bond, and Kent is banished for plain speaking, so each figure is measured by what the decision costs.",
-    },
-    {
-      kind: 'warning',
-      text: "Length of speech measures rhetoric, not depth; Goneril's longest speech is the emptiest. Treat a single act as a provisional claim and ask whether the trait recurs, as Kent's disguised return and Goneril's later conduct do.",
-    },
-    {
-      kind: 'relevance',
-      text: "The love test is a familiar institutional failure: a request for declared loyalty that rewards performance. Asking what a bid costs its bidder is useful whenever someone is asked to say how much they value something.",
-    },
-    {
-      kind: 'key',
-      text: "Cordelia's answer is the single word Nothing, and the scene is built on her refusal to supply the required currency. That refusal is why the exchange can characterise by price rather than by descriptive adjective.",
-    },
+    {kind: 'key', text: "King Lear has no narrator to tell you what anyone is like, so the opening scene characterises by conduct. Lear turns an inheritance into a public auction and asks his daughters to name a price in affection. Nobody describes Goneril as flattering or Cordelia as honest; the scene makes the comparison visible and lets you draw it."},
+    {kind: 'key', text: "Watch what each speaker treats as the relevant currency. Lear wants quantities of love, and Goneril supplies quantity: more than word can wield the matter, dearer than eyesight, space and liberty, beyond what can be valued, rich or rare. The measurement is the performance, which is why the largest speech carries the least information."},
+    {kind: 'key', text: "Cordelia refuses the currency and answers in the grammar of obligation. She says nothing, my lord, repeats the word when pressed, and then explains that she cannot heave her heart into her mouth and loves his majesty according to her bond, no more nor less. A bond is not a quantity, and that is the disagreement the scene stages."},
+    {kind: 'warning', text: "Length of speech indicating depth of character is the distractor. Speech length measures rhetoric, not character, and Goneril's longest speech is the emptiest in the scene. Characterisation by action asks what a person risks and does under pressure, then checks the pattern later in the play rather than awarding depth to whoever holds the floor."},
+    {kind: 'key', text: "Cost is the evidence standard. Kent says see better, Lear, and is banished for speaking plainly; France accepts a disinherited bride, calling her most rich, being poor. The play then corroborates by repetition, returning Kent in disguise to serve the king he contradicted. Provisional inference plus later pattern is a defensible character claim; one speech is not."},
   ],
   '37': [
-    {
-      kind: 'key',
-      text: "Nothing in the poem states the speaker's age. Seasons, twilight and ashes supply the images, and the repeated frame, that time of year thou mayst in me behold, is what can be counted on the page.",
-    },
-    {
-      kind: 'warning',
-      text: "Close reading is not the hunting of hidden meanings. State the reading, name the feature, and say what would change if the feature were absent; if nothing would, the feature is decoration and should be dropped.",
-    },
-    {
-      kind: 'relevance',
-      text: "Paraphrase is a first step and never the destination. Rewording the falling leaves as I am near the end of life discards the order and the suspension that do the work, and the same loss occurs when a summary stands in for a quotation.",
-    },
-    {
-      kind: 'fun',
-      text: "Bare ruined choirs holds two senses at once, since a choir is a body of singers and also the stalls they sang in. Branches become architecture and absent music together, and where late the sweet birds sang completes the ambiguity.",
-    },
+    {kind: 'key', text: "Sonnet 73 makes three comparisons, one per quatrain, then turns in a couplet. Autumn, then twilight, then a dying fire, each offered to an addressee invited to look. That repetition is an argument by analogy built from three instances, and a close reading has to show how the instances accumulate rather than simply listing them."},
+    {kind: 'key', text: "Work the leaves line by phrase. Yellow leaves, or none, or few, do hang suspends a choice among three states of depletion, and the order runs from more to fewer to almost nothing. The line performs thinning rather than describing it, which is why the exact ordering of those words is worth commenting on. The word yellow does the seasonal work and none and few do the counting, so the sentence is almost a subtraction problem."},
+    {kind: 'key', text: "Bare ruin'd choirs doubles the image. Choirs are both groups of singers and the stalls they sang in, so the branches are simultaneously architecture and the absence of music. Where late the sweet birds sang completes the ambiguity, since late can mean recently and, to a modern ear, deceased. Two readings, both available, and the poem does not settle them."},
+    {kind: 'warning', text: "That the speaker is an old man addressing a much younger lover is the distractor, and it is an inference rather than an observation. Nothing in the text states his age. What the page shows and a reader can count is a repeated frame, a demonstrative pointing at a season, and a second person invited to behold what is described."},
+    {kind: 'key', text: "The couplet asserts a causal relation without arguing for it: perceiving this makes thy love more strong, to love that well which thou must leave ere long. A close reading must name the words carrying that conclusion, and it may then ask whether the claim is a consolation or a calculation, because the poem leaves that open."},
   ],
   '38': [
-    {
-      kind: 'key',
-      text: "Metre counts beats, not letters. The Ancient Mariner stanza runs four stresses in the odd lines and three in the even ones, with rhyme only on the shorter lines, so shrink and drink close each half stanza on a jolt.",
-    },
-    {
-      kind: 'warning',
-      text: "Counting syllables and calling it scansion is the recurring fault, since a line can carry ten syllables and four beats. Iambic pentameter also permits substitutions, so a good description says where they fall instead of asserting uniformity.",
-    },
-    {
-      kind: 'relevance',
-      text: "The same poem can differ across printings: this edition reads Ne any drop where later ones read Nor any drop. Edition and apparatus belong to formal description, not to a footnote attached afterwards.",
-    },
+    {kind: 'key', text: "Metre is a pattern of stressed and unstressed syllables; form is the arrangement of lines, rhyme and stanzas. Both are machinery, and the machinery shapes what a poem can say. Counting beats rather than letters or line length is the first discipline, because English metre is built from stresses and not from the width of the page."},
+    {kind: 'key', text: "The stanza from the 1798 printing gives four stresses in the odd lines and three in the even ones, with seven syllables then six. Water, water, every where returns identically twice, and the only word that changes between the halves is the rhyme word, so the form produces a situation that will not move. Two lines are identical and two rhyme, and that arrangement is what makes the stanza feel like a repeated attempt."},
+    {kind: 'key', text: "Notice what the rhyme is doing. It falls only on the even lines, coupling shrink with drink, while lines one and three are an exact repetition rather than a rhyme. Because the rhyme arrives on the shorter line, each half-stanza closes on a jolt, and the stanza has room for the repeated phrase before it withholds it. Read the stanza aloud once, and the shortened even lines will show you what the count was always measuring."},
+    {kind: 'warning', text: "Five stresses throughout, since the lines occupy about ten syllables, is the distractor, and it is arithmetically impossible here. The lines have seven and six syllables, so a five-beat pentameter cannot be present. The iambic pentameter of Sonnet 73, ten syllables and five beats across fourteen lines, shows what the alternative actually looks like."},
+    {kind: 'key', text: "One caution before generalising. This stanza is not the strict eight and six of hymn-book common metre, because anapaests replace iambs and shorten the lines, so the honest description is ballad measure in its looser narrative sense. Note also that this printing reads Ne any drop to drink where later printings read Nor any drop, a reminder that metrical claims must name their edition."},
   ],
   '39': [
-    {
-      kind: 'key',
-      text: "This paragraph argues before it describes. Coketown is a triumph of fact, and the sameness of streets and inhabitants is presented as a product of shared hours, pavements and work rather than a defect in the people who live there.",
-    },
-    {
-      kind: 'warning',
-      text: "Smoke as evil and dye as sin is the over-reading to avoid. State the literal function first, industrial exhaust that also figures entrapment, and note that the chapter concedes comforts of life abroad, which decorative prose would never anticipate.",
-    },
-    {
-      kind: 'relevance',
-      text: "Descriptions of a workplace, a platform or a supply chain make the same kind of claim about how a system produces a condition. Asking what a description selects and omits turns a vivid passage into an argument you can evaluate.",
-    },
-    {
-      kind: 'key',
-      text: "The pistons work like the head of an elephant in a state of melancholy madness, and the smoke trails as serpents that never get uncoiled. The figures give machinery the attributes of living beings and of a knot that will not come undone.",
-    },
+    {kind: 'key', text: "This setting is an argument before it is a description: Coketown is called a triumph of fact, with no greater taint of fancy in it than Mrs. Gradgrind herself. The sentence supplies the thesis, and the famous paragraph that follows converts scenery into inference about how industrial organisation manufactures a way of living."},
+    {kind: 'key', text: "Brick would have been red if the smoke and ashes had allowed it, so the town's colour is an effect of its own industry rather than a fact about building materials. A description that reports a colour and stops has taken the surface reading; noticing the conditional is what turns the sentence into a claim about causation."},
+    {kind: 'key', text: "The smoke becomes interminable serpents that never got uncoiled, and the piston works monotonously up and down like the head of an elephant in a state of melancholy madness. Both figures give machinery the attributes of living things, and the serpent in particular imports a suggestion of something cursed or fallen, which the later comparison with a painted face reinforces as a period stereotype rather than neutral description."},
+    {kind: 'key', text: "The sameness clause is where the argument becomes explicit. Streets are all very like one another, their inhabitants equally like one another, doing the same work at the same hours. Sameness is presented as an effect of schedules and pavements rather than a defect of the people, and that distinction decides how the claim should be paraphrased in your paragraph."},
+    {kind: 'warning', text: "The paragraph concedes a counterweight, since against them were to be set off comforts of life which found their way all over the world. An interpretive claim about this setting has to account for that concession rather than skip it, and the presence of an anticipated objection is also the best answer to anyone who calls the passage merely decorative."},
   ],
   '40': [
-    {
-      kind: 'key',
-      text: "The narration offers symbols as proposals rather than keys. The rose may serve, let us hope, to symbolise some sweet moral blossom, and the modals with the indefinite some leave the reader watching what the object does instead of decoding it.",
-    },
-    {
-      kind: 'warning',
-      text: "A reading no passage could refute is an over-reading. Chapters I and II never connect the rose to Hester and she never sees it, so the escape claim has no supporting link and no condition under which it would fail.",
-    },
-    {
-      kind: 'relevance',
-      text: "Unfalsifiable interpretation is common outside literature, in cultural commentary and brand analysis. Completing the sentence, if the evidence were this I would abandon my claim, is a cheap and effective test on any reading.",
-    },
-    {
-      kind: 'key',
-      text: "The letter is described through its effect on spectators, since it had the effect of a spell, taking her out of the ordinary relations with humanity. Its isolating power is produced by a crowd's reading as much as by the embroidery.",
-    },
+    {kind: 'key', text: "A symbol is a concrete thing in a text that carries significance beyond itself, and the danger of symbolic reading is claiming meanings the text does not authorise. This novel is unusually useful for practice because its narration proposes meanings openly and hedges them, which gives you something to test rather than something to decode."},
+    {kind: 'key', text: "Take the rose at the end of chapter one. The narrator hopes it may serve to symbolise some sweet moral blossom, or to relieve the darkening close of a tale of human frailty and sorrow. The modals carry the argument: may serve, let us hope, some. An emblem is offered as a proposal with two possible jobs rather than fixed as a key."},
+    {kind: 'key', text: "In chapter two the letter is described through its effects on spectators, and the decisive clause is social. The embroidered letter had the effect of a spell, taking Hester out of the ordinary relations with humanity and enclosing her in a sphere by herself. Its power is produced by a crowd reading a punishment as much as by her needlework."},
+    {kind: 'warning', text: "The claim that the rose symbolises Hester's hope of escape cannot be defeated by anything in the text, and that is the operational sign of an over-reading. She never sees it here, and the narrator assigns it to the prisoner at the door and to the reader's consolation. Natural objects carry meaning readily, so the objection is evidential, not about nature."},
+    {kind: 'key', text: "The weeds reading is stronger because the narration supplies its own warrant. The prison is called the black flower of civilised society, so institutions and plants are compared, and the weeds evidently found something congenial in the soil. Phrase the claim as a resemblance the passage draws, then ask what further evidence would overturn it."},
   ],
 };

@@ -15,11 +15,15 @@ describe('Professor Citachka notes', () => {
 
  it('gives every covered lesson a note set worth reading', () => {
   for(const [key,tips] of Object.entries(lessonTips)){
-   expect(tips.length,`${key} has too few notes`).toBeGreaterThanOrEqual(3);
+   expect(tips.length,`${key} has too few notes`).toBeGreaterThanOrEqual(4);
    expect(tips.length,`${key} has too many notes`).toBeLessThanOrEqual(5);
    for(const tip of tips){
     expect(isProfessorTipKind(tip.kind),`${key} has an unknown kind`).toBe(true);
-    expect(tip.text.trim().length,`${key} has a note that says nothing`).toBeGreaterThan(60);
+    /* A note is a paragraph, not a caption. The floor is set high on purpose: a
+       one-line aside reads as decoration and gets skipped, while the length here
+       forces the note to carry a reason, a number or an example. */
+    expect(tip.text.trim().length,`${key} has a note that says too little`).toBeGreaterThanOrEqual(280);
+    expect(tip.text.trim().length,`${key} has a note that rambles`).toBeLessThanOrEqual(700);
    }
   }
  });
@@ -35,6 +39,6 @@ describe('Professor Citachka notes', () => {
   /* A floor rather than an exact count: content lands subject by subject, and a
      test that had to be edited on every addition would be deleted rather than
      maintained. Raise this number as coverage grows; never lower it. */
-  expect(Object.keys(lessonTips).length).toBeGreaterThanOrEqual(163);
+  expect(Object.keys(lessonTips).length).toBeGreaterThanOrEqual(240);
  });
 });

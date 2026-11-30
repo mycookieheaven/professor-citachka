@@ -11,699 +11,283 @@ export const subject = 'literature';
 
 export const tips: Record<string, ProfessorTip[]> = {
   '41': [
-    {
-      kind: 'key',
-      text: 'Lettering the line-endings of Milton\'s sonnet XVI gives A B B A A B B A for the octave and C D E C D E for the sestet, so the rhyme announces the turn at line nine before anyone has paraphrased the argument.',
-    },
-    {
-      kind: 'fun',
-      text: 'In this sonnet the reply to the blind speaker\'s complaint comes from a virtue: \'patience\' is capitalised and given the verbs, which is why \'They also serve who only stand and waite\' reads as an answer rather than as resignation.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Every fixed form you meet later, a villanelle, a sestina, a ghazal, works the same way: the constraint forces a choice, and the choice can be read. Describe the scheme before you decide what the poem means.',
-    },
-    {
-      kind: 'warning',
-      text: 'Watch for the summary that adds, as an afterthought, that the poem happens to be a sonnet, as though the two facts lived in different rooms. Rewrite both halves as one continuous voice, and see whether question and answer collapse together.',
-    },
+    {kind: 'key', text: 'The octave letters as ABBAABBA because \'prevent\' answers \'bent\' and \'chide\' answers \'hide\', while the sestet letters as CDECDE, with \'best\' returning in \'rest\' and \'State\' in \'waite\'. Lettering the endings is an observation anyone can repeat; the turn at line nine is a reading built on that observation. Do the first, then defend the second, and the structure stops being an impression.'},
+    {kind: 'key', text: 'The answer arrives from a virtue. \'But patience to prevent / That murmur, soon replies\' gives the consolation to a figure the complainant has summoned, so the poem can be read as a self that argues itself round. Notice too that \'fondly\' means foolishly here, not tenderly: the speaker has already called his own question a mistake before anyone corrects him.'},
+    {kind: 'fun', text: 'A fourteen line poem buys compression, and this one spends it on allusions. \'Talent\' carries the parable of the buried money and \'day-labour\' the parable of the labourers hired at the eleventh hour, so two words import two whole narratives the sonnet has no room to tell. The argument about service arrives already weighted by scripture.'},
+    {kind: 'relevance', text: 'A villanelle\'s two refrains and a sestina\'s six end words run on the same principle: the rule fixes which words must return, and every return lands with the emphasis the rule gave it. Describing that machinery before interpreting it is a habit worth carrying into any fixed form you meet later, in any language.'},
+    {kind: 'warning', text: 'The distractor claims the rhyme runs continuously, which one pass over the line endings refutes, since \'need\' answers nothing in the octave. The subtler failure is summarising the argument and then mentioning the sonnet as packaging. Rewrite the halves as continuous prose; if question and answer collapse into one voice, the division was doing the work.'},
   ],
   '42': [
-    {
-      kind: 'key',
-      text: 'Responsibility needs a rival path. Banquo hears the same prophecy, reads it as a warning and is not moved to murder, so the witches\' words are shown inside the play to be resistible.',
-    },
-    {
-      kind: 'fun',
-      text: 'Macbeth\'s first response to the prophecy is patience: \'If chance will have me king, why, chance may crown me, / Without my stir.\' Duncan\'s naming of Malcolm as Prince of Cumberland is the plot\'s move that makes waiting impossible.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Separating suggestion, pressure and choice is the same analysis a tribunal performs, and the question it asks is always this one: what alternative was visible to the person at the moment of acting?',
-    },
-    {
-      kind: 'warning',
-      text: 'Calling Macbeth \'too ambitious\' and stopping there turns the prophecy into a trap and the character into a type. Ask instead what he could have done otherwise, at which moment, and on what evidence in the scene.',
-    },
+    {kind: 'key', text: 'Banquo is the play\'s control case, and the lesson\'s decisive evidence. He hears the same greeting, reads it as a warning, and is not moved to murder, so the prophecy is shown on stage to be resistible. A responsibility claim needs a rival path, and this one is supplied in the same scene rather than left to the reader\'s imagination.'},
+    {kind: 'fun', text: 'Macbeth\'s first policy is inaction: \'If chance will have me king, why, chance may crown me, / Without my stir.\' Duncan then names Malcolm Prince of Cumberland, and the option he had chosen disappears. The plot withdraws the alternative rather than the character losing it, which is a structural move and not a trait of temperament.'},
+    {kind: 'key', text: 'Read the grammar of the aside before trusting its content. \'This supernatural soliciting / Cannot be ill; cannot be good\' is a man weighing two cases, and \'My thought, whose murder yet is but fantastical\' reports a wish rather than a plan. A soliloquy is addressed to an audience as well as to the self, so it is evidence with a bias.'},
+    {kind: 'warning', text: 'The lazy verdict, that he is too ambitious, converts hamartia into a moral defect and the prophecy into a trap. The Greek word names a missing of the mark and need not mean vice at all, which is why Butcher\'s nineteenth century rendering gives \'not by vice or depravity, but by some error or frailty\'. Ask instead what he could have done otherwise, at which moment, and on what evidence visible in that scene.'},
+    {kind: 'relevance', text: 'What a tribunal asks about pressure is the question Act 1 stages: what alternative was visible to the person at the moment of acting? Suggestion, social pressure and choice have to be separated before blame is assigned, and the separation is what makes a verdict arguable rather than merely emphatic. Banquo\'s refusal is exactly the kind of evidence such a question turns on.'},
   ],
   '43': [
-    {
-      kind: 'key',
-      text: 'Comedy runs a sequence: a confusion is manufactured, an obstruction is exposed, a community is corrected and then renewed. Twelfth Night shows the bill, since Olivia says of Malvolio, \'He hath been most notoriously abus\'d.\'',
-    },
-    {
-      kind: 'fun',
-      text: 'Malvolio reads one line as addressed to himself, \'Some are born great, some achieve greatness, and some have greatness thrust upon \'em\', and he supplies the whole conclusion before he has any evidence at all.',
-    },
-    {
-      kind: 'warning',
-      text: 'Misreading the letter is the trick\'s mechanism, and it is not evidence that the punishment was deserved. What exceeds the joke is the change of scale, from a letter to confinement in a dark room and a mock exorcism.',
-    },
-    {
-      kind: 'relevance',
-      text: 'When a group prank escalates past what the joke required, the test is the one this play stages: distinguish the device\'s purpose from what the device became, and notice who is still on stage at the end.',
-    },
+    {kind: 'key', text: 'Comedy runs a sequence: a confusion is manufactured, an obstruction is exposed, a community is corrected and renewed. Twelfth Night shows the machinery and then the bill, since the correction of Malvolio runs from a forged letter to a dark room and a false priest, and Olivia\'s \'He hath been most notoriously abus\'d\' arrives after he has already left the stage promising revenge on the whole pack of them.'},
+    {kind: 'fun', text: 'The letter orders its own reading: \'If this fall into thy hand, revolve\'. Malvolio then meets a riddle that will not decode, \'M.O.A.I. doth sway my life\', and settles it instantly in his own favour while Fabian calls out \'A fustian riddle!\' The joke is interpretive, and the space between the evidence and his conclusion is where the comedy sits, which is why it doubles as a lesson in reading.'},
+    {kind: 'key', text: 'Compare the two deceptions by asking who pays. Viola\'s disguise costs her the power to declare her love and ends in marriage; Maria\'s forgery costs Malvolio his liberty, his dignity and his office, and it ends in her marriage to Sir Toby. She is rewarded in the same scene in which her victim is exiled, and that accounting is the strongest evidence that the play\'s renewal is unevenly distributed.'},
+    {kind: 'relevance', text: 'Fabian\'s aside, \'If this were played upon a stage now, I could condemn it as an improbable fiction\', shows the play measuring its own device. The questions transfer to any group prank or workplace joke: who laughs, who pays, and what the ending repairs. A joke that is funny and also cruel needs both facts reported, not one of them suppressed.'},
+    {kind: 'warning', text: 'The distractor offers Malvolio\'s misreading as evidence that the joke is on his reading, which confuses the trick\'s mechanism with its excess. Folly explains why the trap works, not how far it should run. The evidence of excess is a change of scale and setting: bound in darkness, visited by a clown dressed as Sir Topas, and judged by a character who was not present at the letter.'},
   ],
   '44': [
-    {
-      kind: 'key',
-      text: 'Familiarity is the point of the uncanny. That sinister building stands on an ordinary shopping street with \'an air of invitation\', so the horror comes from what the description withholds rather than from anything supernatural.',
-    },
-    {
-      kind: 'fun',
-      text: 'Enfield cannot say what is wrong with Hyde: \'He must be deformed somewhere; he gives a strong feeling of deformity, although I couldn\'t specify the point.\' The failure of the description is the effect, not a flaw in it.',
-    },
-    {
-      kind: 'warning',
-      text: 'Do not convert a character\'s judgement into a fact about the fictional world. \'Down-right detestable\' is Enfield\'s reaction, and a witness in this novella could report a fog and a door but not the meaning he attaches to them.',
-    },
+    {kind: 'key', text: 'Read what the house description withholds: two storeys, no window, \'nothing but a door on the lower storey and a blind forehead of discoloured wall\', and a door with \'neither bell nor knocker\'. Nothing there is supernatural. A building nobody uses is a fact about property in a modern city, and the dread is produced by the withheld explanation, not by any impossibility.'},
+    {kind: 'fun', text: 'Enfield\'s failure is the most quoted effect in the book: \'He must be deformed somewhere; he gives a strong feeling of deformity, although I couldn\'t specify the point.\' An impression is asserted and its cause denied in the same breath, and the observer\'s reliability is quietly put in question, which is how the uncanny works without a monster on the page.'},
+    {kind: 'key', text: 'The moral allegory has real support in Jekyll\'s \'man is not truly one, but truly two\', and it still has to explain the novella\'s doors and keys. If Hyde is simply the visible sign of hidden sin, why spend so much energy on locked cabinets and disused entrances? The strongest readings admit both, since the split life is moral and its outermost marks are architectural.'},
+    {kind: 'warning', text: '\'Something down-right detestable\' is Enfield\'s reaction, not a fact about the fictional world. Turning atmosphere into evidence is the characteristic error of Gothic criticism, and the corrective is procedural: ask what a witness could actually report. In this novella the witnesses are lawyers, servants and doctors, and they can testify to a fog and a door.'},
+    {kind: 'relevance', text: 'Public arguments about dangerous buildings, neglected patients or unexplained deaths run the same test. An impression of wrongness is where inquiry starts, and an account that can name no locatable cause is not yet evidence. Saying so plainly is a service, since unspecified wrongness is precisely what rumour trades in and what an inquiry exists to replace.'},
   ],
   '45': [
-    {
-      kind: 'key',
-      text: 'Unreliability is a diagnosis with criteria, and the strongest here is inference outrunning evidence: the governess moves from Mrs Grose\'s remark that Quint was \'much too free\' to a claim about what a dead woman wished.',
-    },
-    {
-      kind: 'fun',
-      text: 'Douglas warns the company that \'the story won\'t tell ... not in any literal, vulgar way\', and nobody can supply the governess\'s name. The frame installs the doubt before a single figure has been seen.',
-    },
-    {
-      kind: 'warning',
-      text: 'Heightened vocabulary shows intensity of feeling; it does not show that a conclusion has outrun its grounds. A refusal to corroborate, \'I won\'t tell tales\', neither confirms nor refutes the account either.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Testimony in a hearing or a news report is sifted the same way: statements checked against one another, inferences checked against what they rest on, and the strength of each check stated honestly.',
-    },
+    {kind: 'key', text: 'The frame does the doubting before a figure appears. Douglas warns the company that \'the story won\'t tell ... not in any literal, vulgar way\', and when a guest asks for the governess\'s name, nobody can supply it. An unnamed witness inside a manuscript introduced as unsuitable for literal reading is a device for making the reader hold the account at a distance.'},
+    {kind: 'key', text: 'Here is the lesson\'s answer in one move. Mrs Grose says Quint was \'much too free\', and the governess replies at once, \'It must have been also what she wished!\', turning a fact about a man into a claim about a dead woman\'s wishes. Inference has been announced as proof, and marking that announcement wherever it happens is the most productive habit this story can teach.'},
+    {kind: 'fun', text: 'The narration describes a state and claims perfect knowledge of it in one sentence: \'Of course I was under the spell, and the wonderful part is that, even at the time, I perfectly knew I was.\' Earlier the whole beginning is \'a succession of flights and drops, a little seesaw of the right throbs and the wrong\', which is emotional honesty of a kind that undercuts the later confidence.'},
+    {kind: 'warning', text: 'Superlatives and a heightened vocabulary show intensity of feeling and shape a description; they do not show a conclusion outrunning its grounds, and the distractor\'s reasoning stops there. A refusal to corroborate cuts neither way: Mrs Grose\'s \'I won\'t tell tales\' supplies atmosphere rather than facts. Name the leap, not the volume.'},
+    {kind: 'relevance', text: 'Testimony is sifted this way in a hearing or a report: statements checked against one another, inferences checked against what they rest on, and the strength of each check stated honestly. Rhetoric is suggestive rather than decisive because every witness shapes an account, so the decisive question remains what follows from what.'},
   ],
   '46': [
-    {
-      kind: 'key',
-      text: 'Realism locates moral significance in ordinary particulars. Eliot\'s narrator apologises for a hero who was \'palpably and unmistakably commonplace\' and then argues that attention to such a life is what the form is for.',
-    },
-    {
-      kind: 'fun',
-      text: 'An apology turns into a census argument: \'At least eighty out of a hundred of your adult male fellow-Britons returned in the last census are neither extraordinarily silly, nor extraordinarily wicked, nor extraordinarily wise.\'',
-    },
-    {
-      kind: 'warning',
-      text: 'Not every object is a symbol. The snow in the burial scene is snow until a contrast or a recurrence earns it meaning, so ask what a detail reveals about a person rather than what mood it manufactures.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Eliot\'s claim that the artist\'s greatest benefit is the extension of our sympathies is the argument still made for reading fiction at all, and it explains why the form prefers one life to a statistic.',
-    },
+    {kind: 'key', text: 'Eliot\'s narrator apologises for a hero who was \'palpably and unmistakably commonplace\', and the apology is an argument. Realism is best understood as a claim about where moral significance lives, and the claim is that it lives in ordinary particulars, in \'dull grey eyes\' and \'a voice of quite ordinary tones\', rather than in exceptional cases.'},
+    {kind: 'fun', text: 'An apology turns into a census. \'At least eighty out of a hundred of your adult male fellow-Britons returned in the last census are neither extraordinarily silly, nor extraordinarily wicked, nor extraordinarily wise.\' A statistical majority is used to make ordinariness the human standard, which is a strange and effective way for a novelist to begin a defence of fiction.'},
+    {kind: 'key', text: 'The burial scene\'s weight sits in one uncommented detail: Patty \'was pale and trembling, but she clasped his hand more firmly as the coffin went down, and gave no sob.\' A child understands what has happened, and the narrator declines to say so. The silence transfers the judgement to the reader, where it is harder to refuse than a lament would be.'},
+    {kind: 'warning', text: 'Snow is snow until a contrast earns it meaning. Treating every object as a symbol makes the snow purity and the snuff-box mortality, and that habit replaces the text\'s evidence with the reader\'s ingenuity. Ask instead what a detail reveals about a person, and check whether it appears once in passing or returns under pressure.'},
+    {kind: 'relevance', text: 'In the essay on German social life Eliot argues that the artist\'s greatest benefit is \'the extension of our sympathies\', because appeals to statistics require \'a sympathy ready-made\' while a picture of particular life \'surprises even the trivial and the selfish into that attention\'. That is still the standard defence of reading fiction, and it explains the preference for one life over a percentage.'},
   ],
   '47': [
-    {
-      kind: 'key',
-      text: 'An arc claim needs a capacity exercised under pressure. Jane\'s growth shows in her refusing Rochester and later St John Rivers on reasons she states aloud, and each refusal visibly costs her something.',
-    },
-    {
-      kind: 'fun',
-      text: 'Jane\'s first question, \'Why could I never please?\', names the problem the novel then spends its length answering, which is one reason its retrospective narrator makes the arc so legible.',
-    },
-    {
-      kind: 'warning',
-      text: 'Moving a character from Gateshead to Lowood to Thornfield is sequence, not growth. Settings can change without the self changing, so name the scene in which the capacity is tested.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Interviews and personal statements ask for an arc claim, and the checkable version is always this one: a capacity, a test, a cost, and a settlement a reader can point at in the evidence.',
-    },
+    {kind: 'key', text: 'An arc claim needs a capacity exercised under pressure. Jane learns to state and defend claims about herself, from \'I am not deceitful\' to Mrs Reed to \'my spirit that addresses your spirit\' to Rochester, and the proof is that she refuses Rochester and later St John Rivers on reasons she says aloud, with a visible cost each time.'},
+    {kind: 'key', text: '\'Reader, I married him\' is contested for a reason the lesson names: the word order makes her the acting subject, while the plot has arranged the conditions, an inheritance that makes her an equal and a fire that removes the obstacle. So the settlement is part luck and part choice, and the question is whether the ending completes the self or merely accommodates it.'},
+    {kind: 'fun', text: 'Jane\'s first question, \'Why could I never please?\', names the problem the whole novel then answers, and the retrospective narrator makes the answer legible. Helen Burns offers the rival claim, \'Life appears to me too short to be spent in nursing animosity or registering wrongs\', and Jane\'s later theory, \'they must have action; and they will make it if they cannot find it\', is her reply to it.'},
+    {kind: 'warning', text: 'The distractor mistakes movement for growth. Moving from Gateshead to Lowood to Thornfield is sequence, and a character can be relocated without changing at all. Name the scene in which a capacity is tested at a cost, and compare conduct before and after in circumstances that are genuinely comparable, or the arc is only a floor plan.'},
+    {kind: 'relevance', text: 'The genre declares what it follows: Goethe\'s narrator says of his hero that \'we shall even pass over several years\' and take him up again in activity, since once the matter is decided the eye turns away. Interviews, references and personal statements make the same demand, for a capacity, a test, a cost and a settlement a reader can point at.'},
   ],
   '48': [
-    {
-      kind: 'key',
-      text: 'Internal contradiction does the work here: the proposal claims to aim at relieving the poor, yet its arithmetic, \'the mother will have eight shillings neat profit\', multiplies the harm. That incoherence identifies the persona.',
-    },
-    {
-      kind: 'fun',
-      text: 'Swift never breaks character. Nothing in the pamphlet announces a joke, so a reader has to reconstruct the norm that makes the proposal outrageous, which is why the piece is still taken at face value.',
-    },
-    {
-      kind: 'warning',
-      text: 'Exaggeration alone does not prove irony, since a reformer can exaggerate in earnest. Look for a contradiction between the stated aim and the means, together with the removal of the speaker\'s own interest.',
-    },
+    {kind: 'key', text: 'The persona is identified by arithmetic, not by tone. The pamphlet claims to aim at \'relieving the poor\', then computes that with a nursing cost of \'two shillings\' against \'ten shillings for the carcass of a good fat child\', \'the mother will have eight shillings neat profit\'. A stated aim contradicted by the means is the strongest internal evidence that the speaker is not Swift.'},
+    {kind: 'key', text: 'The hinge sentence concerns landlords, \'as they have already devoured most of the parents, seem to have the best title to the children\'. That verb does the work: the proposal literalises a metaphor that rent and absentee ownership had already made true, so the cannibalism proposed is a figure for a cannibalism in operation. Miss that and the piece looks like mere monstrosity.'},
+    {kind: 'fun', text: 'Nothing in the pamphlet announces a joke, and the persona stays lucid and calm throughout. Set that beside Gulliver, whose derangement is itself the signal, and the contrast is instructive: in the Travels the frame is carried by the narrator\'s condition, while here it must be reconstructed by the reader from the text\'s own contradictions.'},
+    {kind: 'warning', text: 'Exaggeration alone proves nothing, since a reformer may exaggerate a remedy in earnest. The distractor relies on that weak signal. Two harder tests decide the question: incoherence between the stated aim and the means, and the removal of the speaker\'s own interest in the closing claim that he has \'no children, by which I can propose to get a single penny\'.'},
+    {kind: 'relevance', text: 'Satire is co-opted whenever a persona\'s words are detached from the work\'s norm and repeated sincerely, which is a live risk with a screenshot and no context. The defence is internal rather than biographical: point at the hinge sentence, the arithmetic, the disclaimer, and ask a reader what the literal reading must do with them.'},
   ],
   '49': [
-    {
-      kind: 'key',
-      text: 'A comparison becomes an argument when one claim covers both texts. Here it is that a respectable house conceals a life and offers an explanation that is true but useless, such as \'Some of the servants, very likely ... perhaps Grace Poole.\'',
-    },
-    {
-      kind: 'fun',
-      text: 'Both thresholds are described by what they lack: Jane finds \'two rows of small black doors all shut\' in a dim corridor, and the Jekyll door has \'neither bell nor knocker\'. The shared detail makes the difference in blame visible.',
-    },
-    {
-      kind: 'warning',
-      text: 'Two short essays joined by a connective is juxtaposition, not comparison. Check that every paragraph contains both texts, and that the claim you make could be defeated by something in one of them.',
-    },
+    {kind: 'key', text: 'The claim has to cover both texts at once: a respectable house contains a section that hides a life, and an ordinary explanation is offered that is true but useless. Mrs Fairfax\'s \'Some of the servants, very likely ... perhaps Grace Poole\' is exactly that, since Grace Poole is genuinely the person heard and the answer explains nothing that matters.'},
+    {kind: 'fun', text: 'Both thresholds are described by what they refuse. Jane finds a passage \'narrow, low, and dim\' with \'two rows of small black doors all shut\', like \'a corridor in some Bluebeard\'s castle\', and Stevenson\'s door has \'neither bell nor knocker\' under \'a blind forehead of discoloured wall\'. In each case the omission is the description, and the shared detail makes the difference in blame visible.'},
+    {kind: 'key', text: 'Formulate the questions before gathering the evidence. How is the threshold described, what sound marks the hidden occupant, what explanation is offered, and is it adequate? Under the second heading Jane gives a laugh that is \'curious ... distinct, formal, mirthless\', and Stevenson gives footsteps at night and a small figure who tramples a child. Alternating the texts under one heading prevents serial summary.'},
+    {kind: 'warning', text: 'Two mini essays joined by a connective paragraph is juxtaposition, not comparison. The check is mechanical: every paragraph must contain both texts. The second failure is announcing that both works explore duality, which is a topic rather than a claim and predicts nothing. Specify a mechanism and a consequence, and say what would falsify it.'},
+    {kind: 'relevance', text: 'Difference assignment is what gives a comparison its purchase, and it transfers to reviews, tender evaluations and research abstracts: name the respect in which two things resemble each other, the respect in which they diverge, and the consequence of the divergence. A comparison with no stated difference has no explanatory work to do.'},
   ],
   '50': [
-    {
-      kind: 'key',
-      text: 'A thesis predicts something. Naming a claim, a place in the text and a rival reading, as the Macbeth sentence does with Act 1 and the soliloquies, is a position; \'responsibility in Macbeth\' is only a topic.',
-    },
-    {
-      kind: 'warning',
-      text: '\'Some might say Macbeth was fated, but I think he chose\' costs nothing and cites nothing. A real counterargument gives the rival its best evidence, says what follows if it is right, answers it, and concedes what it gets right.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Memos and reviews improve by the same four moves: state the rival at full strength, locate your evidence, answer it, and concede. An objection nobody could have made is a paragraph spent for nothing.',
-    },
-    {
-      kind: 'fun',
-      text: 'Every paragraph needs a warrant, and that is where most essays thin out: a quotation followed by a generalisation leaves the inference unstated, so a reader cannot tell whether the evidence supports the claim.',
-    },
+    {kind: 'key', text: 'A thesis predicts something. \'Responsibility in Macbeth\' is a topic that can be developed in any direction. The lesson\'s model sentence names a claim, an act, an evidentiary kind in the soliloquies, and a counter-position in the prophecy as cause, and it is vulnerable, since a reader can point to the prophecy being literally fulfilled.'},
+    {kind: 'key', text: 'The counterargument has five moves: state the rival at full strength, give it its best evidence with locations, say what follows if it is right, answer with evidence the rival must accommodate, and concede what it gets right. Birnam Wood and the man not born of woman are the rival\'s best evidence, so they must appear in the paragraph rather than be avoided.'},
+    {kind: 'fun', text: 'Every paragraph needs a warrant, and that is where essays thin out. A quotation followed by a generalisation leaves the inference unstated, so a reader cannot tell whether the words support the claim or merely sit beside it. The warrant is one sentence of explanation, and it is the difference between using evidence and displaying it.'},
+    {kind: 'warning', text: '\'Some might say Macbeth was fated, but I think he chose\' costs nothing, cites nothing and can be answered by anyone. That is the decorative counterargument, and it is worse than no objection at all because it consumes a paragraph while proving that the essay has not yet found its rival. Give the rival the best case its holders would recognise.'},
+    {kind: 'relevance', text: 'Memos, reviews and reports improve by the same moves: state the rival at full strength, locate your evidence, answer it, and concede what it gets right. A claim a reader could deny is the minimum for argument, and an objection nobody could have made is a paragraph spent for nothing. The concession is the part writers resist, and it is the part that makes the answer credible.'},
   ],
   '51': [
-    {
-      kind: 'key',
-      text: 'Narrative speed is a ratio, not a length. Chapter I of Persuasion covers a baronetcy, a marriage, a death, three daughters and a creeping debt as summary, and its only direct speech arrives late: \'Can we retrench?\'',
-    },
-    {
-      kind: 'fun',
-      text: 'Sir Walter\'s only book, taken up \'for his own amusement\', is the Baronetage. A single volume establishes his character, his class, his leisure and the debt that structures the opening of the novel.',
-    },
-    {
-      kind: 'warning',
-      text: 'A compressed passage is not a scene the author was too hurried to write. Summary installs the conditions a later scene will test, so ask what the compression makes possible before judging it thin.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Film and journalism set the same dial, and a montage of a decade followed by five minutes in one room tells you where the account believes its argument lives.',
-    },
+    {kind: 'key', text: 'Speed is a ratio, not a length. Chapter I of Persuasion delivers a baronetcy, a marriage, a death, three daughters and a creeping debt in roughly two thousand words, and its only direct speech arrives late, when Sir Walter asks \'Can we retrench? Does it occur to you that there is any one article in which we can retrench?\' Where the dial is set is an argument about what deserves attention.'},
+    {kind: 'fun', text: 'Sir Walter, we are told, \'for his own amusement, never took up any book but the Baronetage\', and that single sentence establishes his character, his class, his leisure and the instrument of his vanity. One volume does the work that a page of description would take, and the detail returns later as the measure of what the family has to lose.'},
+    {kind: 'key', text: 'Compression is interpretation. Choosing which decade to swallow and which afternoon to dilate is a claim about causality, and summary is where the narrator\'s authority is hardest to disguise: \'Vanity was the beginning and the end of Sir Walter Elliot\'s character\' is a judgement issued from outside, and a reader may contest it. Note the opinion before adopting it.'},
+    {kind: 'warning', text: 'The distractor reads the compression as evidence that the author is hurrying, which treats summary as a defective scene. Ask instead what the compression makes possible. Two thousand words of summary load a single question about retrenching so that one sentence lands with the weight of a family\'s decline, and staging three decades would have spent that force.'},
+    {kind: 'relevance', text: 'Film and journalism set the same dial, and the proportion is legible to an audience without any theory. A montage of a decade followed by five minutes in one room tells you where the account believes its argument lives, so when a report spends its space on the paperwork and not the death, that is a claim and not a neutral choice.'},
   ],
   '52': [
-    {
-      kind: 'key',
-      text: 'An ellipsis is a hole in story time and a pause stops the clock altogether. In \'The Dead\' the goodbyes are scene, the cab ride is ellipsis, and the closing paragraph dwells in a pause.',
-    },
-    {
-      kind: 'fun',
-      text: '\'Araby\' ends on a boy standing still rather than on an event: \'Gazing up into the darkness I saw myself as a creature driven and derided by vanity.\' The story\'s turn is a moment in which nothing is done.',
-    },
-    {
-      kind: 'warning',
-      text: 'Do not treat a gap as the author failing to write the missing scene, or a pause as decoration to be skipped. Both are choosable, and both carry a judgement about what cannot be told.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Editors cut for the same reason. What a report omits, a funeral here, an explanation there, shapes the reader as much as what it chose to include.',
-    },
+    {kind: 'key', text: 'An ellipsis is a hole in story time and a pause stops the clock altogether. In \'The Dead\' the goodbyes are given as scene, the cab ride is the ellipsis, and the closing paragraph dwells in a pause that never resumes. Locating those two absences turns a story from a sequence of events into a designed structure of withheld and dwelt upon material.'},
+    {kind: 'fun', text: '\'Araby\' ends on a boy standing still rather than on an event: \'Gazing up into the darkness I saw myself as a creature driven and derided by vanity; and my eyes burned with anguish and anger.\' The story\'s turn is a moment in which nothing is done, and the bazaar\'s anticlimax is what makes that pause possible. The understanding arrives without an action to carry it.'},
+    {kind: 'key', text: 'Watch the boundary being crossed without narration. The goodnights close in full conversational detail, then the text resumes at \'The morning was still dark\', with the journey gone. The snow then falls \'farther westward, softly falling into the dark mutinous Shannon waves\' until repetition becomes incantation rather than report, and no event follows it.'},
+    {kind: 'warning', text: 'Two inversions to avoid: treating a gap as the author failing to write a scene, and treating a pause as decoration to be skipped for the plot. Both are choosable, and both carry judgement. An ellipsis can preserve a character\'s privacy or model the way memory flattens a trauma, which is why what a text refuses to narrate can be its real violence.'},
+    {kind: 'relevance', text: 'Editors cut for the same reason, and readers respond the same way to the result. What a report omits, a funeral here, an explanation there, shapes the reader as much as what it chose to include, so the useful question about any account is not only what it says but which interval it declines to fill, and why that interval is the one left empty.'},
   ],
   '53': [
-    {
-      kind: 'key',
-      text: 'Poe\'s review of Hawthorne argues that unity of effect \'cannot be thoroughly preserved in productions whose perusal cannot be completed at one sitting\', which is a claim about conditions of reading rather than about quality.',
-    },
-    {
-      kind: 'fun',
-      text: '\'Wakefield\' compresses twenty years of self exile into a sentence: the husband takes lodgings in the next street and, \'without the shadow of a reason for such self-banishment, dwelt upwards of twenty years\'. Poe singled out this story.',
-    },
-    {
-      kind: 'warning',
-      text: 'Poe\'s polemic is a preference argued in a particular marketplace, not a rule that short beats long. Test the theory on the tales he praises instead of repeating his standing.',
-    },
+    {kind: 'key', text: 'Poe\'s premise is about conditions of reading rather than quality: unity of effect \'cannot be thoroughly preserved in productions whose perusal cannot be completed at one sitting\'. Grant the premise, since a single sitting really does concentrate attention, and then notice that it supports a claim about prose fiction, not a ranking of writers.'},
+    {kind: 'fun', text: '\'Wakefield\' compresses twenty years into a clause. The husband takes \'lodgings in the next street to his own house\' and, \'without the shadow of a reason for such self-banishment, dwelt upwards of twenty years\'. Poe praised precisely this tale for the skill with which \'an old idea, a well-known incident, is worked up or discussed\', which tells you what he valued.'},
+    {kind: 'key', text: 'The frame turns thinness into method: the narrator says \'this outline is all that I remember\', which converts a rumour into a licence to speculate. So the tale\'s centre of gravity is inference rather than event, and inference is the material that benefits most from confinement, since the reader is kept inside one question and cannot wander off.'},
+    {kind: 'warning', text: 'Poe\'s polemic is a preference argued in a particular marketplace, not a rule that short beats long, and the lesson warns against repeating his standing as though it were a finding. Test the theory on the tales he praises, where he himself notes \'a somewhat too general or prevalent tone\' and subjects \'insufficiently varied\'.'},
+    {kind: 'relevance', text: 'Compression changes what can be told, not merely how briefly it is told. A pitch, a briefing or a single sitting documentary buys intensity and a governing question, and it pays in extension, the slow accumulation by which a long work makes an ordinary life feel long. Knowing which of the two you are making is most of the craft.'},
   ],
   '54': [
-    {
-      kind: 'key',
-      text: 'Essais means attempts, and the name is the method: Montaigne tries a proposition in public and reports how it went, so the visible route matters as much as the conclusion, \'The soul that has no established aim loses itself.\'',
-    },
-    {
-      kind: 'fun',
-      text: 'The evidence in \'Of Idleness\' is a simile about untilled fields and a deliberately strange claim about women who conceive nothing producing formless flesh. Persuasion here works by recognition rather than by proof.',
-    },
-    {
-      kind: 'warning',
-      text: 'Treating the essay as a folder for a thesis, three points and a conclusion turns Montaigne\'s self description into padding. The digressions are the form\'s point, not a failure of focus.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Personal essays and opinion columns inherit this shape: a mind testing a claim on itself, with the writer\'s own conduct offered as the instance under discussion.',
-    },
+    {kind: 'key', text: 'Essais means attempts, and the name is the method: the writer tries a proposition in public and reports how it went. The thesis is available in one sentence, \'The soul that has no established aim loses itself\', and the value of the piece lies in the visible route to it rather than in the sentence, which a treatise could have stated and dropped.'},
+    {kind: 'fun', text: 'Trace the analogy and notice that nothing is proved. Untilled fields \'when grown rich and fertile by rest\' produce weeds; women who conceive nothing \'bring forth inanimate and formless lumps of flesh\'; minds unapplied \'run into a thousand extravagances\'. Each step is asserted, and the force comes from the sequence, so a reader who accepts the picture has accepted the conclusion.'},
+    {kind: 'key', text: 'Set Bacon\'s \'Of Studies\' beside it. \'Reading maketh a full man; conference a ready man; and writing an exact man\' is designed for extraction, with no visible speaker and no narrative of discovery, so it would be absurd to ask where Bacon changed his mind. Both are essays in the modern sense, and only Montaigne\'s is an essay in his own.'},
+    {kind: 'warning', text: 'Treating the essay as a folder for a thesis, three points and a conclusion turns Montaigne\'s self description into padding around a point he could have made in a line. That reading reverses the form\'s priorities, since the digressions and the confessions are the instrument. The opposite error, that an essay is merely a mood, discards the argument the digressions serve.'},
+    {kind: 'relevance', text: 'Personal essays and opinion columns inherit this shape: a mind testing a claim on itself, with the writer\'s own conduct offered as the instance under discussion. When such a column feels thin, the usual cause is that the writer has removed the route and printed only the destination, which is the one thing the form cannot spare.'},
   ],
   '55': [
-    {
-      kind: 'key',
-      text: 'A dated record knows only its own present. Everything later is invisible and everything elsewhere arrives late, which is why Dracula has to explain in a prefatory note how the papers \'have been placed in sequence\'.',
-    },
-    {
-      kind: 'fun',
-      text: 'Defoe\'s Journal of the Plague Year claims to be \'Written by a CITIZEN who continued all the while in London\' and is a retrospective fiction, so its frame is part of the evidence rather than packaging.',
-    },
-    {
-      kind: 'warning',
-      text: 'A diary voice is not the author\'s voice. Harker\'s opinions are Stoker\'s construction for the page, and reading Pepys\'s entries as plain autobiography mistakes a literary form for a person.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Group chats, email threads and case files produce the same effect: a reader can assemble more than any single writer knew, and knowing who saw what from where is the whole skill.',
-    },
+    {kind: 'key', text: 'A record knows only its own present. Dracula opens at \'3 May. Bistritz.\', dated and uncomprehending, so Harker reports the castle at its original weight and cannot organise the entries toward a meaning they will later have. That restriction is the form\'s technology, and no omniscient narration can imitate it, because the narrator can always look ahead.'},
+    {kind: 'key', text: 'An editor has to be invented, and the editor\'s claims belong to the fiction. Stoker supplies one in the prefatory note: \'How these papers have been placed in sequence will be made manifest in the reading of them\', and \'all the records chosen are exactly contemporary, given from the standpoints and within the range of knowledge of those who made them\'. Read that as evidence, not packaging.'},
+    {kind: 'fun', text: 'Diary scale is different from historical scale. Pepys can record a shilling spent on wine beside a national crisis and neither feels mis-scaled, since entries go down \'at the end of the last year I was in very good health\' and events have not yet been sorted by importance. Defoe\'s \'about the beginning of September, 1664\' uses an approximate date because that is how memory reports.'},
+    {kind: 'warning', text: 'Harker\'s opinions are not Stoker\'s, and Pepys\'s entries are not plain autobiography. Harker is a character invented to be wrong about what he sees, which is where the fear comes from, and while Pepys wrote in shorthand for himself, the published text is an editorial product. Reading a construction for a person mistakes the form for the author\'s diary.'},
+    {kind: 'relevance', text: 'Group chats, email threads and case files produce the same effect, and the same skill is required. A reader can assemble more than any single writer knew, and the useful questions are who wrote when, what had reached them by that date, and which document corrects another. Knowing who saw what from where is the whole of it.'},
   ],
   '56': [
-    {
-      kind: 'key',
-      text: 'Butler renders one Greek epithet as \'ingenious\' while Pope expands it into \'wisdom\'s various arts\'. Each is an interpretation that can be tested against the rest of the poem, not a lapse in either translator.',
-    },
-    {
-      kind: 'fun',
-      text: 'Pope opens on the man, \'The man for wisdom\'s various arts renown\'d\', while Butler opens on the verb of address, \'Tell me, O Muse\'. The poem\'s first emphasis is a decision each translator had to make.',
-    },
-    {
-      kind: 'warning',
-      text: 'Word count is no measure of fidelity, since languages differ in how much grammar one word carries. Asking whether a version sounds like the original is a judgement nobody without the source can make.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Arnold\'s question in On Translating Homer, in what faithfulness consists, is asked of every translation, of a treaty, a contract or a poem, and the answer always involves a stated loss.',
-    },
+    {kind: 'key', text: 'One Greek adjective combines many with turns, and the translators split it differently: Butler\'s \'ingenious\' makes it an inward quality of cleverness, Pope\'s \'for wisdom\'s various arts renown\'d\' makes it an outward reputation. Neither is a lapse. Each is a reading of the hero, and each can be tested against a poem about a man of devices who loses his companions at sea.'},
+    {kind: 'fun', text: 'Metre forces material into the line. Pope must add \'and razed her heaven-built wall\' to complete a rhyme with \'fall\', and his wanderer \'stray\'d\' so that he can pair it with states \'survey\'d\'. Butler has no couplet to fill, so he runs a long accumulating sentence, \'Many cities did he visit, and many were the nations\', and amplitude is carried by repetition rather than sound.'},
+    {kind: 'key', text: 'Compare the first emphasis, since it is a decision about what the poem is. Pope opens \'The man for wisdom\'s various arts renown\'d\', following the Greek noun. Butler opens \'Tell me, O Muse, of that ingenious hero\', which puts the weight on the act of telling. Both are defensible, and the difference is visible before a reader knows a word of Greek.'},
+    {kind: 'warning', text: 'Word count is no measure of fidelity, because languages differ in how much grammar one word carries, and the lesson\'s distractor fails exactly there. The opposite error is claiming that all versions are interpretations and therefore equally good. Asking whether a version sounds like the original is a judgement nobody without the source can make.'},
+    {kind: 'relevance', text: 'Arnold\'s question, \'in what faithfulness consists\', is asked of every translation, of a treaty, a contract or a poem, and the answer always involves a stated loss. A translator who names what had to be traded away is more useful than one who claims completeness, because the naming is what allows a reader to assess the version.'},
   ],
   '57': [
-    {
-      kind: 'key',
-      text: 'Moving from stage to page costs the enactment. The Lambs convert Macbeth\'s \'Methought I heard a voice cry\' into reported speech, so an audience that heard a man talking to himself becomes a reader who must be told.',
-    },
-    {
-      kind: 'fun',
-      text: 'The Lambs state the loss in their own preface: transplanted from its \'natural soil and wild poetic garden\', Shakespeare\'s language \'must want much of its native beauty.\' An adaptation that names its cost is easier to assess.',
-    },
-    {
-      kind: 'warning',
-      text: 'Grading an adaptation by counting what it omits cannot separate design from accident. Ask what the new medium had to add, attribution here and explanation there, and whether the stated aim justified it.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Every film of a novel and every summary handed to you at work is an adaptation, and the question is the same: what could not travel, and what was supplied in its place.',
-    },
+    {kind: 'key', text: 'Moving from stage to page costs the enactment. The Lambs turn \'Methought I heard a voice cry\' into \'Again he thought he heard a voice which cried\', so an audience that heard a man talking to himself becomes a reader who must be told. Three further changes arrive at once: the line breaks go, the rhythm goes, and a narrator explains what the hearing meant.'},
+    {kind: 'fun', text: 'The Lambs state the loss in their own preface, writing that Shakespeare\'s language, transplanted from \'its own natural soil and wild poetic garden\', \'must want much of its native beauty\'. An adaptation that names its cost is far easier to assess than one that claims to have kept everything, since the stated aim can then be checked against what the pages actually do.'},
+    {kind: 'key', text: 'Read the transfer in both directions to see the compensation. Prose must add attribution and sequence markers, which is why the retelling says \'again\' and \'still\', where a stage shows a body mid-collapse. The stage can supply simultaneity, Lady Macbeth\'s composure against her husband\'s unravelling, and it can let a silence do work that a narrator has to name.'},
+    {kind: 'warning', text: 'Grading an adaptation by counting what it omits cannot separate design from accident, and the Lambs\' lost blank verse is the clearest case, since the loss was unavoidable and admitted in the preface. Ask what the new medium had to add, and whether the stated aim justified it. In the comedies the loss is different again, since a prose summary must explain who is pretending to be whom.'},
+    {kind: 'relevance', text: 'Every film of a novel and every summary handed to you at work is an adaptation, and the question is always the same: what could not travel, and what was supplied in its place. An adaptation is interpretable evidence about the original, because the adapter had to decide which features mattered enough to preserve by other means.'},
   ],
   '58': [
-    {
-      kind: 'key',
-      text: 'Review, scholarship, criticism and appreciation answer to different standards. A review may rest on a single reading because its audience wants a verdict before Thursday; scholarship must show provenance.',
-    },
-    {
-      kind: 'fun',
-      text: 'Poe closes his review of Hawthorne by admitting the form\'s limit, that the limits of his Magazine will not permit him to pay Hawthorne the full tribute of commendation. The constraint is printed inside the review.',
-    },
-    {
-      kind: 'warning',
-      text: 'Quoting a review as proof of what a novel means moves a timely verdict into the register of evidence. Citing it as a voice in the debate is legitimate; citing it as a demonstration is not.',
-    },
-    {
-      kind: 'relevance',
-      text: 'A product review, a peer reviewed paper and a feature article carry different authority, and the commonest public error is treating one of them as though it were another.',
-    },
+    {kind: 'key', text: 'Four registers, four standards. A review is a timely verdict, and Poe prints its constraint inside his own text: \'the limits of our Magazine will not permit us to pay him that full tribute of commendation\'. Scholarship establishes what a text is and what its words meant. Criticism moves between particular judgements and general principles. Appreciation makes value perceptible. Hear the register before judging the claim.'},
+    {kind: 'key', text: 'Johnson\'s Preface performs all four jobs in one document. The general law, \'Nothing can please many, and please long, but just representations of general nature\', is a contestable claim about why works endure. The particular judgement, that Shakespeare \'sacrifices virtue to convenience\', applies that law. The editorial reasoning refuses to treat corruptions as design. And the appreciation raises the tone when he admires.'},
+    {kind: 'fun', text: 'Arnold sets criticism a task beyond judging: \'to see the object as in itself it really is\'. That is a standard for the activity rather than a test for any single verdict, which is why it can be quoted approvingly by critics who disagree with every one of Arnold\'s own judgements about particular poets, and why the phrase survives as a motto rather than as a method.'},
+    {kind: 'warning', text: 'Quoting a review as proof of what a novel means moves a timely verdict into the register of evidence, and the distractor\'s answer, that journalists lack qualifications, misses the point. The problem is scope, not competence. Citing the review as a voice in the debate is legitimate; citing it as demonstration is not, because a short review was never built to carry it.'},
+    {kind: 'relevance', text: 'A product review, a peer reviewed paper and a feature article carry different authority, and the commonest public error is treating one of them as though it were another. The check is quick: what was this piece built to establish, and what would its author have had to do differently to establish the claim now being attributed to it?'},
   ],
   '59': [
-    {
-      kind: 'key',
-      text: 'A symbol earns its place by recurrence, acknowledgment and contrast. Ishmael builds the dread of white by accumulation and then refuses to close it, since whiteness is \'the very veil of the Christian\'s Deity\' and also the intensifier of appalling things.',
-    },
-    {
-      kind: 'fun',
-      text: 'Ishmael assembles the polar bear, the shark, the albatross and the pallor of death, then states the puzzle instead of the answer: \'not yet have we solved the incantation of this whiteness.\' The chapter models an honest symbol.',
-    },
-    {
-      kind: 'warning',
-      text: 'Symbolic over reach assigns meaning to every detail and replaces the text\'s evidence with the reader\'s ingenuity. Ask whether the association returns across separated scenes, and whether any passage resists it.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Advertising and political speech trade on built associations, and the test is the same one this chapter performs: is the meaning produced repeatedly by the material, or imported by the viewer?',
-    },
+    {kind: 'key', text: 'Three tests decide whether a symbol is earned: recurrence across separated passages, acknowledgment of the counter-case inside the text, and whether the reading can account for passages that resist it. Ishmael performs the second test openly, writing \'not yet have we solved the incantation of this whiteness\' and then offering explanations as questions rather than as answers.'},
+    {kind: 'key', text: 'The chapter states its own contradiction and refuses to resolve it: whiteness is \'at once the most meaning symbol of spiritual things, nay, the very veil of the Christian\'s Deity; and yet should be as it is, the intensifying agent in things the most appalling to mankind\'. A reading that settles on one half must explain why the text multiplies the other.'},
+    {kind: 'fun', text: 'The catalogue is where the dread is manufactured: the \'white-shrouded bear or shark\' whose colour imparts \'such an abhorrent mildness, even more loathsome than terrific, to the dumb gloating of their aspect\', the albatross, the pallor of death, and finally the image of \'the palsied universe lies before us a leper\'. The accumulation is the argument, and it precedes any interpretation.'},
+    {kind: 'warning', text: 'Symbolic over-reach assigns meaning to every detail and replaces evidence with ingenuity. The diagnostic is blunt: does the meaning survive if you delete the detail? An author\'s aside in an interview is equally weak support, since it reports an intention rather than what the words do. Ask whether the association returns across separated scenes, and whether a passage resists it.'},
+    {kind: 'relevance', text: 'Advertising and political speech trade on built associations, and the test is the one this chapter performs in public: is the meaning produced repeatedly by the material, or imported by the viewer? A brand that shows the same image in twelve contexts has manufactured a meaning, and a single suggestive frame has not.'},
   ],
   '60': [
-    {
-      kind: 'key',
-      text: 'The two strongest readings of \'The Yellow Wallpaper\' collide in the same final pages: \'I\'ve got out at last\' sits beside \'I am securely fastened now by my well-hidden rope\'. A reading must answer for its own best quotation\'s neighbours.',
-    },
-    {
-      kind: 'fun',
-      text: 'The narrator\'s objection to her treatment is stated early and plainly, \'Personally, I disagree with their ideas\', which is why a reading of the story as simple illness has to explain the cause the text names.',
-    },
-    {
-      kind: 'warning',
-      text: 'An objection stated weakly proves nothing. \'Some readers think she is simply mad, but\' costs nothing; give the rival its best quotation and then answer it with evidence a reader can locate.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Policy debates take the same shape: state the strongest case against your position, concede what it gets right, and say what evidence would change your mind.',
-    },
+    {kind: 'key', text: 'The two strongest readings collide inside the same final pages. \'I\'ve got out at last\' sits beside \'I am securely fastened now by my well-hidden rope\', so a reading that treats the ending as triumph has to explain away its own best quotation\'s neighbours, and a reading that treats it as collapse must explain the language of escape.'},
+    {kind: 'key', text: 'The objection to the illness reading is equally locatable. The narrator states her opposition plainly and early, \'Personally, I disagree with their ideas\', and adds that \'congenial work, with excitement and change, would do me good\', while John\'s authority is exhibited in one line, \'John laughs at me, of course, but one expects that in marriage.\' A reading that sees only breakdown must explain why the text names a cause.'},
+    {kind: 'fun', text: 'Notice how the ending shrinks the world as it seems to enlarge her: she no longer wants to go outside, \'because outside you have to creep on the ground\', and she must \'creep over him every time\'. The victory and the confinement are written in one vocabulary, which is why the story is such a good test of a reading that wants a verdict.'},
+    {kind: 'warning', text: 'A synthesis that mixes triumph and confinement can be unfalsifiable, and the objection that any such text could be described as refusing to choose is serious. Answer it by naming what would defeat you: an undisputed recovery, an exit, a coherent conversation, a return to ordinary practice. The author\'s stated purpose is evidence of aim, not of what the words do.'},
+    {kind: 'relevance', text: 'Policy debates take the same shape, and the discipline transfers exactly: state the strongest case against your position rather than a version its holders would disown, concede what it gets right, and say what evidence would change your mind. A concession nobody could disagree with is not a concession, and it buys no credibility.'},
   ],
   '61': [
-    {
-      kind: 'key',
-      text: 'One word changes the grammar of the stanza. \'And mark in every face I meet\' makes the walker the subject of his own reading, while the later reprint\'s \'A mark\' turns the line into a noun phrase and withdraws him from the act.',
-    },
-    {
-      kind: 'fun',
-      text: 'Printed apostrophes in \'charter\'d\', \'thro\'\' and \'mind-forg\'d\' are instructions to elide, holding the first three lines at eight syllables. In this poem punctuation is performance, not decoration.',
-    },
-    {
-      kind: 'warning',
-      text: 'Do not settle a variant by age alone. Name both witnesses, show what the difference changes in the sentence, and say what further evidence would reverse your reading.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Editing decisions in a newspaper or a contract work the same way: a spelling change that looks cosmetic can alter who is doing what to whom.',
-    },
+    {kind: 'key', text: 'One word changes the grammar of the stanza. \'And mark in every face I meet\' makes the walker the subject of his own act of reading, with marks of weakness and woe as what he finds. The reprint\'s \'A mark\' turns the line into a noun phrase, so the plural \'Marks\' must carry the sentence and the walker is withdrawn from the act of interpreting.'},
+    {kind: 'fun', text: 'The apostrophes are printed instructions to elide. In \'charter\'d\', \'thro\'\', \'mind-forg\'d\' and \'black\'ning\' the marks keep the first three lines at eight syllables and the fourth at seven, and the plate\'s capitals in \'every Man\', \'the Chimney-sweeper\'s cry\' and \'Marriage hearse\' treat those nouns as agents rather than scenery. Punctuation here is performance.'},
+    {kind: 'key', text: 'The witnesses can be named. The Notebook draft reads \'And [see del.] mark in every face I meet\', with the earlier word cancelled and the verb surviving, and it also preserves an opening later replaced, \'each dirty street\'. Two witnesses, one of them the poet\'s own draft, print a verb; the 1901 letterpress reprint prints a noun, long after Blake\'s death.'},
+    {kind: 'warning', text: 'Preferring the oldest witness reaches the right answer for the wrong reason. Say instead which witnesses give what, note that the plate transcription carries a \'no scan\' notice and is not the copper itself, and state what further evidence would reverse you. Some differences are inert, since \'appalls\' against \'appals\' changes the look of the page and not the sentence.'},
+    {kind: 'relevance', text: 'Editing decisions in a newspaper, a contract or a policy document work the same way, and a spelling change that looks cosmetic can alter who is doing what to whom. The habit worth keeping is comparative: place the two versions beside each other, read the sentence both ways, and describe the consequence before you defend a preference.'},
   ],
   '62': [
-    {
-      kind: 'key',
-      text: 'Milton\'s first sentence has no main verb until \'Sing\' in line six. Six line ends tell the ear to stop where the syntax has not finished, and that disagreement between the two units is the enjambment.',
-    },
-    {
-      kind: 'fun',
-      text: 'In the note on \'The Verse\' Milton claims his music \'consists only in apt Numbers, fit quantity of Syllables, and the sense variously drawn out from one Verse into another\'. He theorised his own line in print, against rhyme.',
-    },
-    {
-      kind: 'warning',
-      text: '\'Milton\'s enjambment imitates natural speech\' fails twice over: he defends his measure as an art recovered from Homer and Virgil, and a suspension of six lines is longer than any unit of speech.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Free verse and prose poetry inherit the argument, and so does any writer who breaks a sentence across two slides or two billboards: the break decides where the reader breathes.',
-    },
+    {kind: 'key', text: 'Milton\'s first sentence has no main verb until \'Sing\' in line six. Six line ends tell the ear to stop where the syntax has not finished, and that disagreement between the two units is the enjambment. The poem\'s stated aim, to \'assert Eternal Providence, / And justify the ways of God to men\', is the last thing the sentence reaches.'},
+    {kind: 'fun', text: 'Milton theorised his own line in print. In the note on \'The Verse\' the music \'consists only in apt Numbers, fit quantity of Syllables, and the sense variously drawn out from one Verse into another, not in the jingling sound of like endings\'. A poet who defends his measure against rhyme has told you the technique is an art, not an accident of composition.'},
+    {kind: 'key', text: 'Watch the inversion at lines 44 to 47: \'Him the Almighty Power / Hurled headlong flaming from th\' ethereal sky\'. The object closes one line, the agent and verb open the next, and \'To bottomless perdition\' arrives only after two lines of turbulence. The reader cannot parse the sentence until the line has been left behind, which is how the fall is felt as a delay.'},
+    {kind: 'warning', text: '\'Milton\'s enjambment imitates natural speech\' fails twice over: he defends his measure as an art recovered from Homer and Virgil, and a suspension of six lines is longer than any unit of speech. The subtler error is the mood-word, writing that the verse feels flowing without naming which phrase crosses which boundary. If you cannot name both, there is no observation.'},
+    {kind: 'relevance', text: 'Free verse, prose poetry and the line breaks of a script or a billboard inherit the argument. Any writer who breaks a sentence across two units is deciding where the reader breathes and which word arrives under pressure, and that decision is readable whether the unit is a line, a slide or a caption. Milton argued the case in print, and the note on \'The Verse\' is his brief.'},
   ],
   '63': [
-    {
-      kind: 'key',
-      text: 'A conceit organises a passage rather than decorating a line. The compasses work because they have exactly two parts with different motions, so the fixed foot is what makes the travelling foot\'s circle close.',
-    },
-    {
-      kind: 'fun',
-      text: 'Johnson objected in the Life of Cowley to wit that is \'a kind of discordia concors\', a combination of dissimilar images. The compasses are the standard example of the figure he was describing, which is why the two are set side by side.',
-    },
-    {
-      kind: 'warning',
-      text: 'Try substituting the image. Replace the compasses with a lighthouse and ask whether the poem still proves that constancy completes a circle; if it does not, the figure was doing argumentative work rather than ornament.',
-    },
+    {kind: 'key', text: 'A conceit organises a passage rather than decorating a line. The compasses work because they have exactly two members with different motions, so the fixed foot is what makes the travelling foot\'s circle close: \'Thy firmnes makes my circle just, / And makes me end, where I begunne.\' The figure is a machine whose parts must correspond to the claim\'s parts.'},
+    {kind: 'fun', text: 'Johnson\'s charge is precise and worth quoting exactly: wit of this kind is \'a kind of discordia concors\', and \'The most heterogeneous ideas are yoked by violence together\'. He adds that \'the reader commonly thinks his improvement dearly bought, and though he sometimes admires, is seldom pleased\'. His objection is not that the figure is unclear but that clarity was never its aim.'},
+    {kind: 'key', text: 'The compasses claim more than the earlier figures. Melting and gold beaten to \'ayery thinnesse\' say the lovers separate without breaking; the compasses say the separation is what makes the union legible, since the travelling foot draws nothing without the still one. That is why the last couplet can read as proof rather than as farewell, and it is exactly the strength Johnson attacks.'},
+    {kind: 'warning', text: 'The substitution test is the fastest diagnostic: replace the compasses with a lighthouse and see whether the poem still proves that constancy completes a circle. If it does not, the figure was doing argumentative work. Note also that answering Johnson by praising the image\'s ingenuity concedes his point, since ingenuity is the charge rather than the defence.'},
+    {kind: 'relevance', text: 'Analogies in policy and law are assessed the same way: count the parts of the comparison, check that each is assigned consistently, and see what conclusion the mapping licenses. A comparison that maps three parts neatly and a fourth arbitrarily is doing rhetoric at the fourth, and naming which part is unearned is the work of criticism in either field.'},
   ],
   '64': [
-    {
-      kind: 'key',
-      text: 'Sprung rhythm counts stresses, not syllables. A foot carries one stress and between one and four syllables, so \'shook foil\' sits inside a line whose syllable count tells you almost nothing about its beat.',
-    },
-    {
-      kind: 'fun',
-      text: 'Hopkins\'s own Preface claims sprung rhythm \'is the most natural of things\' and calls it the rhythm of common speech, a case few readers would make for \'Generations have trod, have trod, have trod\'.',
-    },
-    {
-      kind: 'warning',
-      text: 'Scanning these lines by syllables produces the wrong count and then the false verdict that the metre is free. Count stresses instead, and check whether four or five of them recur.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Any performance text, a speech or a song lyric, is built the same way: the beat is carried by stresses, and a syllable count will not tell you where the emphasis lands.',
-    },
+    {kind: 'key', text: 'Sprung rhythm counts stresses, not syllables. A foot carries one stress and between one and four syllables, so a line may hold four stresses across eleven syllables and still be regular. That is why \'shook foil\' registers as a shock: three stresses arrive close together inside a line the ear expected to flow, and the syllable count tells you nothing about it.'},
+    {kind: 'fun', text: 'Hopkins\'s Preface calls sprung rhythm \'the most natural of things\' and claims it is \'the rhythm of common speech and of written prose, when rhythm is perceived in them\'. It is worth testing that claim against \'Generations have trod, have trod, have trod\', since few readers would call that drumbeat the rhythm of ordinary talk.'},
+    {kind: 'key', text: 'The volta turns on five words, \'And for all this\', which concede the whole indictment of the octave before answering it, and the answering line is the only one whose stresses are comparatively spaced. At the close, \'ah! bright wings\' places an interjection in a slack position, and the Preface licenses exactly that: any number of weak syllables may be used for particular effects.'},
+    {kind: 'warning', text: 'Scanning these lines by syllables produces the wrong count and then the false verdict that the metre is free or irregular, which is the distractor\'s error. Count stresses and see whether four or five recur. A second error treats the published theory as proof of quality: a producer\'s account explains a procedure and does not guarantee its success.'},
+    {kind: 'relevance', text: 'Any performance text, a speech, a slogan or a song lyric, is built the same way: the beat is carried by stresses, and a syllable count will not tell you where the emphasis lands. Writers who read their work aloud are checking the same thing Hopkins theorised, which is where the stresses fall and which words crowd together.'},
   ],
   '65': [
-    {
-      kind: 'key',
-      text: 'In both witnesses checked, the closing quotation mark falls after \'truth beauty,\' so \'that is all / Ye know on earth, and all ye need to know\' sits outside the urn\'s reported speech. Who speaks it has to be argued.',
-    },
-    {
-      kind: 'fun',
-      text: 'The ode\'s first stanza is almost entirely questions, and its praises of permanence double as complaints: the figures cannot age because they cannot finish anything.',
-    },
-    {
-      kind: 'warning',
-      text: 'Inherited summaries say the urn delivers the last two lines as its message, but that cannot be produced from punctuation which does not enclose them. Give the marks their true state first, then argue.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Quotation marks carry legal and journalistic weight, and mistaking reported speech for the writer\'s own voice is the same error in a news report as in a poem.',
-    },
+    {kind: 'key', text: 'In both witnesses checked, the closing quotation mark falls after \'truth beauty,\', so \'that is all / Ye know on earth, and all ye need to know\' sits outside the urn\'s reported speech. The poem therefore leaves undetermined whether the urn says the whole sentence or only its first half, and a reading that asserts either must present the claim as an inference with evidence.'},
+    {kind: 'key', text: 'The ode\'s praises of permanence double as complaints throughout. The figures are \'For ever warm and still to be enjoy\'d\', and the poem\'s own summary judgement is \'Cold Pastoral!\', an exclamation that can be admiration or recoil. Living passion, by contrast, \'leaves a heart high-sorrowful and cloy\'d\', so the advantages are distributed rather than settled.'},
+    {kind: 'fun', text: 'The first stanza is almost entirely questions: \'What leaf-fring\'d legend haunts about thy shape\', \'What men or gods are these? What maidens loth?\' The paradoxes that follow keep the same interrogative pressure, as in \'Heard melodies are sweet, but those unheard / Are sweeter\', which asserts a preference the poem never quite defends.'},
+    {kind: 'warning', text: 'Inherited summaries say the urn delivers the last two lines as its message, and that reading cannot be produced from punctuation which does not enclose them. The opposite error is to conclude that the passage is meaningless or that Keats was careless. A textual crux is a problem to be argued, not a licence to dismiss, and the edition should be named.'},
+    {kind: 'relevance', text: 'Quotation marks carry legal and journalistic weight, and mistaking reported speech for the writer\'s own voice is the same error in a news report as in a poem. When a source is quoted, the question of where the marks close decides who is committed to the claim, and that question is answerable by looking rather than by remembering.'},
   ],
   '66': [
-    {
-      kind: 'key',
-      text: 'Ground of comparison here is unusually clean: one occasion, one form, one subject, one length. Shelley encloses the scene in a traveller\'s report, while Smith narrates directly and then turns the moral on London.',
-    },
-    {
-      kind: 'fun',
-      text: 'Shelley\'s sonnet was printed in The Examiner and signed \'Glirastes\'. Smith\'s sonnet on the same subject appeared in the same magazine a month later and closes by imagining a hunter among the ruins of London.',
-    },
-    {
-      kind: 'warning',
-      text: '\'Both poems are about the transience of power\' names a shared topic and predicts nothing. A ground must state the respect in which the works resemble each other and the respect in which they diverge.',
-    },
+    {kind: 'key', text: 'The ground here is unusually clean: one occasion, one form, one subject, one length. Shelley encloses the whole scene inside an unnamed traveller\'s report, while Smith narrates directly and then turns the moral on England, imagining a hunter who stops \'Where London stood, holding the Wolf in chace\'. Because the other variables are held steady, the difference in effect can be attributed to the frame.'},
+    {kind: 'fun', text: 'Shelley\'s sonnet appeared in The Examiner signed \'Glirastes\', and Smith\'s on the same subject followed in the same magazine a month later. Smith gives the inscription as the stone\'s own boast, \'I am great Ozymandias,\' saith the stone, where Shelley\'s lines arrive as hearsay inside hearsay, which is exactly the difference the comparison should isolate.'},
+    {kind: 'key', text: 'Shelley\'s own two texts show what one mark can do. The 1818 Examiner text closes the quotation after \'King of Kings.\' and leaves \'Look on my works ye Mighty, and despair!\' outside it; the 1819 text moves the closing mark, so the command becomes part of the king\'s speech. The same pair of printings gives \'No thing beside remains\' against \'Nothing beside remains\', a negation of a noun against a single pronoun.'},
+    {kind: 'warning', text: '\'Both poems are about the transience of power\' names a shared topic and predicts nothing, since the two works also share an alphabet. The second failure is ranking: treating one sonnet as the success and the other as the botched attempt replaces comparison with a verdict and usually destroys the very difference that made the pairing interesting.'},
+    {kind: 'relevance', text: 'Holding variables constant and then explaining the variation is the basic design of a controlled comparison in any field, from clinical trials to product tests. The discipline is to name the respect in which the cases resemble each other, because without that the divergence can be credited to anything at all, including the critic\'s preference.'},
   ],
   '67': [
-    {
-      kind: 'key',
-      text: 'Johnson\'s objection to \'Lycidas\' rests on a criterion, that elegy must express real passion, and \'Where there is leisure for fiction, there is little grief\' applies it. A criterion can be contested; praise of the poem cannot answer it.',
-    },
-    {
-      kind: 'fun',
-      text: 'Peacock, himself a poet, called the modern poet \'a semi-barbarian in a civilized community\' and said the march of his intellect is like that of a crab, backward. The attack came from inside the tradition.',
-    },
-    {
-      kind: 'warning',
-      text: 'Answering an adverse case by praising the work harder meets no premise at all. Name the criterion being applied, and then dispute either the standard or its application to this poem.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Reviews of your own work use the same three mechanisms: a new standard under which you fail, a re-description of your virtues as vices, or a prediction about your future.',
-    },
+    {kind: 'key', text: 'Johnson\'s objection to \'Lycidas\' rests on a criterion, that elegy must be the effusion of real passion, and \'Where there is leisure for fiction, there is little grief\' applies it. Because the objection is a standard rather than a verdict, praise of the poem leaves it untouched. Name the criterion, then dispute either the standard or its application here.'},
+    {kind: 'fun', text: 'The attack came from inside the tradition. Peacock was himself a poet, and he called the modern poet \'a semi-barbarian in a civilized community\', adding that \'The march of his intellect is like that of a crab, backward\'. He also arranged literary history to suit the joke, with poetry\'s four ages running iron, gold, silver, brass, in that order and explicitly against the usual sequence.'},
+    {kind: 'key', text: 'Distinguish the kinds of adverse claim. Johnson offers an evaluative criterion, which must be argued on grounds of what elegy is for. Peacock commits himself to an empirical forecast, that \'the subordinacy of the ornamental to the useful will be more and more seen and acknowledged\'. A forecast can be partly settled by record, and the predicted disappearance of poetry did not occur, though a weaker version of it survives.'},
+    {kind: 'warning', text: 'Answering an adverse case by praising the work harder meets no premise at all, and accepting it wholesale imports the critic\'s criterion unnoticed. The diagnostic serves both errors: state the critic\'s premise in one sentence, then say whether you accept it, reject it, or accept a revised form of it. Only then is there something for evidence to bear on.'},
+    {kind: 'relevance', text: 'Reviews of your own work use the same three mechanisms, and knowing them is protection. A new standard appears under which you fail, your virtues are re-described as vices, or a prediction is made about your future. Ask which mechanism is operating before answering, since a prediction and a criterion need entirely different replies.'},
   ],
   '68': [
-    {
-      kind: 'key',
-      text: 'Shelley changes the terms rather than the verdict: poetry \'may be defined to be the expression of the imagination\', so Peacock\'s evidence about the shrinking audience for verse becomes a fact about one medium.',
-    },
-    {
-      kind: 'fun',
-      text: '\'Poets are the unacknowledged legislators of the world\' is the essay\'s most quoted sentence and its least argued. The load bearing claim is the distinction between reason and imagination, with reason as the instrument.',
-    },
-    {
-      kind: 'warning',
-      text: 'Treating the Defence as the correct answer to Peacock closes a question of value with one eloquent document. Ask what Shelley conceded, and what his peroration asserts without argument.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Redefining a disputed term is a move you meet in policy disputes constantly, and its cost is the same: the argument can turn verbal, so the senses must be fixed before evidence is weighed.',
-    },
+    {kind: 'key', text: 'Shelley changes the terms rather than the verdict. Poetry \'may be defined to be the expression of the imagination\', so Peacock\'s evidence about the shrinking audience for verse becomes a fact about one medium rather than about the faculty. Redefinition is the whole opening move, and it is worth noticing exactly which class of things has been enlarged.'},
+    {kind: 'key', text: 'The load-bearing sentence is not the famous one. \'Reason is to the imagination as the instrument to the agent, as the body to the spirit, as the shadow to the substance\' makes imagination prior to reasoning, and the diagnosis follows from it: a society of accumulated knowledge is one whose \'calculations have outrun conception\'. That is a claim about dependence, and it engages Peacock\'s own premise about usefulness.'},
+    {kind: 'fun', text: '\'Poets are the unacknowledged legislators of the world\' is the essay\'s most quoted sentence and its least argued. The passage before it accumulates metaphors, poets as hierophants, mirrors, trumpets and words, in a run of parallel clauses, so the claim arrives as the peak of a rhetorical ascent. Memorability is not argument, and the peroration should be read as one.'},
+    {kind: 'warning', text: 'Treating the Defence as the correct answer closes a question of value with one eloquent document. Ask what Shelley conceded and what his peroration asserts without argument. He grants the accumulation, \'We have more moral, political and historical wisdom, than we know how to reduce into practice\', and relocates the failure to a missing faculty. A reader who cannot state both has adopted the essay rather than assessed it.'},
+    {kind: 'relevance', text: 'Redefining a disputed term is a move you meet in policy disputes constantly, and its cost is the same every time: the argument can turn verbal, so the senses must be fixed before evidence is weighed. A reply that enlarges the class of things defended also makes the opponent\'s examples look partial, which is powerful and needs saying out loud.'},
   ],
   '69': [
-    {
-      kind: 'key',
-      text: 'Coleridge objects first to \'an equivocation in the use of the word real\', because \'real language\' can mean common speech, actual rustic diction, or language true to feeling, and each sense needs different evidence.',
-    },
-    {
-      kind: 'fun',
-      text: 'Coleridge\'s own summary argues that the best parts of language are \'the product of philosophers, not of clowns or shepherds\', and that Milton\'s diction is closer to real life than a cottager\'s.',
-    },
-    {
-      kind: 'warning',
-      text: 'A dispute about method is not a dispute about quality. Coleridge concedes much of Wordsworth\'s practice while denying his theory of diction, so siding with the objection does not mean thinking less of the poems.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Definitional disputes in law, medicine and engineering have this shape: until the sense of the key term is fixed, the same example can confirm one reading and refute another.',
-    },
+    {kind: 'key', text: 'Coleridge objects first to the equivocation: \'I object, in the very first instance, to an equivocation in the use of the word real.\' The word can mean what a peasant actually says, what is common to all users of the language, or what is true to feeling, and each sense needs different evidence. Until the sense is fixed, no example can settle anything.'},
+    {kind: 'fun', text: 'Coleridge\'s own chapter summary is blunt: \'The best parts of language the product of philosophers, not of clowns or shepherds\', and \'The language of Milton as much the language of real life, yea, incomparably more so than that of the cottager.\' He even proposes a replacement term, \'For real therefore, we must substitute ordinary, or lingua communis\', which shows a critic repairing the vocabulary before he argues.'},
+    {kind: 'key', text: 'Notice the method before the conclusion. Coleridge restates Wordsworth\'s propositions in Wordsworth\'s own words, isolates the single claim he opposes, \'Between the language of prose and that of metrical composition, there neither is, nor can be, any essential difference\', and then reformulates the question so that examples from the poems can answer it. Without a fixed target, an objection can be met by saying the author meant something else.'},
+    {kind: 'warning', text: 'A dispute about method is not a dispute about quality. Coleridge concedes much of Wordsworth\'s practice while denying his theory of diction, so siding with the objection does not mean thinking less of the poems. The lesson also models a check on quotation: Coleridge attributes \'adopt the very language of men\' to Wordsworth, and that wording does not appear in the 1800 text.'},
+    {kind: 'relevance', text: 'Definitional disputes in law, medicine and engineering have this shape: until the sense of the key term is fixed, the same example can confirm one reading and refute another. The practical remedy is procedural, as Coleridge\'s is, which is to propose the substitute term and then show what follows if it is adopted.'},
   ],
   '70': [
-    {
-      kind: 'key',
-      text: 'Five components make the rubric: a thesis that names the respect compared, attributed quotations, the strongest objection, a concession, and a falsification clause. Each one closes a route of escape.',
-    },
-    {
-      kind: 'fun',
-      text: 'Coleridge supplies both the definition and the warning in chapter XIV: a poem proposes \'pleasure, not truth\' as its immediate object, and controversy arises when disputants attach different meanings to the same word.',
-    },
-    {
-      kind: 'warning',
-      text: '\'Both poems explore the transience of earthly power with rich imagery\' cannot be false, and a claim nothing could refute is a description. Rewrite until you can name the evidence that would make you withdraw.',
-    },
-    {
-      kind: 'relevance',
-      text: 'A falsification clause is what a good forecast or safety case also supplies: an imaginable finding, and a statement of what would follow from it.',
-    },
+    {kind: 'key', text: 'Five components make the rubric: a thesis naming the respect compared, attributed quotations with a named witness, the strongest objection stated so its defender would accept it, a concession in the reply, and a falsification clause. Each one closes a route of escape, which is why a rubric of this kind improves an argument rather than merely grading it.'},
+    {kind: 'fun', text: 'Coleridge supplies both the definition and the warning in chapter XIV. A poem proposes \'pleasure, not truth\' as its immediate object, and \'Controversy is not seldom excited in consequence of the disputants attaching each a different meaning to the same word\'. The same chapter also gives us the \'willing suspension of disbelief\', which is a phrase about readers rather than about poems.'},
+    {kind: 'key', text: 'The model thesis from the Shelley and Smith pairing shows what a named respect looks like: \'Smith\'s sonnet can name London and Shelley\'s cannot, because Shelley\'s scene is enclosed in a traveller\'s report; the difference is structural rather than temperamental.\' Its strongest objection grants the descriptive facts and disputes the inference, calling the frame a convention of Romantic orientalism.'},
+    {kind: 'warning', text: '\'Both poems explore the transience of earthly power with rich imagery\' cannot be false, and a claim nothing could refute is a description rather than a thesis. Quote from the text you consulted rather than from memory, since a plausible looking misquotation is the specific failure this subject\'s rules exist to prevent, and name the edition or witness each quotation came from.'},
+    {kind: 'relevance', text: 'A falsification clause is what a good forecast or safety case also supplies: an imaginable finding, and a statement of what would follow from it. Evidence that supports a thesis cannot also be its condition of defeat, so the clause has to name something not yet in hand, such as a draft showing the frame was added after the moral.'},
   ],
   '71': [
-    {
-      kind: 'key',
-      text: '\'Nothing can please many, and please long, but just representations of general nature\' uses \'but\' to mean \'except\', so the sentence sets durability of pleasure as a test that excludes most writing rather than praising generality.',
-    },
-    {
-      kind: 'fun',
-      text: '\'Shakespeare is above all writers, at least above all modern writers, the poet of nature\' inserts a concession inside a superlative. Johnson rarely asserts without marking a limit, and the limit is what makes the praise usable.',
-    },
-    {
-      kind: 'warning',
-      text: 'Paraphrasing \'there is always an appeal open from criticism to nature\' as \'critics should relax\' keeps the tone and discards the argument, which is a hierarchy in which the rules are provisional and the standard final.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Reading the grammar of a judgement is how you tell a measured assessment from a slogan, in a referee report as much as in eighteenth century prose.',
-    },
+    {kind: 'key', text: '\'Nothing can please many, and please long, but just representations of general nature\' turns on a \'but\' that means except, so the sentence sets durability of pleasure as a test and then narrows the class of writing that can pass it. The word \'please\' appears twice, which converts a vague compliment into a measurable claim: many readers, over a long time.'},
+    {kind: 'fun', text: '\'Shakespeare is above all writers, at least above all modern writers, the poet of nature\' inserts a concession inside a superlative. Johnson rarely asserts without marking the limit of the assertion, and the limit is what makes the praise usable, since a claim without a boundary cannot be tested and cannot be defended either.'},
+    {kind: 'key', text: 'Watch the single monosyllable that answers Dennis, Rhymer and Voltaire: \'But Shakespeare always makes nature predominate over accident.\' Johnson does not deny that the Romans are insufficiently Roman; he reclassifies the fault, conceding every fact the critics supply and withdrawing the standard by which the facts counted as faults. That is the Preface\'s characteristic move.'},
+    {kind: 'warning', text: 'Paraphrasing \'there is always an appeal open from criticism to nature\' as \'critics should relax\' keeps the tone and discards the argument, which is a hierarchy in which the rules are provisional and the standard final. The parallel clauses are not a mannerism either: in \'The end of writing is to instruct; the end of poetry is to instruct by pleasing\', the second clause restricts the first.'},
+    {kind: 'relevance', text: 'Reading the grammar of a judgement is how you tell a measured assessment from a slogan, in a referee report as much as in eighteenth century prose. Look for the concession clause, the duplicate keyword and the subordinate standard, because those are the marks of a writer who expects to be answered by evidence rather than by applause.'},
   ],
   '72': [
-    {
-      kind: 'key',
-      text: '\'Candid but rational\' looks like two virtues, and the second governs: Gibbon tells the reader in advance what kind of explanation will count, then supplies one in which the faith has \'insinuated itself\' into the minds of men.',
-    },
-    {
-      kind: 'fun',
-      text: 'The chapter\'s long sentence ends a story about humility by saying the faith \'erected the triumphant banner of the Cross on the ruins of the Capitol\'. The vocabulary of military conquest is where the irony lives.',
-    },
-    {
-      kind: 'warning',
-      text: 'Read the paragraph, not the sentence. Granting providence as \'an obvious but satisfactory answer\' and then redirecting the enquiry is a withdrawal, and \'obvious\' is the tell.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Concessive \'but\' that grants and then quietly removes is standard in political speech, and hearing it there is the same skill applied to a press statement.',
-    },
+    {kind: 'key', text: '\'A candid but rational inquiry\' looks like two virtues, and the second governs: Gibbon tells the reader in advance what kind of explanation will count as an explanation. A historian who announces rationality as his criterion has already excluded revelation from the class of causes, and he has done it in a subordinate clause.'},
+    {kind: 'fun', text: 'Four verbs carry the whole history: the religion \'gently insinuated itself into the minds of men\', \'grew up in silence and obscurity\', \'derived new vigor from opposition\', and \'finally erected the triumphant banner of the Cross on the ruins of the Capitol\'. A sentence about humility ends in the vocabulary of military conquest, and nothing in it is a false statement.'},
+    {kind: 'key', text: 'Then the withdrawal: \'an obvious but satisfactory answer may be returned\' gives providence in full, and the next sentence removes the ground with \'But as truth and reason seldom find so favorable a reception in the world\'. \'Obvious\' is the tell, since an obvious answer is the one everybody gives, and the enquiry is then redirected from first causes to secondary ones.'},
+    {kind: 'warning', text: 'Read the paragraph, not the sentence. Two opposite errors come from isolation: treating the pious sentences as Gibbon\'s position produces a devout historian who wrote two inexplicable chapters, and treating the irony as open declaration produces an atheist tract that says what it never says. Ask what the text asserts and what it merely arranges.'},
+    {kind: 'relevance', text: 'The concessive \'but\' that grants and then quietly removes is standard in political speech, and hearing it there is the same skill applied to a press statement. The marks to listen for are the approving adjective attached to a view about to be abandoned, and the shift from what caused something to what merely accompanied it.'},
   ],
   '73': [
-    {
-      kind: 'key',
-      text: '\'Summer soldier\' and \'sunshine patriot\' are definitions in miniature: each invents a class of unreliable patriot, and once the category exists a reader can ask whether it fits them and their neighbours.',
-    },
-    {
-      kind: 'fun',
-      text: 'The pamphlet puts a theory of value in the middle of a battle report: \'What we obtain too cheap, we esteem too lightly: it is dearness only that gives every thing its value.\' That maxim is the argument the piece needs.',
-    },
-    {
-      kind: 'warning',
-      text: 'Calling \'summer soldier\' emotive language names the effect and skips the operation, which is categorisation. The same holds for the price maxim, which looks like feeling about hardship and is an argument about value.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Political slogans are built this way: a compound noun invents a category, and categories can be applied by listeners to themselves and to the people around them.',
-    },
+    {kind: 'key', text: '\'Summer soldier\' and \'sunshine patriot\' are definitions in miniature. Each takes a pleasant seasonal word and fixes it to a martial or civic noun, so a whole class of unreliable men is created and named in six syllables, and once the category exists a reader can ask whether it fits him and his neighbours. A fair weather friend works the same way in ordinary speech.'},
+    {kind: 'fun', text: 'The pamphlet puts a theory of value in the middle of a battle report: \'What we obtain too cheap, we esteem too lightly: it is dearness only that gives every thing its value.\' That maxim is the argument the piece needs, because it makes present defeats evidence for the cause rather than against it, and it arrives as proverbial wisdom rather than as a premise.'},
+    {kind: 'key', text: 'Notice the oddity of the reward clause: not the thanks of their country, which would be abstract, but \'the love and thanks of man and woman\', concrete and distributed. The rhythm matters as well, with short declaratives following the long suspensions, which is why the opening was usable as a watchword rather than only as a paragraph.'},
+    {kind: 'warning', text: 'Calling \'summer soldier\' emotive language names the effect and skips the operation, which is categorisation. The mirror error is the debunking one, which finds the craft and concludes the feeling is fake; design and sincerity do not exclude each other. Conway\'s account of the pamphlet being read to the troops is reception evidence, not a document of the event.'},
+    {kind: 'relevance', text: 'Political slogans are built exactly this way: a compound noun invents a category, and categories can be applied by listeners to themselves and to the people around them. The same device is available in a workplace or a campaign, which is why naming the category is often the whole argument and why the naming deserves scrutiny.'},
   ],
   '74': [
-    {
-      kind: 'key',
-      text: '\'On Going a Journey\' is a periodical performance: it appeared as the first number of a magazine series, and its most intimate sentence, \'never less alone than when alone\', is an Englished classical sententia.',
-    },
-    {
-      kind: 'fun',
-      text: 'The essay\'s solitude is assembled from other people\'s sentences, with verse from Bloomfield, Cowper and Milton appearing inside a piece that claims to prefer nature to company.',
-    },
-    {
-      kind: 'warning',
-      text: 'Neither extreme holds: the voice is not autobiography, and because it is constructed it is not therefore insincere. A persona can be sincere and still be made for a slot in a magazine.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Columns, newsletters and social posts all present a constructed \'I\', and the consistency of that voice is an artistic effect rather than a report of the writer\'s habits.',
-    },
+    {kind: 'key', text: 'The heading tells you what kind of \'I\' is on offer: \'Table Talk, No. 1\', published in The New Monthly Magazine in 1822. That is a talker\'s voice in a series, written for readers who expect a performance of candour, so the three first-person preferences of the opening are a slot being filled by a professional, not a temperament disclosing itself.'},
+    {kind: 'fun', text: '\'I am then never less alone than when alone\' is not Hazlitt\'s invention but a classical sententia he has Englished, and the verse that follows, including \'A friend in my retreat, / Whom I may whisper solitude is sweet\', is Cowper\'s. The essay\'s solitude is assembled from other people\'s sentences, which is precisely what a persona is.'},
+    {kind: 'key', text: 'Hazlitt\'s own theory in \'On Familiar Style\' sets the standard the essay meets: to write a familiar style is to write as anyone would speak \'who had a thorough command and choice of words\', and the style \'is not to take the first word that offers, but the best word in common use\'. The ease is produced by selection, so the plain diction is evidence of work rather than of spontaneity.'},
+    {kind: 'warning', text: 'Neither extreme holds. The voice is not autobiography, and because it is constructed it is not therefore insincere. A persona can be sincere and still be made for a slot in a magazine, so the useful question is what the voice insists on and what it leaves out rather than whether the writer really prefers walking alone.'},
+    {kind: 'relevance', text: 'Columns, newsletters and social posts all present a constructed \'I\', and the consistency of that voice is an artistic effect rather than a report of the writer\'s habits. Readers extend trust to a voice, and the craft question for a writer is which details to keep from the personality and which to leave out of it.'},
   ],
   '75': [
-    {
-      kind: 'key',
-      text: 'Manager here is a device, not a man. Third person gives him the authority of a role, first person in \'I take it\' makes him a participant, and second person places the reader in a box looking at the same show.',
-    },
-    {
-      kind: 'fun',
-      text: 'The parenthesis \'quacks (OTHER quacks, plague take them!)\' is the first crack in the managerial voice: a manager who says \'other quacks\' has admitted what he is.',
-    },
-    {
-      kind: 'warning',
-      text: 'Dropping \'Before the Curtain\' as a delay breaks a device the final chapter closes, since the address to children at the end depends on an audience having been constituted at the start.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Frames do this work outside fiction too: the presenter who walks on before the film, the disclaimer at the head of a report, the host who sets the terms of a debate.',
-    },
+    {kind: 'key', text: 'Track the pronouns, because they are the argument. The preface opens in the third person, \'the manager of the Performance sits before the curtain\', which makes him a fixture of a theatre rather than an author. Then \'I take it\' enters and turns observation into opinion, and finally the imperative \'come, children\' puts the reader in the audience and then in the position of a child led out.'},
+    {kind: 'fun', text: 'The parenthesis is the first crack in the managerial voice: \'quacks (OTHER quacks, plague take them!) bawling in front of their booths\'. A manager who says other quacks has admitted what he is, and the joke compromises the authority the role supplied. The catalogue also includes the policemen on the look out, so the observers are part of the show.'},
+    {kind: 'key', text: 'The frame encloses the whole fiction, since the puppets introduced as a metaphor are packed away at the close: \'come, children, let us shut up the box and the puppets, for our play is played out.\' The title alludes to Bunyan\'s Vanity Fair, a fair of merchandise that Christian and Faithful pass through, and Thackeray keeps the commercial sense, since reputation here is for sale too.'},
+    {kind: 'warning', text: 'The manager\'s opinions are not Thackeray\'s, and the preface is not a moral essay appended to a novel. The opposite error treats the frame as a mere convention of nineteenth century fiction, which licenses skipping it. Diagnose the first by pointing to the third person and the self compromising parenthesis, and the second by pointing to the closing chapter, which returns to the same apparatus.'},
+    {kind: 'relevance', text: 'Frames do this work outside fiction too: the presenter who walks on before the film, the disclaimer at the head of a report, the host who sets the terms of a debate. Each establishes who is watching whom before any content arrives, and removing one is an editorial decision with a cost that an editor is obliged to record.'},
   ],
   '76': [
-    {
-      kind: 'key',
-      text: 'Three fragments open the chapter, London, Michaelmas term, implacable November weather, and no character. \'Implacable\' belongs to an enemy, so the weather is introduced as an adversary before anything happens.',
-    },
-    {
-      kind: 'fun',
-      text: 'A Megalosaurus \'forty feet long or so\' might be met waddling up Holborn Hill, and the mud is \'accumulating at compound interest\'. Geological time and financial time are placed in one London street.',
-    },
-    {
-      kind: 'warning',
-      text: 'Citing \'Fog everywhere\' as proof that fog stands for Chancery confuses extent with meaning. The anaphora establishes pervasiveness, and the identification needs the paragraph\'s contraction onto Lincoln\'s Inn Hall.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Reports and documentaries describe institutions with the same technique, piling detail from different domains until the arrangement itself becomes the argument.',
-    },
+    {kind: 'key', text: 'Three fragments open the chapter, London, Michaelmas term, implacable November weather, and no character is named. The adjective \'implacable\' belongs to an enemy who will not be appeased, so the weather is introduced as an adversary before anything has happened. Place, legal calendar and climate arrive in that order, and the order is already an argument about which powers govern.'},
+    {kind: 'fun', text: 'A Megalosaurus, \'forty feet long or so\', might be met \'waddling like an elephantine lizard up Holborn Hill\', the smoke is \'gone into mourning, one might imagine, for the death of the sun\', and the mud is \'accumulating at compound interest\'. Geological time, cosmic extinction and finance are placed in one London street, and each figure belongs to a different domain.'},
+    {kind: 'key', text: 'In the fog paragraph the prepositions do the surveying: up the river, down the river, on the marshes, in the rigging. Then the fog enters property and then bodies, until it \'cruelly pinch[es] the toes and fingers of his shivering little \'prentice boy on deck\'. Geography to possessions to lungs is the argument, and the paragraph then contracts onto Lincoln\'s Inn Hall.'},
+    {kind: 'warning', text: 'Citing \'Fog everywhere\' as proof that fog stands for Chancery confuses extent with meaning, since the anaphora establishes pervasiveness and nothing more. The identification needs the paragraph\'s contraction and the metaphors that make the law an economy. Transcription also varies between witnesses, with one teaching page printing \'rolls deified\' where another prints \'rolls defiled\'.'},
+    {kind: 'relevance', text: 'Reports and documentaries describe institutions with the same technique, piling detail from different domains until the arrangement itself becomes the argument. The test of such a passage is whether the details converge on one point without a stated thesis, which is what this chapter does when a city becomes a courtroom and then a single overheated room.'},
   ],
   '77': [
-    {
-      kind: 'key',
-      text: 'Events in this chapter are inferences. Isabel forms a hypothesis, tests it against remembered detail and revises it, so summarising the chapter as \'she thinks about her marriage\' drops the sequence that constitutes it.',
-    },
-    {
-      kind: 'fun',
-      text: 'James begins after the event it reports, in the past perfect: \'She had answered nothing because his words had put the situation before her and she was absorbed in looking at it.\' The reader enters a mind already occupied.',
-    },
-    {
-      kind: 'warning',
-      text: 'Both impatient and credulous readings fail. Nothing happens mistakes incident for event, and treating the sentences as simply Isabel\'s thoughts ignores the narrator who frames and times them.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Deliberation in a meeting or a report is also an action, and its quality shows in whether hypotheses get tested and revised or merely stated and kept.',
-    },
+    {kind: 'key', text: 'Chapter XLII is framed as one continuous occasion, a night in one room, and its events are inferences. Isabel forms a hypothesis, tests it against remembered detail and revises it, breaking out of what the narration calls a labyrinth and rubbing her eyes. A summary that says she thinks about her marriage keeps the setting and discards the plot.'},
+    {kind: 'fun', text: '\'Suffering, with Isabel, was an active condition; it was not a chill, a stupor, a despair; it was a passion of thought, of speculation, of response to every pressure.\' Three negations and a triad of abstract nouns make suffering sound like a faculty. A woman thinking at midnight might feel that and would not phrase it so, which is how you can tell the narrator\'s hand is in the sentence.'},
+    {kind: 'key', text: 'The accusation arrives with a limit attached: \'he was not violent, he was not cruel: she simply believed he hated her. That was all she accused him of, and the miserable part of it was precisely that it was not a crime, for against a crime she might have found redress.\' The vocabulary is legal, and it places the marriage in the same world as the Court of Chancery.'},
+    {kind: 'warning', text: 'Both impatient and credulous readings fail. Nothing happens mistakes incident for event, and treating the sentences as simply Isabel\'s thoughts ignores the narrator who frames and times them. Notice too that James\'s anaphora narrows, \'the house of darkness, the house of dumbness, the house of suffocation\', where Dickens\'s widens, because the repeated noun keeps the same genitive frame.'},
+    {kind: 'relevance', text: 'Deliberation in a meeting or a report is also an action, and its quality shows in whether hypotheses get tested and revised or merely stated and kept. A minute that records only conclusions has removed the deliberation, which is why the most useful record of a decision includes the readings that were proposed and abandoned.'},
   ],
   '78': [
-    {
-      kind: 'key',
-      text: 'Four moves drain the final sentence of agency: \'Justice\' in quotation marks, the passive \'was done\', the periphrasis \'President of the Immortals\', and \'sport\', which makes a killing a game. Nobody acts and everything is fated.',
-    },
-    {
-      kind: 'fun',
-      text: 'The execution reaches the reader through watchers: \'Their eyes were riveted on it. A few minutes after the hour had struck something moved slowly up the staff ... It was a black flag.\' The death is never shown.',
-    },
-    {
-      kind: 'warning',
-      text: 'Lifting \'President of the Immortals\' out of the sentence and calling it Hardy\'s creed turns a novel into a treatise. The tag \'in AEschylean phrase\' tells you what kind of sentence it is.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Passive voice and anonymous periphrasis do the same work in official statements today, and asking who is grammatically absent is the fastest way to find what is being avoided.',
-    },
+    {kind: 'key', text: 'Four moves drain the final sentence of agency: \'Justice\' in quotation marks, which reports the state\'s word without endorsing it, the passive \'was done\', the periphrasis \'President of the Immortals\', which keeps sovereignty and drops the name, the tag \'in AEschylean phrase\', which assigns the formula to tragedy, and \'sport\', which makes a killing a game.'},
+    {kind: 'fun', text: 'The execution reaches the reader through watchers who see a flag: \'Their eyes were riveted on it. A few minutes after the hour had struck something moved slowly up the staff, and extended itself upon the breeze. It was a black flag.\' The death is never shown, and the administrative detail of the tower, the barred windows and the octagonal roof, is all the reader is given.'},
+    {kind: 'key', text: 'Hardy defended the sentence in a postscript, reporting that one objector \'turned Christian for half-an-hour the better to express his grief that a disrespectful phrase about the Immortals should have been used\', and citing Gloucester in King Lear, \'As flies to wanton boys are we to the gods; / They kill us for their sport\'. His claim is that the exclamation has precedent.'},
+    {kind: 'warning', text: 'Lifting \'President of the Immortals\' out of the sentence and calling it Hardy\'s creed turns a novel into a treatise, and the tag \'in AEschylean phrase\' tells you what kind of sentence it is. The mirror error treats the phrase as ornament. Hardy\'s own word for the move is \'illogically\', which is a description of an exclamation rather than of a doctrine.'},
+    {kind: 'relevance', text: 'Passive voice and anonymous periphrasis do the same work in official statements today, and asking who is grammatically absent is the fastest way to find what is being avoided. A sentence that reports that a decision was made, without saying by whom, has already begun to distribute responsibility away from whoever could be asked about it.'},
   ],
   '79': [
-    {
-      kind: 'key',
-      text: 'Arnold\'s rule names a disposition, not a procedure. \'A free play of the mind on all subjects\' supplies no test for telling a disinterested reading from an interested one that claims to be disinterested.',
-    },
-    {
-      kind: 'fun',
-      text: 'Arnold notes that the word curiosity, which names the disinterested love of free enquiry in other languages, has no English sense but a rather bad and disparaging one, and he is defending exactly that appetite.',
-    },
-    {
-      kind: 'warning',
-      text: 'Nothing in the rule forbids political subjects, since Arnold praises Burke for saturating politics with thought. What it forbids is assessing a work by its practical consequences.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Any institution defending research with no immediate use makes Arnold\'s case, and its weakness is the same: a norm without a procedure cannot settle a dispute between two claimants.',
-    },
+    {kind: 'key', text: 'Arnold\'s rule names a disposition, not a procedure. Criticism must follow \'the law of its own nature, which is to be a free play of the mind on all subjects which it touches\', and the essay supplies no test by which a reader could tell a disinterested reading from an interested one that claims the same name. Two critics may both claim to see the object as it is.'},
+    {kind: 'key', text: 'Eliot answers the problem by supplying the missing tribunal. Criticism \'must always profess an end in view\', namely \'the elucidation of works of art and the correction of taste\', and the critic should \'compose his differences with as many of his fellows as possible, in the common pursuit of true judgment\'. The standard becomes intersubjective, and the new risk is circularity.'},
+    {kind: 'fun', text: 'Arnold notes that curiosity, which in other languages names \'this disinterested love of a free play of the mind on all subjects, for its own sake\', has in English \'no sense but a rather bad and disparaging one\'. He is defending precisely the appetite his own language distrusts, and the aim he gives criticism, \'to see the object as in itself it really is\', is quoted from his earlier preface on Homer.'},
+    {kind: 'key', text: 'His example sets the standard\'s severity. Burke \'is so great because, almost alone in England, he brings thought to bear upon politics, he saturates politics with thought\', and greatness is located in that relation rather than in any conclusion about the French Revolution. Burke\'s misfortune, Arnold adds, was to serve \'an epoch of concentration\', which is a judgement about circumstance and not about error.'},
+    {kind: 'warning', text: 'Nothing in the rule forbids political subjects, and the distractor\'s reading of it is a topical error; what it forbids is assessing a work by its practical consequences. Nor does it mean neutrality of tone. Paraphrasing the two positions as \'Arnold says be objective, Eliot says respect tradition\' loses the mechanism, since Eliot attacks inward authority rather than the past.'},
   ],
   '80': [
-    {
-      kind: 'key',
-      text: 'Count before you interpret. \'Dickens\'s style is dense\' cannot be tested, while \'in the first chapter of Bleak House eleven clauses open with the word Fog\' is a fact that an argument can connect to an effect.',
-    },
-    {
-      kind: 'fun',
-      text: 'Prose hides its formal facts in a way verse does not, so the reader has to construct them: sentence length, subordinate clauses, repeated openings, and the domains the metaphors are drawn from.',
-    },
-    {
-      kind: 'warning',
-      text: 'Three long quotations prove that long sentences occur, not that length produces entrapment. Rival effects such as dignity, ceremony and inertia are equally available, so a mechanism and a contrast case are required.',
-    },
-    {
-      kind: 'relevance',
-      text: 'Style guidance at work, keep it short, make it warmer, becomes arguable only when someone counts the features and states which effect they are supposed to produce.',
-    },
+    {kind: 'key', text: 'Count before you interpret. \'Dickens\'s style is dense\' cannot be tested, while \'in the first chapter of Bleak House eleven clauses open with the word Fog\' is a fact, and a fact can be connected to an effect by an argument another reader can check. The counted description is what separates a piece of research from a display of appreciation.'},
+    {kind: 'key', text: 'Three long quotations prove that long sentences occur, not that length creates entrapment, since dignity, ceremony and inertia are equally available effects of the same feature. What the case needs is a mechanism naming one route, such as the reader\'s inability to locate a judging voice, together with a contrast passage where the feature is absent and the effect goes with it.'},
+    {kind: 'fun', text: 'Prose hides its formal facts in a way verse does not, so the reader has to construct them: sentence length, the number of subordinate clauses, clauses that open with the same word, the domains the metaphors are drawn from. That is also why impressionistic description is so tempting here, and why a count is the fastest way to convert an impression into something arguable.'},
+    {kind: 'warning', text: 'Three errors ruin a case of this kind. The evidence pile adds quotations of the same sort, which enlarges the sample without discriminating. The straw objection states a rival no serious reader holds. The unfalsifiable test predicts a result the thesis would survive whatever happened. The single question that diagnoses all three is what result would make you give the thesis up.'},
+    {kind: 'relevance', text: 'Style guidance at work, keep it short, make it warmer, becomes arguable only when someone counts the features and states which effect they are supposed to produce. A brief that says the writing feels dense is a complaint; a brief that says clauses average forty words and no paragraph names an agent is a finding, and findings can be answered.'},
   ],
 };
