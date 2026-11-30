@@ -5,6 +5,7 @@ const pathways = {
   theology: ["Foundation: sources, doctrine, and theological reasoning", "Core: Scripture, sacraments, Christology, and moral life", "Intermediate: history, councils, and philosophical theology", "Advanced: primary texts, apologetics, and contested questions", "Independent mastery: charitable, rigorous theological synthesis"],
   finance: ["Foundation: cash flow, credit, and personal financial systems", "Core: investing, risk, markets, and valuation", "Intermediate: financial statements, economics, and portfolio construction", "Advanced: critical research, tax-aware planning, and strategy", "Independent mastery: independent, ethical financial judgment"],
   music: ["Foundation: rhythm, theory, first guitar and keyboard technique", "Core: chord vocabulary, scales, repertoire, and arrangement", "Intermediate: ear training, improvisation, sound design, and production", "Advanced: performance craft, mixing, songwriting, and creative direction", "Independent mastery: a personal artistic practice and finished body of work"],
+  calculus: ["Foundation: limits, continuity, and the derivative from its definition", "Core: the power, product, quotient and chain rules applied to real problems", "Intermediate: integration, the fundamental theorem, and techniques of integration", "Advanced: sequences and series, multivariable calculus, and differential equations"],
 } as const;
 
 export function CurriculumHorizon({ subject }: { subject: keyof typeof pathways }) {

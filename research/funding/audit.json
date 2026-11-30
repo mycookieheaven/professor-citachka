@@ -154,6 +154,11 @@
       "id": "philosophy",
       "levels": 11,
       "topics": 110
+    },
+    {
+      "id": "calculus",
+      "levels": 2,
+      "topics": 20
     }
   ],
   "routes": [
