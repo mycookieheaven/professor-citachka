@@ -13,6 +13,8 @@ import {assessmentHref,courseAssessments,courseUnits,lessonDestination} from '@/
 import {lessonDepth} from '@/lib/lesson-depth';
 import {LessonVisual} from './LessonVisual';
 import {InstructionalVideo} from './InstructionalVideo';
+import {ProfessorTips} from './ProfessorTips';
+import {tipsFor} from '@/lib/lesson-tips';
 import {lessonVideoIds} from '@/lib/instructional-videos';
 
 export function StorageNotice(){const {unavailable,corrupt}=useStudy();return <p className="storage-note">{unavailable?'Storage is unavailable. Progress is held for this tab’s session only; it may disappear on refresh.':corrupt?'Some saved data could not be read. Readable progress is retained; damaged progress is backed up before your next saved interaction.':'Progress stays in this browser, on this device, not an account or cloud backup. Clearing browser data removes it. Visits never count as study.'} Previous untimed legacy completions are not invented as study days.</p>;}
@@ -121,6 +123,7 @@ function LessonSession({program,topicId}:{program:Program;topicId:string}){
     <section className="learning-panel"><h2>Understand the idea</h2><p>{topic.explanation}</p>
      {topic.russian&&<div className="russian-item"><p><strong lang="ru">{topic.russian.text}</strong> <span>({topic.russian.latin}), {topic.russian.meaning}</span></p><PronunciationControls russian={topic.russian.text} latin={topic.russian.latin}/><p className="audio-note">Browser-generated pronunciation, not a human recording. A Russian voice must be available on your device; Latin guidance is approximate. Slow playback can sound less natural.</p></div>}
     </section>
+    <ProfessorTips tips={topic.tips ?? tipsFor(program.id,topicId)}/>
     {!!topic.russianItems?.length&&<section className="learning-panel"><h2>Words and phrases with pronunciation</h2>{topic.russianItems.map(item=><div key={item.text} className="russian-item"><p><strong lang="ru">{item.text}</strong> ({item.latin}), {item.meaning}</p><PronunciationControls russian={item.text} latin={item.latin}/></div>)}<p className="audio-note">Device-generated Russian pronunciation, not a human recording. Latin guidance is approximate; your device needs a Russian voice. Audio never starts automatically.</p></section>}
     <LessonVisual id={`${program.id}/${topicId}`}/>
     {topic.visual&&<figure className="learning-panel" aria-label={topic.visual.title}><h2>{topic.visual.title}</h2><figcaption>{topic.visual.description}</figcaption><p>Visual study sequence · labeled text steps, not a video or a recorded demonstration.</p><ol className="topic-path">{topic.visual.steps.map((step,index)=><li key={index}><strong>Step {index+1}.</strong> {step}</li>)}</ol></figure>}

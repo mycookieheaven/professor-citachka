@@ -31,6 +31,10 @@ export function attachCoursePacks(base:Program[],packs:CoursePack[]):Program[]{
       requireValue(safe&&text(reading.title)&&text(reading.note),`${pack.subject}/${lesson.id} invalid reading`);
      }
      requireValue(text(lesson.visual?.title)&&text(lesson.visual?.description)&&lesson.visual?.steps?.length>=3&&lesson.visual.steps.every(text),`${pack.subject}/${lesson.id} missing visual sequence`);
+     /* Professor notes are optional, but a pack that ships one must ship a usable
+        one: an unknown kind would render with no label, and an empty note would
+        render as a highlighted card that says nothing. */
+     if(lesson.tips)requireValue(Array.isArray(lesson.tips)&&lesson.tips.length>0&&lesson.tips.every(tip=>text(tip.text)&&['key','fun','relevance','warning'].includes(tip.kind)),`${pack.subject}/${lesson.id} invalid professor notes`);
      if(pack.subject==='russian')requireValue(lesson.russianItems?.length&&lesson.russianItems.every(item=>text(item.text)&&text(item.latin)&&text(item.meaning)),`${pack.subject}/${lesson.id} missing item audio support`);
     }
    }

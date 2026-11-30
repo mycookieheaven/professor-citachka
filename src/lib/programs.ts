@@ -8,7 +8,7 @@ import { fundingProgram } from './funding';
 import { attachCoursePacks } from './course-pack';
 import { reviewedCoursePacks } from './course-pack-registry';
 export type LanguageItem={text:string;latin:string;meaning:string};
-export type Topic = {id:string;title:string;explanation:string;example:string;question:string;answer:string;distractor:string;correction:string;practice?:string;russian?:LanguageItem;russianItems?:LanguageItem[];depth?:import('./lesson-depth').LessonDepth;readings?:{title:string;url:string;note:string}[];visual?:{title:string;description:string;steps:string[]};reviewLessonIds?:string[]};
+export type Topic = {id:string;title:string;explanation:string;example:string;question:string;answer:string;distractor:string;correction:string;practice?:string;russian?:LanguageItem;russianItems?:LanguageItem[];depth?:import('./lesson-depth').LessonDepth;readings?:{title:string;url:string;note:string}[];visual?:{title:string;description:string;steps:string[]};reviewLessonIds?:string[];tips?:import('./lesson-extras').ProfessorTip[]};
 export type Program = {id:string;title:string;description:string;levels:{title:string;supplemental?:boolean;mature?:boolean;topics:Topic[];unitDefinitions?:{title:string;topicIds:string[];questions:Topic[]}[];assessmentQuestions?:Topic[]}[]};
 const catalog: [string,string,string,string,string][] = [
  ['literature','Literature','Close reading, English-language classics and critical argument.','Reading with evidence','Interpretation and argument'],
