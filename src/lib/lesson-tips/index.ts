@@ -1,5 +1,6 @@
 import type {ProfessorTip} from '../lesson-extras';
-import * as finance from './finance';
+import * as financePart1 from './finance-part1';
+import * as financePart2 from './finance-part2';
 import * as skincarePart1 from './skincare-part1';
 import * as skincarePart2 from './skincare-part2';
 import * as literaturePart1 from './literature-part1';
@@ -21,7 +22,8 @@ import * as literaturePart2 from './literature-part2';
 export type TipsModule = {subject: string; tips: Record<string, ProfessorTip[]>};
 
 const modules: TipsModule[] = [
-  finance,
+  financePart1,
+  financePart2,
   skincarePart1,
   skincarePart2,
   literaturePart1,
