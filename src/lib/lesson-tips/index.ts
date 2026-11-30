@@ -25,6 +25,10 @@ import * as musicPart2 from './music-part2';
 import * as musicPart3 from './music-part3';
 import * as psychiatryPart1 from './psychiatry-part1';
 import * as psychiatryPart2 from './psychiatry-part2';
+import * as psychiatryPart3 from './psychiatry-part3';
+import * as philosophyPart1 from './philosophy-part1';
+import * as philosophyPart2 from './philosophy-part2';
+import * as philosophyPart3 from './philosophy-part3';
 
 /**
  * Professor Citachka notes, addressed by subject and lesson.
@@ -68,6 +72,10 @@ const modules: TipsModule[] = [
   musicPart3,
   psychiatryPart1,
   psychiatryPart2,
+  psychiatryPart3,
+  philosophyPart1,
+  philosophyPart2,
+  philosophyPart3,
 ];
 
 const bySubject: Record<string, Record<string, ProfessorTip[]>> = {};
