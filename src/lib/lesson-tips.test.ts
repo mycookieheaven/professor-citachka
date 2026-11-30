@@ -35,10 +35,25 @@ describe('Professor Citachka notes', () => {
   }
  });
 
+ it('keeps long dashes out of every note', () => {
+  /* The site's own dash rule is checked by src/lib/no-long-dashes.test.ts, but
+     that test walks a fixed list of folders and this folder is not one of them.
+     Notes reach the page as prose, so the rule has to be enforced here too, and
+     enforced over the values rather than over the source text so an escaped
+     character cannot slip past a file scan. */
+  const offenders: string[] = [];
+  for(const [key,tips] of Object.entries(lessonTips)){
+   for(const tip of tips){
+    if(/[\u2013\u2014]/.test(tip.text)) offenders.push(`${key}: ${tip.text.slice(0,60)}`);
+   }
+  }
+  expect(offenders).toEqual([]);
+ });
+
  it('covers at least the lessons authored so far, and may only grow', () => {
   /* A floor rather than an exact count: content lands subject by subject, and a
      test that had to be edited on every addition would be deleted rather than
      maintained. Raise this number as coverage grows; never lower it. */
-  expect(Object.keys(lessonTips).length).toBeGreaterThanOrEqual(240);
+  expect(Object.keys(lessonTips).length).toBeGreaterThanOrEqual(630);
  });
 });
