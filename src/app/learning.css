@@ -68,6 +68,29 @@ progress::-webkit-progress-bar{background:#270b21;border-radius:100px;}progress:
 
 .lesson-depth {border-color:#efb4d3;background:linear-gradient(135deg,#6a2149c7,#451431c7);}
 .lesson-depth strong {color:#ffe5f4;}
+/* The site's own name, in every header on the site.
+   It used to inherit the body face at 22px, which made the identity text look
+   like a label next to the crest. It is now set in the display serif the rest of
+   the identity already uses, larger, and open enough at the joints to stay
+   legible at small sizes.
+   The colour is deliberately unchanged: still the same pale pink as body ink.
+   What lifts it off the plum glass is a short dark shadow under the letters,
+   which raises contrast without becoming the neon glow this site removed.
+   The class is doubled so the production minifier's reordering of media blocks
+   cannot let the desktop size win on a phone. */
+.global-brand.global-brand strong {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: .012em;
+  line-height: 1.1;
+  color: var(--ink);
+  text-shadow: 0 1px 2px rgba(24, 5, 17, .55);
+  white-space: nowrap;
+}
+@media(max-width:760px){
+  .global-brand.global-brand strong {font-size: 20px;letter-spacing: .008em;}
+}
 /* Professor Citachka notes.
    A teacher's asides, kept visually separate from the lesson prose so a reader can
    tell what to study from what is worth knowing. Every colour pair is dark ink on a
