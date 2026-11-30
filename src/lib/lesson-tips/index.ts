@@ -5,6 +5,16 @@ import * as skincarePart1 from './skincare-part1';
 import * as skincarePart2 from './skincare-part2';
 import * as literaturePart1 from './literature-part1';
 import * as literaturePart2 from './literature-part2';
+import * as russianPart1 from './russian-part1';
+import * as russianPart2 from './russian-part2';
+import * as russianPart3 from './russian-part3';
+import * as russianPart4 from './russian-part4';
+import * as businessFundingPart1 from './business-funding-part1';
+import * as businessFundingPart2 from './business-funding-part2';
+import * as businessFundingPart3 from './business-funding-part3';
+import * as neurosciencePart1 from './neuroscience-part1';
+import * as neurosciencePart2 from './neuroscience-part2';
+import * as veterinarySciencePart1 from './veterinary-science-part1';
 
 /**
  * Professor Citachka notes, addressed by subject and lesson.
@@ -28,6 +38,16 @@ const modules: TipsModule[] = [
   skincarePart2,
   literaturePart1,
   literaturePart2,
+  russianPart1,
+  russianPart2,
+  russianPart3,
+  russianPart4,
+  businessFundingPart1,
+  businessFundingPart2,
+  businessFundingPart3,
+  neurosciencePart1,
+  neurosciencePart2,
+  veterinarySciencePart1,
 ];
 
 const bySubject: Record<string, Record<string, ProfessorTip[]>> = {};
