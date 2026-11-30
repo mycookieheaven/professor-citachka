@@ -7,7 +7,9 @@ import type {ProfessorTip} from '../lesson-extras';
  * written against that lesson's own rule, worked example, distractor and correction
  * rather than in general terms, so a note can only be true of the lesson it sits in.
  */
-export const financeTips: Record<string, ProfessorTip[]> = {
+export const subject = 'finance';
+
+export const tips: Record<string, ProfessorTip[]> = {
   '01': [
     {
       kind: 'key',

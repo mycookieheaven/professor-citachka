@@ -35,6 +35,6 @@ describe('Professor Citachka notes', () => {
   /* A floor rather than an exact count: content lands subject by subject, and a
      test that had to be edited on every addition would be deleted rather than
      maintained. Raise this number as coverage grows; never lower it. */
-  expect(Object.keys(lessonTips).length).toBeGreaterThanOrEqual(3);
+  expect(Object.keys(lessonTips).length).toBeGreaterThanOrEqual(163);
  });
 });
