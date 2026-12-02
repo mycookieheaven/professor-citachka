@@ -4,7 +4,7 @@ it('measures registered inventory against the 100-unit target without inflating 
  const audit=auditCurriculum();expect(audit.subjects.slice(0,2).map(s=>s.id)).toEqual(['russian','business-funding']);
  // Base catalog plus every registered continuation level; every course carries several.
  expect(audit.totals.publishedModernLessons).toBe(1090);
- expect(audit.totals.deeplyExpandedThisRevision).toBe(810);expect(audit.totals.modernLessonsNotDeeplyExpandedThisRevision).toBe(280);
+ expect(audit.totals.deeplyExpandedThisRevision).toBe(961);expect(audit.totals.modernLessonsNotDeeplyExpandedThisRevision).toBe(129);
  expect(audit.totals.publishedCoreUnits).toBe(212);expect(audit.totals.requestedCoreUnits).toBe(1200);
  expect(audit.totals.remainingRequestedCoreUnits+audit.totals.publishedCoreUnits).toBe(audit.totals.requestedCoreUnits);
  expect(audit.totals.freshApplicationAssessments).toBe(231);
