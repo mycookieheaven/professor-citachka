@@ -1,5 +1,6 @@
 import { humanities, type Row } from './humanities';
 import { calculusLevels } from './calculus-course';
+import { expandTopic } from './lesson-expansion';
 import { philosophyContinuation } from './philosophy-continuation';
 import { sciences } from './sciences';
 import { practical } from './practical';
@@ -38,8 +39,8 @@ export const programs:Program[]=catalog.map(([id,title,description,first,second]
   id:String(i+1).padStart(2,'0'),title,explanation,example,question,answer,distractor,correction,
   ...(id==='music'?{practice:musicPractice[i]}:{}),
   ...(id==='russian'?{russian:{text:russianItems[i][0],latin:russianItems[i][1],meaning:russianItems[i][2]}}:{})
- }));
- return {id,title,description,levels:[{title:first,topics:topics.slice(0,10)},{title:second,topics:topics.slice(10,20)},...(id==='philosophy'?philosophyContinuation.map((level,levelIndex)=>({title:level.title,topics:level.rows.map(([title,explanation,example,question,answer,distractor,correction],index)=>({id:String(21+levelIndex*10+index).padStart(2,'0'),title,explanation,example,question,answer,distractor,correction}))})):[]),...(id==='russian'?[{title:'Russian swearing & strong language',supplemental:true,mature:true,topics:topics.slice(20)}]:[])]};
+ })).map(topic=>expandTopic(id,topic));
+ return {id,title,description,levels:[{title:first,topics:topics.slice(0,10)},{title:second,topics:topics.slice(10,20)},...(id==='philosophy'?philosophyContinuation.map((level,levelIndex)=>({title:level.title,topics:level.rows.map(([title,explanation,example,question,answer,distractor,correction],index)=>({id:String(21+levelIndex*10+index).padStart(2,'0'),title,explanation,example,question,answer,distractor,correction})).map(topic=>expandTopic('philosophy',topic))})):[]),...(id==='russian'?[{title:'Russian swearing & strong language',supplemental:true,mature:true,topics:topics.slice(20)}]:[])]};
 });
 // Shared priority order drives dashboard, desktop and mobile navigation.
 const russianIndex=programs.findIndex(p=>p.id==='russian');
