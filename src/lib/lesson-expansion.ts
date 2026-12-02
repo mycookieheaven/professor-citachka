@@ -36,23 +36,35 @@ export type ExpansionSlice = {
 };
 
 import * as financePart1 from './lesson-expansion/finance-part1';
+import * as financePart2 from './lesson-expansion/finance-part2';
 import * as businessFundingPart1 from './lesson-expansion/business-funding-part1';
 import * as businessFundingPart2 from './lesson-expansion/business-funding-part2';
 import * as businessFundingPart3 from './lesson-expansion/business-funding-part3';
 import * as literaturePart1 from './lesson-expansion/literature-part1';
+import * as musicPart1 from './lesson-expansion/music-part1';
 import * as neurosciencePart1 from './lesson-expansion/neuroscience-part1';
+import * as philosophyPart1 from './lesson-expansion/philosophy-part1';
+import * as philosophyPart2 from './lesson-expansion/philosophy-part2';
+import * as psychiatryPart1 from './lesson-expansion/psychiatry-part1';
 import * as russianPart1 from './lesson-expansion/russian-part1';
+import * as skincarePart1 from './lesson-expansion/skincare-part1';
 import * as theologyPart1 from './lesson-expansion/theology-part1';
 import * as veterinarySciencePart1 from './lesson-expansion/veterinary-science-part1';
 
 const slices: ExpansionSlice[] = [
   financePart1,
+  financePart2,
   businessFundingPart1,
   businessFundingPart2,
   businessFundingPart3,
   literaturePart1,
+  musicPart1,
   neurosciencePart1,
+  philosophyPart1,
+  philosophyPart2,
+  psychiatryPart1,
   russianPart1,
+  skincarePart1,
   theologyPart1,
   veterinarySciencePart1,
 ];
