@@ -16,7 +16,7 @@ const words = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
 /* Raise this as coverage lands. A floor rather than an exact count, because an exact
    count has to be edited on every addition and is eventually deleted. Never lower it:
    the number here is a promise about how much of the catalogue reads as a lesson. */
-const EXPANDED_LESSONS_FLOOR = 151;
+const EXPANDED_LESSONS_FLOOR = 280;
 
 const lessonFor = (key: string) => {
   const [subject, id] = key.split('/');

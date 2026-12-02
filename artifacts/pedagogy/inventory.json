@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:31:05.261Z",
+  "generatedAt": "2026-12-02T03:02:59.680Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
     "departments": 12,
@@ -9,8 +9,8 @@
     "historicalRequestedLevels": 650,
     "publishedMainLevels": 106,
     "freshApplicationAssessments": 231,
-    "lessonsWithCitedReadings": 921,
-    "textStudySequences": 921,
+    "lessonsWithCitedReadings": 1050,
+    "textStudySequences": 1050,
     "supplementalSequences": 3,
     "publishedModernLessons": 1090,
     "modernUnits": 218,
@@ -18,9 +18,9 @@
     "cumulativeLevelTests": 109,
     "extendedLegacyLessons": 66,
     "literatureOpeningGuides": 4,
-    "deeplyExpandedThisRevision": 961,
-    "modernLessonsNotDeeplyExpandedThisRevision": 129,
-    "newlyAuthoredDepthWords": 848114
+    "deeplyExpandedThisRevision": 1090,
+    "modernLessonsNotDeeplyExpandedThisRevision": 0,
+    "newlyAuthoredDepthWords": 915158
   },
   "subjects": [
     {
@@ -9156,6 +9156,158 @@
           "textStudySequence": true
         },
         {
+          "id": "02",
+          "title": "Needs and priorities",
+          "route": "/learn/finance/02",
+          "addedWords": 552,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "Fixed and variable costs",
+          "route": "/learn/finance/03",
+          "addedWords": 599,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "Emergency reserves",
+          "route": "/learn/finance/04",
+          "addedWords": 613,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Bank accounts and fees",
+          "route": "/learn/finance/05",
+          "addedWords": 592,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Simple and compound interest",
+          "route": "/learn/finance/06",
+          "addedWords": 552,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "Borrowing cost",
+          "route": "/learn/finance/07",
+          "addedWords": 597,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "Credit reports and scores",
+          "route": "/learn/finance/08",
+          "addedWords": 592,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "Insurance and risk transfer",
+          "route": "/learn/finance/09",
+          "addedWords": 574,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "Set a financial goal",
+          "route": "/learn/finance/10",
+          "addedWords": 622,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "Inflation and purchasing power",
+          "route": "/learn/finance/11",
+          "addedWords": 645,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "Asset classes",
+          "route": "/learn/finance/12",
+          "addedWords": 631,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Diversification",
+          "route": "/learn/finance/13",
+          "addedWords": 591,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Funds and costs",
+          "route": "/learn/finance/14",
+          "addedWords": 612,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Volatility and permanent loss",
+          "route": "/learn/finance/15",
+          "addedWords": 604,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "Bond prices and rates",
+          "route": "/learn/finance/16",
+          "addedWords": 634,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "Price and value",
+          "route": "/learn/finance/17",
+          "addedWords": 604,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Taxes and account rules",
+          "route": "/learn/finance/18",
+          "addedWords": 631,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Fraud and incentives",
+          "route": "/learn/finance/19",
+          "addedWords": 585,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Write an investment policy",
+          "route": "/learn/finance/20",
+          "addedWords": 650,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
           "id": "21",
           "title": "Discount dated cash flows before comparing choices",
           "route": "/learn/finance/21",
@@ -9636,27 +9788,7 @@
           "textStudySequence": true
         }
       ],
-      "notDeeplyExpandedThisRevision": [
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16",
-        "17",
-        "18",
-        "19",
-        "20"
-      ],
+      "notDeeplyExpandedThisRevision": [],
       "lessonRoutes": [
         "/learn/finance/01",
         "/learn/finance/02",
@@ -10194,6 +10326,166 @@
         }
       ],
       "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "Pulse before rhythm",
+          "route": "/learn/music/01",
+          "addedWords": 608,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "02",
+          "title": "Counting a bar",
+          "route": "/learn/music/02",
+          "addedWords": 551,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "Half-beat subdivision",
+          "route": "/learn/music/03",
+          "addedWords": 570,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "Rests have duration",
+          "route": "/learn/music/04",
+          "addedWords": 560,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Keyboard landmarks",
+          "route": "/learn/music/05",
+          "addedWords": 597,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Musical alphabet",
+          "route": "/learn/music/06",
+          "addedWords": 581,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "Relaxed keyboard touch",
+          "route": "/learn/music/07",
+          "addedWords": 586,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "Guitar setup",
+          "route": "/learn/music/08",
+          "addedWords": 598,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "One clean guitar note",
+          "route": "/learn/music/09",
+          "addedWords": 554,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "MIDI is information",
+          "route": "/learn/music/10",
+          "addedWords": 578,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "Intervals by distance",
+          "route": "/learn/music/11",
+          "addedWords": 567,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "Scale as an ordered pattern",
+          "route": "/learn/music/12",
+          "addedWords": 503,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Triads and stacking",
+          "route": "/learn/music/13",
+          "addedWords": 576,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Changing guitar shapes",
+          "route": "/learn/music/14",
+          "addedWords": 524,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Strum against a pulse",
+          "route": "/learn/music/15",
+          "addedWords": 567,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "Two-hand coordination",
+          "route": "/learn/music/16",
+          "addedWords": 515,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "FL Studio workspaces",
+          "route": "/learn/music/17",
+          "addedWords": 493,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Build a restrained beat",
+          "route": "/learn/music/18",
+          "addedWords": 527,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Velocity and dynamics",
+          "route": "/learn/music/19",
+          "addedWords": 552,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Arrange and listen back",
+          "route": "/learn/music/20",
+          "addedWords": 534,
+          "readings": 2,
+          "textStudySequence": true
+        },
         {
           "id": "21",
           "title": "Offbeat attacks without losing the beat",
@@ -10755,28 +11047,7 @@
           "textStudySequence": true
         }
       ],
-      "notDeeplyExpandedThisRevision": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16",
-        "17",
-        "18",
-        "19",
-        "20"
-      ],
+      "notDeeplyExpandedThisRevision": [],
       "lessonRoutes": [
         "/learn/music/01",
         "/learn/music/02",
@@ -11284,6 +11555,166 @@
       ],
       "deeplyExpandedThisRevision": [
         {
+          "id": "01",
+          "title": "Skin barrier function",
+          "route": "/learn/skincare/01",
+          "addedWords": 640,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "02",
+          "title": "Gentle cleansing",
+          "route": "/learn/skincare/02",
+          "addedWords": 558,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "Moisturizer roles",
+          "route": "/learn/skincare/03",
+          "addedWords": 591,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "Sun protection basics",
+          "route": "/learn/skincare/04",
+          "addedWords": 563,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Introduce one change",
+          "route": "/learn/skincare/05",
+          "addedWords": 548,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Read an ingredient list",
+          "route": "/learn/skincare/06",
+          "addedWords": 556,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "Irritation and allergy",
+          "route": "/learn/skincare/07",
+          "addedWords": 548,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "Cosmetic and medical claims",
+          "route": "/learn/skincare/08",
+          "addedWords": 547,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "Routine consistency",
+          "route": "/learn/skincare/09",
+          "addedWords": 509,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "Professional boundaries",
+          "route": "/learn/skincare/10",
+          "addedWords": 546,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "Exfoliation and tolerance",
+          "route": "/learn/skincare/11",
+          "addedWords": 549,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "Acne mechanisms",
+          "route": "/learn/skincare/12",
+          "addedWords": 517,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Retinoid literacy",
+          "route": "/learn/skincare/13",
+          "addedWords": 532,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Post-inflammatory marks",
+          "route": "/learn/skincare/14",
+          "addedWords": 514,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Patch testing limits",
+          "route": "/learn/skincare/15",
+          "addedWords": 577,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "Formulation matters",
+          "route": "/learn/skincare/16",
+          "addedWords": 526,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "Sanitation and contamination",
+          "route": "/learn/skincare/17",
+          "addedWords": 534,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Evaluate before-and-after images",
+          "route": "/learn/skincare/18",
+          "addedWords": 497,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Inclusive skin observation",
+          "route": "/learn/skincare/19",
+          "addedWords": 493,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Routine audit",
+          "route": "/learn/skincare/20",
+          "addedWords": 525,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
           "id": "21",
           "title": "Audit a product claim without mistaking registration for approval",
           "route": "/learn/skincare/21",
@@ -11764,28 +12195,7 @@
           "textStudySequence": true
         }
       ],
-      "notDeeplyExpandedThisRevision": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16",
-        "17",
-        "18",
-        "19",
-        "20"
-      ],
+      "notDeeplyExpandedThisRevision": [],
       "lessonRoutes": [
         "/learn/skincare/01",
         "/learn/skincare/02",
@@ -12328,6 +12738,166 @@
         }
       ],
       "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "Psychiatry as a discipline",
+          "route": "/learn/psychiatry/01",
+          "addedWords": 612,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "02",
+          "title": "Symptoms and signs",
+          "route": "/learn/psychiatry/02",
+          "addedWords": 643,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "Duration and impairment",
+          "route": "/learn/psychiatry/03",
+          "addedWords": 655,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "Biopsychosocial formulation",
+          "route": "/learn/psychiatry/04",
+          "addedWords": 625,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Time course",
+          "route": "/learn/psychiatry/05",
+          "addedWords": 639,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Mental status examination",
+          "route": "/learn/psychiatry/06",
+          "addedWords": 623,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "Screening versus diagnosis",
+          "route": "/learn/psychiatry/07",
+          "addedWords": 632,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "Mood and affect",
+          "route": "/learn/psychiatry/08",
+          "addedWords": 631,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "Anxiety and threat",
+          "route": "/learn/psychiatry/09",
+          "addedWords": 641,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "Sleep and mental health",
+          "route": "/learn/psychiatry/10",
+          "addedWords": 628,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "Differential reasoning",
+          "route": "/learn/psychiatry/11",
+          "addedWords": 618,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "Developmental context",
+          "route": "/learn/psychiatry/12",
+          "addedWords": 625,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Trauma-informed inquiry",
+          "route": "/learn/psychiatry/13",
+          "addedWords": 628,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Psychosis and careful language",
+          "route": "/learn/psychiatry/14",
+          "addedWords": 632,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Risk assessment is dynamic",
+          "route": "/learn/psychiatry/15",
+          "addedWords": 661,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "Psychotherapy mechanisms",
+          "route": "/learn/psychiatry/16",
+          "addedWords": 643,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "Medication literacy",
+          "route": "/learn/psychiatry/17",
+          "addedWords": 633,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Shared decision-making",
+          "route": "/learn/psychiatry/18",
+          "addedWords": 611,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Evidence and generalization",
+          "route": "/learn/psychiatry/19",
+          "addedWords": 614,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Recovery and outcomes",
+          "route": "/learn/psychiatry/20",
+          "addedWords": 614,
+          "readings": 2,
+          "textStudySequence": true
+        },
         {
           "id": "21",
           "title": "Build a timeline that can change your hypothesis",
@@ -12889,28 +13459,7 @@
           "textStudySequence": true
         }
       ],
-      "notDeeplyExpandedThisRevision": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16",
-        "17",
-        "18",
-        "19",
-        "20"
-      ],
+      "notDeeplyExpandedThisRevision": [],
       "lessonRoutes": [
         "/learn/psychiatry/01",
         "/learn/psychiatry/02",
@@ -13629,6 +14178,406 @@
           "textStudySequence": false
         },
         {
+          "id": "11",
+          "title": "Consequentialist reasoning",
+          "route": "/learn/philosophy/11",
+          "addedWords": 410,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "Duties and constraints",
+          "route": "/learn/philosophy/12",
+          "addedWords": 437,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Virtue and practical wisdom",
+          "route": "/learn/philosophy/13",
+          "addedWords": 458,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Freedom and determinism",
+          "route": "/learn/philosophy/14",
+          "addedWords": 427,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Mind and explanation",
+          "route": "/learn/philosophy/15",
+          "addedWords": 394,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "Personal identity",
+          "route": "/learn/philosophy/16",
+          "addedWords": 390,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "Justice and distribution",
+          "route": "/learn/philosophy/17",
+          "addedWords": 396,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Bayesian revision in words",
+          "route": "/learn/philosophy/18",
+          "addedWords": 385,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Is and ought",
+          "route": "/learn/philosophy/19",
+          "addedWords": 367,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Build and revise an argument",
+          "route": "/learn/philosophy/20",
+          "addedWords": 389,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "21",
+          "title": "Propositions and logical form",
+          "route": "/learn/philosophy/21",
+          "addedWords": 363,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "22",
+          "title": "Inclusive disjunction",
+          "route": "/learn/philosophy/22",
+          "addedWords": 401,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "23",
+          "title": "Material implication and its limits",
+          "route": "/learn/philosophy/23",
+          "addedWords": 398,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "24",
+          "title": "Modus ponens and affirming the consequent",
+          "route": "/learn/philosophy/24",
+          "addedWords": 385,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "25",
+          "title": "Modus tollens and denying the antecedent",
+          "route": "/learn/philosophy/25",
+          "addedWords": 391,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "26",
+          "title": "Negating conjunctions and disjunctions",
+          "route": "/learn/philosophy/26",
+          "addedWords": 387,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "27",
+          "title": "Testing validity with countermodels",
+          "route": "/learn/philosophy/27",
+          "addedWords": 402,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "28",
+          "title": "Universal and existential quantifiers",
+          "route": "/learn/philosophy/28",
+          "addedWords": 403,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "29",
+          "title": "Quantifier order and dependency",
+          "route": "/learn/philosophy/29",
+          "addedWords": 408,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "30",
+          "title": "Negating quantified claims",
+          "route": "/learn/philosophy/30",
+          "addedWords": 395,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "31",
+          "title": "Gettier cases and epistemic luck",
+          "route": "/learn/philosophy/31",
+          "addedWords": 401,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "32",
+          "title": "Rebutting and undercutting defeaters",
+          "route": "/learn/philosophy/32",
+          "addedWords": 364,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "33",
+          "title": "Internalism and externalism about justification",
+          "route": "/learn/philosophy/33",
+          "addedWords": 388,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "34",
+          "title": "Reliabilism and the generality problem",
+          "route": "/learn/philosophy/34",
+          "addedWords": 372,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "35",
+          "title": "The regress of reasons",
+          "route": "/learn/philosophy/35",
+          "addedWords": 386,
+          "readings": 3,
+          "textStudySequence": true
+        },
+        {
+          "id": "36",
+          "title": "Testimony and responsible reliance",
+          "route": "/learn/philosophy/36",
+          "addedWords": 508,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "37",
+          "title": "Disagreement between epistemic peers",
+          "route": "/learn/philosophy/37",
+          "addedWords": 479,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "38",
+          "title": "Epistemic injustice",
+          "route": "/learn/philosophy/38",
+          "addedWords": 478,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "39",
+          "title": "Contextualism and standards for knowledge",
+          "route": "/learn/philosophy/39",
+          "addedWords": 469,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "40",
+          "title": "Design an epistemic audit",
+          "route": "/learn/philosophy/40",
+          "addedWords": 439,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "41",
+          "title": "Hume’s problem of induction",
+          "route": "/learn/philosophy/41",
+          "addedWords": 449,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "42",
+          "title": "Falsifiability and risky prediction",
+          "route": "/learn/philosophy/42",
+          "addedWords": 460,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "43",
+          "title": "Auxiliary assumptions and theory testing",
+          "route": "/learn/philosophy/43",
+          "addedWords": 435,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "44",
+          "title": "Underdetermination and model choice",
+          "route": "/learn/philosophy/44",
+          "addedWords": 437,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "45",
+          "title": "Scientific realism and instrumentalism",
+          "route": "/learn/philosophy/45",
+          "addedWords": 430,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "46",
+          "title": "Explanation versus prediction",
+          "route": "/learn/philosophy/46",
+          "addedWords": 437,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "47",
+          "title": "Confounding and causal diagrams",
+          "route": "/learn/philosophy/47",
+          "addedWords": 458,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "48",
+          "title": "Randomization and its boundaries",
+          "route": "/learn/philosophy/48",
+          "addedWords": 415,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "49",
+          "title": "Selection and collider bias",
+          "route": "/learn/philosophy/49",
+          "addedWords": 456,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "50",
+          "title": "Preregistered tests and exploratory discovery",
+          "route": "/learn/philosophy/50",
+          "addedWords": 411,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "51",
+          "title": "Act and rule consequentialism",
+          "route": "/learn/philosophy/51",
+          "addedWords": 440,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "52",
+          "title": "Kantian universalization and maxims",
+          "route": "/learn/philosophy/52",
+          "addedWords": 443,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "53",
+          "title": "Humanity as an end",
+          "route": "/learn/philosophy/53",
+          "addedWords": 418,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "54",
+          "title": "Prima facie duties and moral conflict",
+          "route": "/learn/philosophy/54",
+          "addedWords": 458,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "55",
+          "title": "Double effect and intended means",
+          "route": "/learn/philosophy/55",
+          "addedWords": 426,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "56",
+          "title": "Doing, allowing and negative responsibility",
+          "route": "/learn/philosophy/56",
+          "addedWords": 429,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "57",
+          "title": "Moral luck and the control condition",
+          "route": "/learn/philosophy/57",
+          "addedWords": 393,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "58",
+          "title": "Contractualism and reasonable rejection",
+          "route": "/learn/philosophy/58",
+          "addedWords": 450,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "59",
+          "title": "Reflective equilibrium",
+          "route": "/learn/philosophy/59",
+          "addedWords": 418,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "60",
+          "title": "Capstone: justify an accessible public service",
+          "route": "/learn/philosophy/60",
+          "addedWords": 412,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
           "id": "61",
           "title": "Authority is not the same as getting things right",
           "route": "/learn/philosophy/61",
@@ -14029,58 +14978,7 @@
           "textStudySequence": true
         }
       ],
-      "notDeeplyExpandedThisRevision": [
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16",
-        "17",
-        "18",
-        "19",
-        "20",
-        "21",
-        "22",
-        "23",
-        "24",
-        "25",
-        "26",
-        "27",
-        "28",
-        "29",
-        "30",
-        "31",
-        "32",
-        "33",
-        "34",
-        "35",
-        "36",
-        "37",
-        "38",
-        "39",
-        "40",
-        "41",
-        "42",
-        "43",
-        "44",
-        "45",
-        "46",
-        "47",
-        "48",
-        "49",
-        "50",
-        "51",
-        "52",
-        "53",
-        "54",
-        "55",
-        "56",
-        "57",
-        "58",
-        "59",
-        "60"
-      ],
+      "notDeeplyExpandedThisRevision": [],
       "lessonRoutes": [
         "/learn/philosophy/01",
         "/learn/philosophy/02",
