@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ProgramPath } from "@/components/Learning";
 import { SubjectIcon } from "@/components/SubjectIcon";
-import { CurriculumHorizon } from "@/components/CurriculumHorizon";
+import { CipherWheel } from "./CipherWheel";
+import { CurriculumHorizon } from "./CurriculumHorizon";
 
 const rooms = {
   russian: {
@@ -89,6 +90,7 @@ export function SubjectRoom({ subject }: { subject: SubjectSlug }) {
     <header className="lesson-topbar"><Link href="/professorcitachka" className="back-link"><span aria-hidden="true">←</span> Professor’s Study</Link><span className="room-state">Department established</span></header>
     <article className="subject-room-content"><div className="room-code" aria-hidden="true"><SubjectIcon subject={subject} /></div><p className="eyebrow">Professor Citachka · Department</p><h1>{room.title}</h1><ProgramPath subject={subject} /><p className="room-description">{room.description}</p><blockquote>{room.opening}</blockquote>
       <section className="study-map" aria-labelledby="study-map-title"><p className="eyebrow">Your pathway</p><h2 id="study-map-title">Study Map</h2><p>Each unit builds on the one before it. We advance through demonstrated understanding, not mere completion.</p><ol>{room.units.map(([number, title, detail], index) => <li data-testid="study-map-unit" key={number}><span>{number}</span><div><h3>{title}</h3><p>{detail}</p>{subject === "neuroscience" && <Link className="study-map-lesson-link" href={`/subjects/neuroscience/${neuroscienceLessonPaths[index]}`}>{index === 0 ? "Begin Unit 1: Neural Foundations" : `Continue to Lesson ${number}: ${title}`}</Link>}{subject === "finance" && <Link className="study-map-lesson-link" href={`/subjects/finance/${financeLessonPaths[index]}`}>{index === 0 ? "Begin Unit 1: Cash Flow Basics" : `Continue to Lesson ${number}: ${title}`}</Link>}{subject === "veterinary-science" && <Link className="study-map-lesson-link" href={`/subjects/veterinary-science/${veterinaryLessonLinks[index]}`}>{index === 0 ? "Begin Unit 1: Clinical Foundations" : `Continue to Lesson ${number}: ${title}`}</Link>}</div></li>)}</ol></section>
+      {subject === "cryptology" && <CipherWheel />}
       {subject !== "russian" && <CurriculumHorizon subject={subject} />}
       {subject === "russian" ? <Link className="primary-action" href={room.start}>Begin Unit 1: Alphabet Foundations <span aria-hidden="true">→</span></Link> : subject === "neuroscience" ? <Link className="primary-action" href={`/subjects/neuroscience/${neuroscienceLessonPaths[0]}`}>Begin Unit 1: Neural Foundations <span aria-hidden="true">→</span></Link> : subject === "finance" ? <Link className="primary-action" href={`/subjects/finance/${financeLessonPaths[0]}`}>Start Finance curriculum <span aria-hidden="true">→</span></Link> : subject === "veterinary-science" ? <Link className="primary-action" href="/subjects/veterinary-science/clinical-foundations">Begin Unit 1: Clinical Foundations <span aria-hidden="true">→</span></Link> : subject === "calculus" ? <Link className="primary-action" href="/learn/calculus/01">Begin Unit 1: Rates of Change <span aria-hidden="true">→</span></Link> : subject === "cryptology" ? <Link className="primary-action" href="/learn/cryptology/01">Begin Unit 1: What Secrecy Means <span aria-hidden="true">→</span></Link> : <Link className="primary-action" href="/professorcitachka">Return to the Professor’s Study <span aria-hidden="true">→</span></Link>}
     </article></main>;
