@@ -10,7 +10,8 @@ export type SubjectIconName =
   | "skincare"
   | "psychiatry"
   | "philosophy"
-  | "calculus";
+  | "calculus"
+  | "cryptology";
 
 export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
   if (subject === "russian") {
@@ -54,6 +55,9 @@ export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
         ) : null}
         {subject === "music" ? <path d="M11 7v16.5a4 4 0 1 1-2-3.45V10.3l12-3v13.2a4 4 0 1 1-2-3.45V4.7L11 7Z" /> : null}
         {subject === "skincare" ? <><path d="M16 4c5.5 5.3 8.5 9.4 8.5 14a8.5 8.5 0 0 1-17 0c0-4.6 3-8.7 8.5-14Z" /><path d="M12.5 20c1.7 1.7 4.9 1.7 6.6 0" /></> : null}
+        {/* A key: bow, shaft and two teeth. It reads at icon size, and it says secrecy
+            without leaning on a padlock that the site already uses for progress. */}
+        {subject === "cryptology" ? <><circle cx="9.5" cy="22.5" r="4.5" /><path d="M12.5 19.5 24 8" /><path d="M20 12l3 3" /><path d="M16.8 15.2l3 3" /></> : null}
         {/* A curve and its tangent at the turning point: the one picture that says
             derivative without needing a symbol, and legible at icon size. */}
         {subject === "calculus" ? <><path d="M4 24C9 10 23 10 28 24" /><path d="M9 17h14" /><circle cx="16" cy="17" r="1.7" /></> : null}

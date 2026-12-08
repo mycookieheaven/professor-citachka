@@ -1,5 +1,6 @@
 import { humanities, type Row } from './humanities';
 import { calculusLevels } from './calculus-course';
+import { cryptologyLevels } from './cryptology-course';
 import { expandTopic } from './lesson-expansion';
 import { philosophyContinuation } from './philosophy-continuation';
 import { sciences } from './sciences';
@@ -23,13 +24,19 @@ const catalog: [string,string,string,string,string][] = [
  ['skincare','Skincare','Barrier-respecting care, ingredient literacy and professional boundaries.','Gentle care foundations','Evaluation and routine design'],
  ['psychiatry','Psychiatry','Mental-health concepts, contextual assessment and person-centered care.','Clinical concepts','Reasoning, evidence and recovery'],
  ['philosophy','Philosophy','Arguments, knowledge, ethics and rigorous disagreement.','Tools for clear reasoning','Ethics, mind and critical synthesis'],
- ['calculus','Calculus','Limits, derivatives and accumulation built from first principles, with equations to solve at every step.','Rates of change and the derivative','Rules, shape and accumulation']
+ ['calculus','Calculus','Limits, derivatives and accumulation built from first principles, with equations to solve at every step.','Rates of change and the derivative','Rules, shape and accumulation'],
+ ['cryptology','Cryptology','Secrecy from substitution ciphers to post-quantum encryption, with the mathematics that decides what is breakable and what is safe.','Classical secrecy and the making of modern ciphers','Public keys, attacks and the quantum adversary']
 ];
 const rows:Record<string,Row[]>={...humanities,...sciences,...practical,music,russian};
 export const programs:Program[]=catalog.map(([id,title,description,first,second])=>{
 /* Calculus is authored as its own module rather than as seven-field tuples, because
    each lesson carries a depth set and a note set and a tuple cannot say so. Its
    levels are already grouped, so it skips the slice-by-twenty construction below. */
+ if(id==='cryptology')return {id,title,description,levels:cryptologyLevels.map(level=>({title:level.title,topics:level.lessons.map((lesson):Topic=>({
+  id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,
+  question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,
+  depth:lesson.depth,readings:lesson.readings,visual:lesson.visual,tips:lesson.tips
+ }))}))};
  if(id==='calculus')return {id,title,description,levels:calculusLevels.map(level=>({title:level.title,topics:level.lessons.map((lesson):Topic=>({
   id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,
   question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,

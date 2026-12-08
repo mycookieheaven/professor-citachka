@@ -10,7 +10,7 @@
  * kind is a closed set so the renderer can label each card honestly instead of
  * dressing every remark up as important.
  */
-export type ProfessorTipKind = "key" | "fun" | "relevance" | "warning";
+export type ProfessorTipKind = "key" | "fun" | "relevance" | "warning" | "practice";
 
 export type ProfessorTip = {
   kind: ProfessorTipKind;
@@ -23,11 +23,12 @@ export const professorTipLabels: Record<ProfessorTipKind, string> = {
   fun: "Fun fact",
   relevance: "Why it matters",
   warning: "Common trap",
+  practice: "Try it yourself",
 };
 
 /** Narrow an unknown string to a kind, so authored JSON cannot invent one. */
 export function isProfessorTipKind(value: string): value is ProfessorTipKind {
-  return value === "key" || value === "fun" || value === "relevance" || value === "warning";
+  return value === "key" || value === "fun" || value === "relevance" || value === "warning" || value === "practice";
 }
 
 /**

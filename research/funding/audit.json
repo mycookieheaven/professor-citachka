@@ -159,6 +159,11 @@
       "id": "calculus",
       "levels": 2,
       "topics": 20
+    },
+    {
+      "id": "cryptology",
+      "levels": 2,
+      "topics": 20
     }
   ],
   "routes": [

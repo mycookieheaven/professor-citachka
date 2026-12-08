@@ -5,7 +5,7 @@ import {SiteNavigation} from './SiteNavigation';
 vi.mock('next/navigation',()=>({usePathname:()=>'/subjects/business-funding'}));
 it('shows priority two consistently in cards, desktop, mobile and department navigation with an actual icon',()=>{
  const {container}=render(<HomePage/>);
- expect(screen.getByText('12 departments · a place for every curiosity')).toBeVisible();
+ expect(screen.getByText('13 departments · a place for every curiosity')).toBeVisible();
  expect([...container.querySelectorAll('.subject-study-card .subject-copy strong')].slice(0,2).map(e=>e.textContent)).toEqual(['Russian','Business Funding & Sales']);
  expect(container.querySelector('[data-subject-icon="business-funding"] svg path')).not.toBeNull();
  const nav=screen.getByRole('navigation',{name:'Primary navigation'});

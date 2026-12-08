@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-02T03:02:59.680Z",
+  "generatedAt": "2026-12-08T21:13:52.260Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
-    "departments": 12,
-    "requestedCoreUnits": 1200,
-    "publishedCoreUnits": 212,
-    "remainingRequestedCoreUnits": 988,
-    "historicalRequestedLevels": 650,
-    "publishedMainLevels": 106,
+    "departments": 13,
+    "requestedCoreUnits": 1300,
+    "publishedCoreUnits": 216,
+    "remainingRequestedCoreUnits": 1084,
+    "historicalRequestedLevels": 700,
+    "publishedMainLevels": 108,
     "freshApplicationAssessments": 231,
-    "lessonsWithCitedReadings": 1050,
-    "textStudySequences": 1050,
+    "lessonsWithCitedReadings": 1070,
+    "textStudySequences": 1070,
     "supplementalSequences": 3,
-    "publishedModernLessons": 1090,
-    "modernUnits": 218,
-    "unitQuizzes": 218,
-    "cumulativeLevelTests": 109,
+    "publishedModernLessons": 1110,
+    "modernUnits": 222,
+    "unitQuizzes": 222,
+    "cumulativeLevelTests": 111,
     "extendedLegacyLessons": 66,
     "literatureOpeningGuides": 4,
-    "deeplyExpandedThisRevision": 1090,
+    "deeplyExpandedThisRevision": 1110,
     "modernLessonsNotDeeplyExpandedThisRevision": 0,
-    "newlyAuthoredDepthWords": 915158
+    "newlyAuthoredDepthWords": 925991
   },
   "subjects": [
     {
@@ -15389,6 +15389,303 @@
         "/learn/calculus/20"
       ],
       "extendedRoutes": []
+    },
+    {
+      "id": "cryptology",
+      "title": "Cryptology",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 4,
+      "remainingRequestedUnits": 96,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 2,
+      "supplementalSequences": 0,
+      "lessonCount": 20,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "Classical secrecy and what security even means",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Threat models, substitution ciphers, frequency analysis, the one-time pad and entropy",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Symmetric machinery that real systems use",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "Block ciphers, AES, modes of operation, hash functions and message authentication",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/cryptology/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/cryptology/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/cryptology/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/cryptology/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/cryptology/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/cryptology/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "What secrecy actually is: confidentiality, integrity, authenticity and the adversarial threat model",
+          "route": "/learn/cryptology/01",
+          "addedWords": 477,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "02",
+          "title": "Substitution and the logic of frequency analysis, from Caesar's shift to breaking a monoalphabetic cipher",
+          "route": "/learn/cryptology/02",
+          "addedWords": 481,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "Polyalphabetic ciphers: Vigenere, the running key, and why shifting defeats letter counts",
+          "route": "/learn/cryptology/03",
+          "addedWords": 550,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "Perfect secrecy: the one-time pad, what an information-theoretic proof buys, and why it fails in practice",
+          "route": "/learn/cryptology/04",
+          "addedWords": 505,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Entropy, keys and keyspace: measuring uncertainty and why 256 bits is not magic",
+          "route": "/learn/cryptology/05",
+          "addedWords": 498,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Block ciphers and the Feistel idea: confusion, diffusion and why DES was built the way it was",
+          "route": "/learn/cryptology/06",
+          "addedWords": 713,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "AES and substitution-permutation networks: rounds, state, and what 128-bit security actually claims",
+          "route": "/learn/cryptology/07",
+          "addedWords": 675,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "Modes of operation: why ECB leaks structure, and how CBC, CTR and GCM differ",
+          "route": "/learn/cryptology/08",
+          "addedWords": 640,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "Hash functions: preimage, second preimage and collision resistance, and the birthday bound",
+          "route": "/learn/cryptology/09",
+          "addedWords": 611,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "Message authentication codes and the difference between a hash and a MAC",
+          "route": "/learn/cryptology/10",
+          "addedWords": 636,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "The key distribution problem: why two strangers cannot share a secret without meeting",
+          "route": "/learn/cryptology/11",
+          "addedWords": 493,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "RSA from first principles: modular arithmetic, Euler's theorem, and why factoring breaks it",
+          "route": "/learn/cryptology/12",
+          "addedWords": 522,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Diffie-Hellman and the discrete logarithm problem: agreement without transmission",
+          "route": "/learn/cryptology/13",
+          "addedWords": 506,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Elliptic curve cryptography: the group law, why smaller keys give equal security, and the cost",
+          "route": "/learn/cryptology/14",
+          "addedWords": 523,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Digital signatures and certificates: how a name becomes a trusted key",
+          "route": "/learn/cryptology/15",
+          "addedWords": 489,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "Cryptanalysis of public keys: from trial division to the number field sieve",
+          "route": "/learn/cryptology/16",
+          "addedWords": 547,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "Shor's algorithm: period finding, the quantum Fourier transform, and why RSA and elliptic curves fall together",
+          "route": "/learn/cryptology/17",
+          "addedWords": 482,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Grover's algorithm: quadratic speedup, why symmetric keys are halved and not broken",
+          "route": "/learn/cryptology/18",
+          "addedWords": 464,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Post-quantum cryptography: lattices, hash-based signatures, and the standards actually chosen",
+          "route": "/learn/cryptology/19",
+          "addedWords": 498,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Harvest now, decrypt later: migrating a real system, hybrid modes, and the honest limits",
+          "route": "/learn/cryptology/20",
+          "addedWords": 523,
+          "readings": 2,
+          "textStudySequence": true
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/cryptology/01",
+        "/learn/cryptology/02",
+        "/learn/cryptology/03",
+        "/learn/cryptology/04",
+        "/learn/cryptology/05",
+        "/learn/cryptology/06",
+        "/learn/cryptology/07",
+        "/learn/cryptology/08",
+        "/learn/cryptology/09",
+        "/learn/cryptology/10",
+        "/learn/cryptology/11",
+        "/learn/cryptology/12",
+        "/learn/cryptology/13",
+        "/learn/cryptology/14",
+        "/learn/cryptology/15",
+        "/learn/cryptology/16",
+        "/learn/cryptology/17",
+        "/learn/cryptology/18",
+        "/learn/cryptology/19",
+        "/learn/cryptology/20"
+      ],
+      "extendedRoutes": []
     }
   ],
   "guideRoutes": [
@@ -15408,7 +15705,7 @@
   ],
   "media": {
     "scope": "All published modern lessons, extended lessons and book guides; excludes decorative brand/art. Legacy repeated scene art is retained but not counted as newly authored topic-specific instruction.",
-    "totalLearningEntries": 1160,
+    "totalLearningEntries": 1180,
     "originalTopicIllustrationsAdded": 4,
     "controllableAnimatedDiagramsAdded": 4,
     "lessonsWithMetadataVerifiedVideo": 9,
@@ -16501,6 +16798,26 @@
       "/learn/calculus/18",
       "/learn/calculus/19",
       "/learn/calculus/20",
+      "/learn/cryptology/01",
+      "/learn/cryptology/02",
+      "/learn/cryptology/03",
+      "/learn/cryptology/04",
+      "/learn/cryptology/05",
+      "/learn/cryptology/06",
+      "/learn/cryptology/07",
+      "/learn/cryptology/08",
+      "/learn/cryptology/09",
+      "/learn/cryptology/10",
+      "/learn/cryptology/11",
+      "/learn/cryptology/12",
+      "/learn/cryptology/13",
+      "/learn/cryptology/14",
+      "/learn/cryptology/15",
+      "/learn/cryptology/16",
+      "/learn/cryptology/17",
+      "/learn/cryptology/18",
+      "/learn/cryptology/19",
+      "/learn/cryptology/20",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -17659,6 +17976,26 @@
       "/learn/calculus/18",
       "/learn/calculus/19",
       "/learn/calculus/20",
+      "/learn/cryptology/01",
+      "/learn/cryptology/02",
+      "/learn/cryptology/03",
+      "/learn/cryptology/04",
+      "/learn/cryptology/05",
+      "/learn/cryptology/06",
+      "/learn/cryptology/07",
+      "/learn/cryptology/08",
+      "/learn/cryptology/09",
+      "/learn/cryptology/10",
+      "/learn/cryptology/11",
+      "/learn/cryptology/12",
+      "/learn/cryptology/13",
+      "/learn/cryptology/14",
+      "/learn/cryptology/15",
+      "/learn/cryptology/16",
+      "/learn/cryptology/17",
+      "/learn/cryptology/18",
+      "/learn/cryptology/19",
+      "/learn/cryptology/20",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -28620,6 +28957,206 @@
       {
         "key": "calculus/20",
         "route": "/learn/calculus/20",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/01",
+        "route": "/learn/cryptology/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/02",
+        "route": "/learn/cryptology/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/03",
+        "route": "/learn/cryptology/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/04",
+        "route": "/learn/cryptology/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/05",
+        "route": "/learn/cryptology/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/06",
+        "route": "/learn/cryptology/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/07",
+        "route": "/learn/cryptology/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/08",
+        "route": "/learn/cryptology/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/09",
+        "route": "/learn/cryptology/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/10",
+        "route": "/learn/cryptology/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/11",
+        "route": "/learn/cryptology/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/12",
+        "route": "/learn/cryptology/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/13",
+        "route": "/learn/cryptology/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/14",
+        "route": "/learn/cryptology/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/15",
+        "route": "/learn/cryptology/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/16",
+        "route": "/learn/cryptology/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/17",
+        "route": "/learn/cryptology/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/18",
+        "route": "/learn/cryptology/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/19",
+        "route": "/learn/cryptology/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cryptology/20",
+        "route": "/learn/cryptology/20",
         "newTopicIllustration": false,
         "newControllableAnimation": false,
         "videoId": null,
