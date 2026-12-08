@@ -5,11 +5,14 @@ import "./cat.css";
 import "./boot.css";
 import "./learning.css";
 import "./motion.css";
+import "./lively.css";
 import "./unit-path.css";
 import "./landing.css";
 import {CookieBootScreen} from "@/components/CookieBootScreen";
 import {StudyCelebration} from "@/components/StudyCelebration";
 import { PinkGlitterCursor } from "@/components/PinkGlitterCursor";
+import { AmbientField } from "@/components/AmbientField";
+import { ScrollReveal } from "@/components/ScrollReveal";
 import { SiteChrome } from "@/components/SiteChrome";
 import {SiteNavigation} from "@/components/SiteNavigation";
 import {ReadAloudControls} from "@/components/ReadAloudControls";
@@ -97,6 +100,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <span className="boot-word">cookieheaven</span>
         </div>
         <CookieBootScreen />
+        {/* Decoration and scroll reveal sit in the root layout rather than in the site
+            chrome, because the chrome deliberately renders nothing on the personal
+            pages and the landing page is one of them. */}
+        <AmbientField />
+        <ScrollReveal />
         <SiteChrome />
         <SiteNavigation />
         <StudyCelebration />

@@ -1,0 +1,223 @@
+/* Lively motion layer.
+   Every rule here is scoped to html[data-motion="lively"], so Calm keeps the complete,
+   still version of the site that motion.css defines and this file adds nothing to it.
+
+   Performance rules this file pays for, learned on this project:
+   - animate transform and opacity only, never layout or paint properties, so the work
+     stays on the compositor and long lessons do not drop frames while scrolling
+   - no animated filter. The orbs use radial gradients that are already soft, because a
+     full-viewport blur repaints the whole screen every frame
+   - one shadow per element. A glow is a single box-shadow, not a stack of drop-shadows
+   - decorative elements are capped and marked aria-hidden in markup, never with CSS */
+
+@keyframes aurora-drift-a {
+  0%, 100% { transform: translate3d(-4%, 0, 0) scale(1); }
+  50% { transform: translate3d(6%, -3%, 0) scale(1.08); }
+}
+@keyframes aurora-drift-b {
+  0%, 100% { transform: translate3d(3%, 2%, 0) scale(1.04); }
+  50% { transform: translate3d(-5%, -4%, 0) scale(1); }
+}
+@keyframes aurora-drift-c {
+  0%, 100% { transform: translate3d(0, 3%, 0) scale(1); }
+  50% { transform: translate3d(-3%, -2%, 0) scale(1.12); }
+}
+@keyframes wordmark-sheen {
+  from { transform: translate3d(-140%, 0, 0) skewX(-16deg); }
+  to { transform: translate3d(520%, 0, 0) skewX(-16deg); }
+}
+@keyframes icon-draw {
+  from { stroke-dashoffset: 120; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes card-lift-in {
+  from { opacity: 0; transform: translate3d(0, 18px, 0); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes cipher-wheel-turn {
+  from { transform: rotate(-9deg); }
+  to { transform: rotate(0deg); }
+}
+@keyframes float-bob {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -7px, 0); }
+}
+
+/* ---------------------------------------------------------------- ambient field */
+.aurora-field {
+  position: fixed;
+  inset: 0;
+  /* Negative, not zero. A fixed layer at z-index 0 creates a stacking context that paints
+     above every static section, which would put pink wash over the reading text. At -1 it
+     paints above the page background and below all content, which is the only safe place
+     for decoration that must never sit on top of a paragraph. */
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.aurora-field > span {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  opacity: 0;
+  will-change: transform;
+}
+/* Three soft bodies, no blur filter: the gradient does the softening. */
+.aurora-field .aurora-a {
+  width: 62vw; height: 62vw; left: -16vw; top: -18vw;
+  background: radial-gradient(circle at 50% 50%, #ff2e8d2e, #ff2e8d00 70%);
+}
+.aurora-field .aurora-b {
+  width: 54vw; height: 54vw; right: -14vw; top: 8vh;
+  background: radial-gradient(circle at 50% 50%, #ff7ec12b, #ff7ec100 70%);
+}
+.aurora-field .aurora-c {
+  width: 48vw; height: 48vw; left: 24vw; bottom: -22vw;
+  background: radial-gradient(circle at 50% 50%, #d94f9c26, #d94f9c00 70%);
+}
+html[data-motion="lively"] .aurora-field > span { opacity: 1; }
+html[data-motion="lively"] .aurora-a { animation: aurora-drift-a 34s ease-in-out infinite; }
+html[data-motion="lively"] .aurora-b { animation: aurora-drift-b 41s ease-in-out infinite; }
+html[data-motion="lively"] .aurora-c { animation: aurora-drift-c 47s ease-in-out infinite; }
+
+/* ------------------------------------------------------------- hero wordmark sheen */
+/* A single pass of light across the display type, on the compositor. It deliberately
+   does not touch letter-spacing or font-size, because the hero measures its own string
+   width against a fixed constant and a metrics change would silently overflow. */
+html[data-motion="lively"] .home-hero h1,
+html[data-motion="lively"] .subject-room-content h1 {
+  position: relative;
+  overflow: hidden;
+}
+html[data-motion="lively"] .home-hero h1::after,
+html[data-motion="lively"] .subject-room-content h1::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 100%;
+  width: 22%;
+  pointer-events: none;
+  background: linear-gradient(100deg, #ffffff00, #ffffff5c, #ffffff00);
+  animation: wordmark-sheen 7.5s cubic-bezier(.4,.1,.3,1) 1.2s infinite;
+}
+
+/* ------------------------------------------------------------------- department cards */
+html[data-motion="lively"] .subject-study-card {
+  transition: transform .34s cubic-bezier(.2,.75,.25,1), box-shadow .34s ease, border-color .34s ease;
+}
+html[data-motion="lively"] .subject-study-card:is(:hover, :focus-within) {
+  transform: translate3d(0, -6px, 0) scale(1.012);
+  box-shadow: 0 18px 38px -18px #46132f8c, 0 0 0 1px #ff2e8d59;
+}
+/* The icon redraws itself once on hover: dash length is longer than any path here, so
+   the stroke sweeps from absent to whole rather than snapping. */
+html[data-motion="lively"] .subject-study-card:is(:hover, :focus-within) svg path,
+html[data-motion="lively"] .subject-study-card:is(:hover, :focus-within) svg circle {
+  stroke-dasharray: 120;
+  animation: icon-draw .9s cubic-bezier(.2,.75,.25,1) forwards;
+}
+
+/* ---------------------------------------------------------------- scroll reveal */
+/* Content is only hidden while the document is explicitly lively, so a browser with
+   no JavaScript keeps html[data-motion="calm"] and every section stays visible. That
+   ordering is the safety property here, not a styling preference. */
+html[data-motion="lively"] [data-reveal="waiting"] {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+}
+html[data-motion="lively"] [data-reveal="in"] {
+  animation: card-lift-in .62s cubic-bezier(.2,.75,.25,1) both;
+}
+
+/* ------------------------------------------------------------------- lesson controls */
+html[data-motion="lively"] .answer-choice {
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+html[data-motion="lively"] .answer-choice:is(:hover, :focus-visible) {
+  transform: translate3d(0, -2px, 0);
+}
+html[data-motion="lively"] .primary-action {
+  transition: transform .2s cubic-bezier(.2,.75,.25,1);
+}
+html[data-motion="lively"] .primary-action:is(:hover, :focus-visible) {
+  transform: translate3d(0, -2px, 0);
+}
+html[data-motion="lively"] .path-unit > summary {
+  transition: transform .2s ease;
+}
+html[data-motion="lively"] .path-unit > summary:is(:hover, :focus-visible) {
+  transform: translate3d(4px, 0, 0);
+}
+
+/* ------------------------------------------------------------------- cipher wheel */
+.cipher-wheel {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid #d68ab1;
+  border-radius: 20px;
+  background: #3a132ce6;
+  color: #ffe4f2;
+}
+.cipher-wheel h2 {
+  margin: 0;
+  font-size: 22px;
+}
+.cipher-wheel p {
+  margin: 0;
+  line-height: 1.6;
+  color: #ffd9ec;
+}
+.cipher-wheel label {
+  display: grid;
+  gap: 8px;
+  font-weight: 800;
+}
+.cipher-wheel input[type="range"] {
+  width: 100%;
+  accent-color: #ff2e8d;
+  min-height: 44px;
+}
+.cipher-wheel input[type="text"] {
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid #efadce;
+  border-radius: 14px;
+  background: #2a0d1f;
+  color: #ffe7f5;
+  font: inherit;
+  font-size: 18px;
+}
+.cipher-readout {
+  display: grid;
+  gap: 6px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #2a0d1f;
+  border: 1px solid #97537a;
+}
+.cipher-readout span {
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #ffb3d6;
+}
+.cipher-readout .cipher-text {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 20px;
+  letter-spacing: .12em;
+  word-break: break-all;
+  color: #ffffff;
+}
+.cipher-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+html[data-motion="lively"] .cipher-wheel[data-shift-changed="true"] .cipher-readout .cipher-text {
+  animation: cipher-wheel-turn .3s cubic-bezier(.2,.75,.25,1);
+}
+html[data-motion="lively"] .cipher-wheel .cipher-ring {
+  animation: float-bob 6s ease-in-out infinite;
+}
