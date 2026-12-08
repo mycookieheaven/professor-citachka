@@ -6,6 +6,7 @@ const pathways = {
   finance: ["Foundation: cash flow, credit, and personal financial systems", "Core: investing, risk, markets, and valuation", "Intermediate: financial statements, economics, and portfolio construction", "Advanced: critical research, tax-aware planning, and strategy", "Independent mastery: independent, ethical financial judgment"],
   music: ["Foundation: rhythm, theory, first guitar and keyboard technique", "Core: chord vocabulary, scales, repertoire, and arrangement", "Intermediate: ear training, improvisation, sound design, and production", "Advanced: performance craft, mixing, songwriting, and creative direction", "Independent mastery: a personal artistic practice and finished body of work"],
   calculus: ["Foundation: limits, continuity, and the derivative from its definition", "Core: the power, product, quotient and chain rules applied to real problems", "Intermediate: integration, the fundamental theorem, and techniques of integration", "Advanced: sequences and series, multivariable calculus, and differential equations"],
+  cryptology: ["Foundation: threat models, classical ciphers and the one-time pad", "Core: block ciphers, hashes, MACs and the modes that make them usable", "Intermediate: RSA, Diffie-Hellman, elliptic curves, signatures and trust", "Advanced: cryptanalysis, Shor and Grover, and the post-quantum migration"],
 } as const;
 
 export function CurriculumHorizon({ subject }: { subject: keyof typeof pathways }) {
