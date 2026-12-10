@@ -1,6 +1,8 @@
 import { humanities, type Row } from './humanities';
 import { calculusLevels } from './calculus-course';
 import { cryptologyLevels } from './cryptology-course';
+import { chemistryLevels } from './chemistry-course';
+import { statisticsLevels } from './statistics-course';
 import { expandTopic } from './lesson-expansion';
 import { philosophyContinuation } from './philosophy-continuation';
 import { sciences } from './sciences';
@@ -25,7 +27,9 @@ const catalog: [string,string,string,string,string][] = [
  ['psychiatry','Psychiatry','Mental-health concepts, contextual assessment and person-centered care.','Clinical concepts','Reasoning, evidence and recovery'],
  ['philosophy','Philosophy','Arguments, knowledge, ethics and rigorous disagreement.','Tools for clear reasoning','Ethics, mind and critical synthesis'],
  ['calculus','Calculus','Limits, derivatives and accumulation built from first principles, with equations to solve at every step.','Rates of change and the derivative','Rules, shape and accumulation'],
- ['cryptology','Cryptology','Secrecy from substitution ciphers to post-quantum encryption, with the mathematics that decides what is breakable and what is safe.','Classical secrecy and the making of modern ciphers','Public keys, attacks and the quantum adversary']
+ ['cryptology','Cryptology','Secrecy from substitution ciphers to post-quantum encryption, with the mathematics that decides what is breakable and what is safe.','Classical secrecy and the making of modern ciphers','Public keys, attacks and the quantum adversary'],
+ ['chemistry','Chemistry','Atoms to organic molecules, measurement at the bench and the chemistry a clinic runs on, built for veterinary practice.','Matter, measurement and reactions','Chemistry in the clinic'],
+ ['statistics','Statistics','Describing data honestly, stating uncertainty, judging study design and reading evidence about brains and medicine.','Describing data honestly','Thinking in evidence']
 ];
 const rows:Record<string,Row[]>={...humanities,...sciences,...practical,music,russian};
 export const programs:Program[]=catalog.map(([id,title,description,first,second])=>{
@@ -41,6 +45,19 @@ export const programs:Program[]=catalog.map(([id,title,description,first,second]
   id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,
   question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,
   depth:lesson.depth,readings:lesson.readings,visual:lesson.visual,tips:lesson.tips
+ }))}))};
+/* Chemistry and Statistics are authored as their own modules in six levels each, the
+   same way Calculus and Cryptology are, so their lessons carry the full depth set and
+   an authored tip set rather than being sliced out of the tuple tables above. */
+ if(id==='chemistry')return {id,title,description,levels:chemistryLevels.map(level=>({title:level.title,topics:level.topics.map((lesson):Topic=>({
+  id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,
+  question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,
+  depth:lesson.depth,tips:lesson.tips
+ }))}))};
+ if(id==='statistics')return {id,title,description,levels:statisticsLevels.map(level=>({title:level.title,topics:level.topics.map((lesson):Topic=>({
+  id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,
+  question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,
+  depth:lesson.depth,tips:lesson.tips
  }))}))};
  const topics=rows[id].map(([title,explanation,example,question,answer,distractor,correction],i):Topic=>({
   id:String(i+1).padStart(2,'0'),title,explanation,example,question,answer,distractor,correction,

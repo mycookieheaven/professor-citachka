@@ -57,6 +57,32 @@ const rooms = {
       ["02", "Public keys, attacks and the quantum adversary", "RSA, Diffie-Hellman, elliptic curves, signatures and trust, cryptanalysis, Shor, Grover, the post-quantum standards and the migration underway now."],
     ], start: "/learn/cryptology/01",
   },
+  chemistry: {
+    title: "Chemistry", code: "CH",
+    description: "Atoms to organic molecules, measurement at the bench and the chemistry a clinic runs on, built for veterinary practice.",
+    opening: "Chemistry here starts by counting real particles and ends by auditing a clinic procedure. Every level assumes only the one before it, and every reaction is something you could check with a balance, a burette or a blood gas report.",
+    units: [
+      ["01", "Matter, measurement and reactions", "Atoms, isotopes, ions, covalent bonds, the mole, molar mass, balancing, stoichiometry, solutions, acids and pH."],
+      ["02", "Organic molecules and the chemistry of life", "Carbon frames, alkanes and alkenes, functional groups, isomers, polarity, catalysis, equilibrium, buffers and chirality."],
+      ["03", "Energy, speed and balance", "Enthalpy, calorimetry, entropy, free energy, rate laws, temperature dependence, equilibrium constants and titration curves."],
+      ["04", "Measurement at the bench", "Redox, electrochemistry, titration, spectrophotometry, chromatography, measurement error and clinical calculations."],
+      ["05", "The molecules life is built from", "Carbohydrates, amino acids, protein shape, enzyme kinetics, membranes, nucleotides, energy coupling and metabolism."],
+      ["06", "Chemistry in the clinic", "Blood gases, electrolytes, drug absorption and metabolism, renal handling, poisons, antiseptics, antibiotics and quality control."],
+    ], start: "/learn/chemistry/01",
+  },
+  statistics: {
+    title: "Statistics", code: "ST",
+    description: "Describing data honestly, stating uncertainty, judging study design and reading evidence about brains and medicine.",
+    opening: "This course is for reading evidence, not for producing tables. Each method is introduced with the question it answers and the question it quietly leaves open, so a claim can be judged rather than merely quoted.",
+    units: [
+      ["01", "Describing data honestly", "Variable types, centre and spread, skew, reading plots, correlation, sampling, base rates and aggregation traps."],
+      ["02", "Uncertainty made honest", "Probability, conditional probability, the normal distribution, standard errors, intervals, p values, power and effect size."],
+      ["03", "Design decides the claim", "Randomised trials, blinding, cohorts, case control studies, bias, confounding control and diagnostic accuracy."],
+      ["04", "Reading the evidence that reaches you", "Multiple comparisons, replication, power planning, regression, risk measures, survival analysis and critical appraisal."],
+      ["05", "Measurement and the laboratory", "Reliability, method agreement, control charts, reference intervals, distributions, transformation and time series."],
+      ["06", "Thinking in evidence", "Counterfactuals, mediation and interaction, heterogeneity, Bayesian updating, simulation and common fallacies."],
+    ], start: "/learn/statistics/01",
+  },
 } as const;
 
 const neuroscienceLessonPaths = [
@@ -92,6 +118,6 @@ export function SubjectRoom({ subject }: { subject: SubjectSlug }) {
       <section className="study-map" aria-labelledby="study-map-title"><p className="eyebrow">Your pathway</p><h2 id="study-map-title">Study Map</h2><p>Each unit builds on the one before it. We advance through demonstrated understanding, not mere completion.</p><ol>{room.units.map(([number, title, detail], index) => <li data-testid="study-map-unit" key={number}><span>{number}</span><div><h3>{title}</h3><p>{detail}</p>{subject === "neuroscience" && <Link className="study-map-lesson-link" href={`/subjects/neuroscience/${neuroscienceLessonPaths[index]}`}>{index === 0 ? "Begin Unit 1: Neural Foundations" : `Continue to Lesson ${number}: ${title}`}</Link>}{subject === "finance" && <Link className="study-map-lesson-link" href={`/subjects/finance/${financeLessonPaths[index]}`}>{index === 0 ? "Begin Unit 1: Cash Flow Basics" : `Continue to Lesson ${number}: ${title}`}</Link>}{subject === "veterinary-science" && <Link className="study-map-lesson-link" href={`/subjects/veterinary-science/${veterinaryLessonLinks[index]}`}>{index === 0 ? "Begin Unit 1: Clinical Foundations" : `Continue to Lesson ${number}: ${title}`}</Link>}</div></li>)}</ol></section>
       {subject === "cryptology" && <CipherWheel />}
       {subject !== "russian" && <CurriculumHorizon subject={subject} />}
-      {subject === "russian" ? <Link className="primary-action" href={room.start}>Begin Unit 1: Alphabet Foundations <span aria-hidden="true">→</span></Link> : subject === "neuroscience" ? <Link className="primary-action" href={`/subjects/neuroscience/${neuroscienceLessonPaths[0]}`}>Begin Unit 1: Neural Foundations <span aria-hidden="true">→</span></Link> : subject === "finance" ? <Link className="primary-action" href={`/subjects/finance/${financeLessonPaths[0]}`}>Start Finance curriculum <span aria-hidden="true">→</span></Link> : subject === "veterinary-science" ? <Link className="primary-action" href="/subjects/veterinary-science/clinical-foundations">Begin Unit 1: Clinical Foundations <span aria-hidden="true">→</span></Link> : subject === "calculus" ? <Link className="primary-action" href="/learn/calculus/01">Begin Unit 1: Rates of Change <span aria-hidden="true">→</span></Link> : subject === "cryptology" ? <Link className="primary-action" href="/learn/cryptology/01">Begin Unit 1: What Secrecy Means <span aria-hidden="true">→</span></Link> : <Link className="primary-action" href="/professorcitachka">Return to the Professor’s Study <span aria-hidden="true">→</span></Link>}
+      {subject === "russian" ? <Link className="primary-action" href={room.start}>Begin Unit 1: Alphabet Foundations <span aria-hidden="true">→</span></Link> : subject === "neuroscience" ? <Link className="primary-action" href={`/subjects/neuroscience/${neuroscienceLessonPaths[0]}`}>Begin Unit 1: Neural Foundations <span aria-hidden="true">→</span></Link> : subject === "finance" ? <Link className="primary-action" href={`/subjects/finance/${financeLessonPaths[0]}`}>Start Finance curriculum <span aria-hidden="true">→</span></Link> : subject === "veterinary-science" ? <Link className="primary-action" href="/subjects/veterinary-science/clinical-foundations">Begin Unit 1: Clinical Foundations <span aria-hidden="true">→</span></Link> : subject === "calculus" ? <Link className="primary-action" href="/learn/calculus/01">Begin Unit 1: Rates of Change <span aria-hidden="true">→</span></Link> : subject === "cryptology" ? <Link className="primary-action" href="/learn/cryptology/01">Begin Unit 1: What Secrecy Means <span aria-hidden="true">→</span></Link> : subject === "chemistry" ? <Link className="primary-action" href="/learn/chemistry/01">Begin Unit 1: Counting Particles <span aria-hidden="true">→</span></Link> : subject === "statistics" ? <Link className="primary-action" href="/learn/statistics/01">Begin Unit 1: Describing Data <span aria-hidden="true">→</span></Link> : <Link className="primary-action" href="/professorcitachka">Return to the Professor’s Study <span aria-hidden="true">→</span></Link>}
     </article></main>;
 }

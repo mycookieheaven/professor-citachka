@@ -11,7 +11,9 @@ export type SubjectIconName =
   | "psychiatry"
   | "philosophy"
   | "calculus"
-  | "cryptology";
+  | "cryptology"
+  | "chemistry"
+  | "statistics";
 
 export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
   if (subject === "russian") {
@@ -58,6 +60,11 @@ export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
         {/* A key: bow, shaft and two teeth. It reads at icon size, and it says secrecy
             without leaning on a padlock that the site already uses for progress. */}
         {subject === "cryptology" ? <><circle cx="9.5" cy="22.5" r="4.5" /><path d="M12.5 19.5 24 8" /><path d="M20 12l3 3" /><path d="M16.8 15.2l3 3" /></> : null}
+        {/* A conical flask with a liquid line: chemistry without a skull or a test tube rack,
+            which read as danger rather than as the study of matter. */}
+        {subject === "chemistry" ? <><path d="M12.5 4.5h7M13.5 4.5v6.6L7.4 23a2.4 2.4 0 0 0 2.1 3.5h13a2.4 2.4 0 0 0 2.1-3.5L18.5 11.1V4.5" /><path d="M10.2 20h11.6" /><path d="M14.6 15.4h2.8" /></> : null}
+        {/* Bars and an axis: the discipline that begins with counting what is there. */}
+        {subject === "statistics" ? <><path d="M6.5 26V5.5M6.5 26H26" /><path d="M11 26v-8" /><path d="M16 26v-14" /><path d="M21 26v-5" /></> : null}
         {/* A curve and its tangent at the turning point: the one picture that says
             derivative without needing a symbol, and legible at icon size. */}
         {subject === "calculus" ? <><path d="M4 24C9 10 23 10 28 24" /><path d="M9 17h14" /><circle cx="16" cy="17" r="1.7" /></> : null}

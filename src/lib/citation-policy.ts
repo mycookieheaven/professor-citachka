@@ -29,6 +29,8 @@ export const citationBasis: Record<string, CitationBasis> = {
   'veterinary-science': 'peer-reviewed',
   cryptology: 'standards',
   calculus: 'standards',
+  chemistry: 'peer-reviewed',
+  statistics: 'peer-reviewed',
   literature: 'scholarly',
   theology: 'scholarly',
   philosophy: 'scholarly',

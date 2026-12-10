@@ -15,7 +15,23 @@ const unitTitles:Record<string,string[][]>={
  psychiatry:[['Clinical description, context and time course','Assessment, screening and symptom distinctions'],['Differential reasoning and responsive assessment','Treatment literacy, evidence and recovery']],
  philosophy:[['Argument structure and evidential support','Conditions, knowledge and ethical interpretation'],['Ethical approaches, freedom and mind','Identity, justice and argument revision'],['Connectives and conditional inference','Negation, countermodels and quantifiers'],['Justification, defeaters and regress','Testimony, disagreement and epistemic audit'],['Testing theories and interpreting models','Explanation, causation and research design'],['Consequences, duties and intended means','Responsibility, contractualism and public justification']],
 calculus:[['Rates, limits and the definition of the derivative','Average and instantaneous change, limits, continuity, and differentiating from first principles'],['Rules of differentiation and where a curve turns','The power, product, quotient and chain rules, second derivatives, extrema, and antiderivatives']],
-cryptology:[['Classical secrecy and what security even means','Threat models, substitution ciphers, frequency analysis, the one-time pad and entropy'],['Symmetric machinery that real systems use','Block ciphers, AES, modes of operation, hash functions and message authentication']]
+cryptology:[['Classical secrecy and what security even means','Threat models, substitution ciphers, frequency analysis, the one-time pad and entropy'],['Symmetric machinery that real systems use','Block ciphers, AES, modes of operation, hash functions and message authentication']],
+chemistry:[
+ ['Atoms, moles and reactions','Bonding, mole arithmetic, balancing and stoichiometry'],
+ ['Solutions, acids and the chemistry of carbon','Concentration, pH, carbon frames and functional groups'],
+ ['Energy, rate and equilibrium','Enthalpy, calorimetry, free energy, rate laws and equilibrium constants'],
+ ['Redox, electrochemistry and analysis','Electron transfer, cells, titration, spectrophotometry and measurement error'],
+ ['The molecules of life','Carbohydrates, amino acids, protein shape, enzymes, membranes, nucleotides and metabolism'],
+ ['Chemistry in the clinic','Blood gases, electrolytes, drug handling, poisons, antiseptics and quality control']
+],
+statistics:[
+ ['Centre, spread and shape','Variables, mean and median, standard deviation, skew and reading a plot'],
+ ['Bias and base rates','Correlation, sampling, rates, standardisation and aggregation traps'],
+ ['Probability and inference','Probability, conditional probability, normal distributions, standard errors and intervals'],
+ ['Tests, errors and effect size','p values, two kinds of error, power, effect size and comparing two groups'],
+ ['Design decides the claim','Trials, blinding, cohorts, case control, bias and diagnostic accuracy'],
+ ['Thinking in evidence','Causal questions, heterogeneity, Bayesian updating, simulation and auditing a paper']
+]
 };
 export function courseUnits(program:Program):CourseUnit[]{return program.levels.flatMap((level,levelIndex)=>{
  if(level.unitDefinitions)return level.unitDefinitions.map((unit,unitIndex)=>({id:`unit-${levelIndex+1}-${unitIndex+1}`,title:unit.title,levelIndex,unitIndex,topics:unit.topicIds.map(id=>{const topic=level.topics.find(t=>t.id===id);if(!topic)throw new Error(`Unknown lesson ${program.id}/${id}`);return topic;}),questions:unit.questions}));

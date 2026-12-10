@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-08T21:13:52.260Z",
+  "generatedAt": "2026-12-10T23:40:59.202Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
-    "departments": 13,
-    "requestedCoreUnits": 1300,
-    "publishedCoreUnits": 216,
-    "remainingRequestedCoreUnits": 1084,
-    "historicalRequestedLevels": 700,
-    "publishedMainLevels": 108,
+    "departments": 15,
+    "requestedCoreUnits": 1500,
+    "publishedCoreUnits": 240,
+    "remainingRequestedCoreUnits": 1260,
+    "historicalRequestedLevels": 800,
+    "publishedMainLevels": 120,
     "freshApplicationAssessments": 231,
     "lessonsWithCitedReadings": 1070,
     "textStudySequences": 1070,
     "supplementalSequences": 3,
-    "publishedModernLessons": 1110,
-    "modernUnits": 222,
-    "unitQuizzes": 222,
-    "cumulativeLevelTests": 111,
+    "publishedModernLessons": 1230,
+    "modernUnits": 246,
+    "unitQuizzes": 246,
+    "cumulativeLevelTests": 123,
     "extendedLegacyLessons": 66,
     "literatureOpeningGuides": 4,
-    "deeplyExpandedThisRevision": 1110,
+    "deeplyExpandedThisRevision": 1230,
     "modernLessonsNotDeeplyExpandedThisRevision": 0,
-    "newlyAuthoredDepthWords": 925991
+    "newlyAuthoredDepthWords": 984921
   },
   "subjects": [
     {
@@ -15686,6 +15686,1704 @@
         "/learn/cryptology/20"
       ],
       "extendedRoutes": []
+    },
+    {
+      "id": "chemistry",
+      "title": "Chemistry",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 12,
+      "remainingRequestedUnits": 88,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 6,
+      "supplementalSequences": 0,
+      "lessonCount": 60,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "Atoms, moles and reactions",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Bonding, mole arithmetic, balancing and stoichiometry",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Solutions, acids and the chemistry of carbon",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "Concentration, pH, carbon frames and functional groups",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "unit-3-1",
+          "title": "Energy, rate and equilibrium",
+          "level": 3,
+          "lessonIds": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25"
+          ]
+        },
+        {
+          "id": "unit-3-2",
+          "title": "Enthalpy, calorimetry, free energy, rate laws and equilibrium constants",
+          "level": 3,
+          "lessonIds": [
+            "26",
+            "27",
+            "28",
+            "29",
+            "30"
+          ]
+        },
+        {
+          "id": "unit-4-1",
+          "title": "Redox, electrochemistry and analysis",
+          "level": 4,
+          "lessonIds": [
+            "31",
+            "32",
+            "33",
+            "34",
+            "35"
+          ]
+        },
+        {
+          "id": "unit-4-2",
+          "title": "Electron transfer, cells, titration, spectrophotometry and measurement error",
+          "level": 4,
+          "lessonIds": [
+            "36",
+            "37",
+            "38",
+            "39",
+            "40"
+          ]
+        },
+        {
+          "id": "unit-5-1",
+          "title": "The molecules of life",
+          "level": 5,
+          "lessonIds": [
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        },
+        {
+          "id": "unit-5-2",
+          "title": "Carbohydrates, amino acids, protein shape, enzymes, membranes, nucleotides and metabolism",
+          "level": 5,
+          "lessonIds": [
+            "46",
+            "47",
+            "48",
+            "49",
+            "50"
+          ]
+        },
+        {
+          "id": "unit-6-1",
+          "title": "Chemistry in the clinic",
+          "level": 6,
+          "lessonIds": [
+            "51",
+            "52",
+            "53",
+            "54",
+            "55"
+          ]
+        },
+        {
+          "id": "unit-6-2",
+          "title": "Blood gases, electrolytes, drug handling, poisons, antiseptics and quality control",
+          "level": 6,
+          "lessonIds": [
+            "56",
+            "57",
+            "58",
+            "59",
+            "60"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/chemistry/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/chemistry/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-3-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-3-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-3-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-3-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-3",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/chemistry/level-3",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-4-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-4-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-4-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-4-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-4",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/chemistry/level-4",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-5-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-5-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-5-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-5-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-5",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/chemistry/level-5",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-6-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-6-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-6-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-6-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-6",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/chemistry/level-6",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "Atoms, elements and the periodic table",
+          "route": "/learn/chemistry/01",
+          "addedWords": 618,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "02",
+          "title": "Isotopes and atomic mass",
+          "route": "/learn/chemistry/02",
+          "addedWords": 626,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "03",
+          "title": "Ions, charge and ionic bonding",
+          "route": "/learn/chemistry/03",
+          "addedWords": 599,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "04",
+          "title": "Covalent bonds and molecular shape",
+          "route": "/learn/chemistry/04",
+          "addedWords": 610,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "05",
+          "title": "The mole and Avogadro's number",
+          "route": "/learn/chemistry/05",
+          "addedWords": 569,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "06",
+          "title": "Molar mass and converting between mass and moles",
+          "route": "/learn/chemistry/06",
+          "addedWords": 506,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "07",
+          "title": "Balancing equations and conservation of atoms",
+          "route": "/learn/chemistry/07",
+          "addedWords": 556,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "08",
+          "title": "Stoichiometry and the limiting reagent",
+          "route": "/learn/chemistry/08",
+          "addedWords": 564,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "09",
+          "title": "Solutions, molarity and dilution",
+          "route": "/learn/chemistry/09",
+          "addedWords": 554,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "10",
+          "title": "Acids, bases and the pH scale",
+          "route": "/learn/chemistry/10",
+          "addedWords": 597,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "11",
+          "title": "Carbon's four bonds and reading a structure",
+          "route": "/learn/chemistry/11",
+          "addedWords": 541,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "12",
+          "title": "Alkanes, alkenes and naming straight chains",
+          "route": "/learn/chemistry/12",
+          "addedWords": 518,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "13",
+          "title": "Functional groups: alcohols, carbonyls, acids and amines",
+          "route": "/learn/chemistry/13",
+          "addedWords": 569,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "14",
+          "title": "Isomers: same formula, different molecule",
+          "route": "/learn/chemistry/14",
+          "addedWords": 555,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "15",
+          "title": "Polarity, solubility and the rule that like dissolves like",
+          "route": "/learn/chemistry/15",
+          "addedWords": 535,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "16",
+          "title": "Reaction rates, activation energy and catalysts",
+          "route": "/learn/chemistry/16",
+          "addedWords": 521,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "17",
+          "title": "Equilibrium and shifting a balance",
+          "route": "/learn/chemistry/17",
+          "addedWords": 523,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "18",
+          "title": "Buffers and the bicarbonate system",
+          "route": "/learn/chemistry/18",
+          "addedWords": 556,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "19",
+          "title": "Chirality and why a mirror image can be a different drug",
+          "route": "/learn/chemistry/19",
+          "addedWords": 555,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "20",
+          "title": "Laboratory safety and reading a safety data sheet",
+          "route": "/learn/chemistry/20",
+          "addedWords": 573,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "21",
+          "title": "Enthalpy: heat released and heat absorbed",
+          "route": "/learn/chemistry/21",
+          "addedWords": 484,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "22",
+          "title": "Calorimetry and Hess's law",
+          "route": "/learn/chemistry/22",
+          "addedWords": 543,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "23",
+          "title": "Entropy and why some reactions happen on their own",
+          "route": "/learn/chemistry/23",
+          "addedWords": 521,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "24",
+          "title": "Free energy: the one number that predicts",
+          "route": "/learn/chemistry/24",
+          "addedWords": 506,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "25",
+          "title": "Reaction rates and rate laws",
+          "route": "/learn/chemistry/25",
+          "addedWords": 500,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "26",
+          "title": "Temperature, catalysts and why a rate constant changes",
+          "route": "/learn/chemistry/26",
+          "addedWords": 503,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "27",
+          "title": "The equilibrium constant",
+          "route": "/learn/chemistry/27",
+          "addedWords": 473,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "28",
+          "title": "Working a shift: tables and quantitative predictions",
+          "route": "/learn/chemistry/28",
+          "addedWords": 510,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "29",
+          "title": "Solubility, precipitation and hard water",
+          "route": "/learn/chemistry/29",
+          "addedWords": 485,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "30",
+          "title": "Acid strength, buffers by design and titration curves",
+          "route": "/learn/chemistry/30",
+          "addedWords": 564,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "31",
+          "title": "Redox: electrons moving between atoms",
+          "route": "/learn/chemistry/31",
+          "addedWords": 493,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "32",
+          "title": "Electrochemistry: turning chemistry into current",
+          "route": "/learn/chemistry/32",
+          "addedWords": 522,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "33",
+          "title": "Titration and finding an unknown concentration",
+          "route": "/learn/chemistry/33",
+          "addedWords": 554,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "34",
+          "title": "Measuring concentration by colour: spectrophotometry",
+          "route": "/learn/chemistry/34",
+          "addedWords": 492,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "35",
+          "title": "Separating a mixture: chromatography",
+          "route": "/learn/chemistry/35",
+          "addedWords": 502,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "36",
+          "title": "Measurement error, accuracy and significant figures",
+          "route": "/learn/chemistry/36",
+          "addedWords": 477,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "37",
+          "title": "Units and clinical calculations",
+          "route": "/learn/chemistry/37",
+          "addedWords": 493,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "38",
+          "title": "Water, disinfection and the chemistry of sterilisation",
+          "route": "/learn/chemistry/38",
+          "addedWords": 489,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "39",
+          "title": "Reading a full laboratory panel chemically",
+          "route": "/learn/chemistry/39",
+          "addedWords": 491,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "40",
+          "title": "Designing a safe procedure: putting the course together",
+          "route": "/learn/chemistry/40",
+          "addedWords": 473,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "41",
+          "title": "Carbohydrates and the glycosidic bond",
+          "route": "/learn/chemistry/41",
+          "addedWords": 466,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "42",
+          "title": "Amino acids and the peptide bond",
+          "route": "/learn/chemistry/42",
+          "addedWords": 501,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "43",
+          "title": "Protein structure: from sequence to shape",
+          "route": "/learn/chemistry/43",
+          "addedWords": 481,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "44",
+          "title": "Enzyme kinetics, inhibition and drug targets",
+          "route": "/learn/chemistry/44",
+          "addedWords": 485,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "45",
+          "title": "Lipids, membranes and why the bilayer forms itself",
+          "route": "/learn/chemistry/45",
+          "addedWords": 465,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "46",
+          "title": "Nucleotides, RNA and DNA",
+          "route": "/learn/chemistry/46",
+          "addedWords": 449,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "47",
+          "title": "Energy coupling and the currency of the cell",
+          "route": "/learn/chemistry/47",
+          "addedWords": 483,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "48",
+          "title": "Glycolysis: extracting energy in instalments",
+          "route": "/learn/chemistry/48",
+          "addedWords": 467,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "49",
+          "title": "The citric acid cycle and the electron transport chain",
+          "route": "/learn/chemistry/49",
+          "addedWords": 480,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "50",
+          "title": "Vitamins, minerals and cofactors",
+          "route": "/learn/chemistry/50",
+          "addedWords": 479,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "51",
+          "title": "Blood gases: reading an acid base picture",
+          "route": "/learn/chemistry/51",
+          "addedWords": 482,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "52",
+          "title": "Electrolytes, osmolality and fluid shifts",
+          "route": "/learn/chemistry/52",
+          "addedWords": 465,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "53",
+          "title": "Acidity and drug absorption: the pH partition idea",
+          "route": "/learn/chemistry/53",
+          "addedWords": 518,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "54",
+          "title": "Drug metabolism: the two phases",
+          "route": "/learn/chemistry/54",
+          "addedWords": 436,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "55",
+          "title": "How the kidney handles drugs and why urine pH matters",
+          "route": "/learn/chemistry/55",
+          "addedWords": 471,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "56",
+          "title": "Poisons and antidotes as chemistry",
+          "route": "/learn/chemistry/56",
+          "addedWords": 431,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "57",
+          "title": "Antiseptics, disinfectants and selective toxicity",
+          "route": "/learn/chemistry/57",
+          "addedWords": 436,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "58",
+          "title": "Antibiotics and the targets that make them selective",
+          "route": "/learn/chemistry/58",
+          "addedWords": 470,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "59",
+          "title": "Quality control, reference intervals and knowing a result is good",
+          "route": "/learn/chemistry/59",
+          "addedWords": 485,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "60",
+          "title": "Chemistry capstone: auditing a procedure end to end",
+          "route": "/learn/chemistry/60",
+          "addedWords": 493,
+          "readings": 0,
+          "textStudySequence": false
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/chemistry/01",
+        "/learn/chemistry/02",
+        "/learn/chemistry/03",
+        "/learn/chemistry/04",
+        "/learn/chemistry/05",
+        "/learn/chemistry/06",
+        "/learn/chemistry/07",
+        "/learn/chemistry/08",
+        "/learn/chemistry/09",
+        "/learn/chemistry/10",
+        "/learn/chemistry/11",
+        "/learn/chemistry/12",
+        "/learn/chemistry/13",
+        "/learn/chemistry/14",
+        "/learn/chemistry/15",
+        "/learn/chemistry/16",
+        "/learn/chemistry/17",
+        "/learn/chemistry/18",
+        "/learn/chemistry/19",
+        "/learn/chemistry/20",
+        "/learn/chemistry/21",
+        "/learn/chemistry/22",
+        "/learn/chemistry/23",
+        "/learn/chemistry/24",
+        "/learn/chemistry/25",
+        "/learn/chemistry/26",
+        "/learn/chemistry/27",
+        "/learn/chemistry/28",
+        "/learn/chemistry/29",
+        "/learn/chemistry/30",
+        "/learn/chemistry/31",
+        "/learn/chemistry/32",
+        "/learn/chemistry/33",
+        "/learn/chemistry/34",
+        "/learn/chemistry/35",
+        "/learn/chemistry/36",
+        "/learn/chemistry/37",
+        "/learn/chemistry/38",
+        "/learn/chemistry/39",
+        "/learn/chemistry/40",
+        "/learn/chemistry/41",
+        "/learn/chemistry/42",
+        "/learn/chemistry/43",
+        "/learn/chemistry/44",
+        "/learn/chemistry/45",
+        "/learn/chemistry/46",
+        "/learn/chemistry/47",
+        "/learn/chemistry/48",
+        "/learn/chemistry/49",
+        "/learn/chemistry/50",
+        "/learn/chemistry/51",
+        "/learn/chemistry/52",
+        "/learn/chemistry/53",
+        "/learn/chemistry/54",
+        "/learn/chemistry/55",
+        "/learn/chemistry/56",
+        "/learn/chemistry/57",
+        "/learn/chemistry/58",
+        "/learn/chemistry/59",
+        "/learn/chemistry/60"
+      ],
+      "extendedRoutes": []
+    },
+    {
+      "id": "statistics",
+      "title": "Statistics",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 12,
+      "remainingRequestedUnits": 88,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 6,
+      "supplementalSequences": 0,
+      "lessonCount": 60,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "Centre, spread and shape",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Variables, mean and median, standard deviation, skew and reading a plot",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Bias and base rates",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "Correlation, sampling, rates, standardisation and aggregation traps",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "unit-3-1",
+          "title": "Probability and inference",
+          "level": 3,
+          "lessonIds": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25"
+          ]
+        },
+        {
+          "id": "unit-3-2",
+          "title": "Probability, conditional probability, normal distributions, standard errors and intervals",
+          "level": 3,
+          "lessonIds": [
+            "26",
+            "27",
+            "28",
+            "29",
+            "30"
+          ]
+        },
+        {
+          "id": "unit-4-1",
+          "title": "Tests, errors and effect size",
+          "level": 4,
+          "lessonIds": [
+            "31",
+            "32",
+            "33",
+            "34",
+            "35"
+          ]
+        },
+        {
+          "id": "unit-4-2",
+          "title": "p values, two kinds of error, power, effect size and comparing two groups",
+          "level": 4,
+          "lessonIds": [
+            "36",
+            "37",
+            "38",
+            "39",
+            "40"
+          ]
+        },
+        {
+          "id": "unit-5-1",
+          "title": "Design decides the claim",
+          "level": 5,
+          "lessonIds": [
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        },
+        {
+          "id": "unit-5-2",
+          "title": "Trials, blinding, cohorts, case control, bias and diagnostic accuracy",
+          "level": 5,
+          "lessonIds": [
+            "46",
+            "47",
+            "48",
+            "49",
+            "50"
+          ]
+        },
+        {
+          "id": "unit-6-1",
+          "title": "Thinking in evidence",
+          "level": 6,
+          "lessonIds": [
+            "51",
+            "52",
+            "53",
+            "54",
+            "55"
+          ]
+        },
+        {
+          "id": "unit-6-2",
+          "title": "Causal questions, heterogeneity, Bayesian updating, simulation and auditing a paper",
+          "level": 6,
+          "lessonIds": [
+            "56",
+            "57",
+            "58",
+            "59",
+            "60"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/statistics/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/statistics/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-3-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-3-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-3-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-3-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-3",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/statistics/level-3",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-4-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-4-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-4-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-4-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-4",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/statistics/level-4",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-5-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-5-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-5-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-5-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-5",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/statistics/level-5",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-6-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-6-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-6-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-6-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-6",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/statistics/level-6",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "Variables and what kind of number you have",
+          "route": "/learn/statistics/01",
+          "addedWords": 523,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "02",
+          "title": "Mean, median and mode, and when each one lies",
+          "route": "/learn/statistics/02",
+          "addedWords": 564,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "03",
+          "title": "Range, variance and standard deviation",
+          "route": "/learn/statistics/03",
+          "addedWords": 572,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "04",
+          "title": "Shape: skew, tails and outliers",
+          "route": "/learn/statistics/04",
+          "addedWords": 565,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "05",
+          "title": "Reading a histogram and a scatterplot",
+          "route": "/learn/statistics/05",
+          "addedWords": 543,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "06",
+          "title": "Correlation and the confounder",
+          "route": "/learn/statistics/06",
+          "addedWords": 558,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "07",
+          "title": "Sampling, randomness and bias",
+          "route": "/learn/statistics/07",
+          "addedWords": 519,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "08",
+          "title": "Rates, percentages and the base rate",
+          "route": "/learn/statistics/08",
+          "addedWords": 555,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "09",
+          "title": "Standardisation and z scores",
+          "route": "/learn/statistics/09",
+          "addedWords": 547,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "10",
+          "title": "Aggregation traps and grouped averages",
+          "route": "/learn/statistics/10",
+          "addedWords": 525,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "11",
+          "title": "Probability: the arithmetic of uncertainty",
+          "route": "/learn/statistics/11",
+          "addedWords": 451,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "12",
+          "title": "Conditional probability and the diagnostic reversal",
+          "route": "/learn/statistics/12",
+          "addedWords": 483,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "13",
+          "title": "The normal distribution and what it is for",
+          "route": "/learn/statistics/13",
+          "addedWords": 538,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "14",
+          "title": "Sampling distributions and the standard error",
+          "route": "/learn/statistics/14",
+          "addedWords": 473,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "15",
+          "title": "Confidence intervals and what ninety five percent means",
+          "route": "/learn/statistics/15",
+          "addedWords": 509,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "16",
+          "title": "p values: what they say and what they do not",
+          "route": "/learn/statistics/16",
+          "addedWords": 537,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "17",
+          "title": "Two ways to be wrong, and the power to be right",
+          "route": "/learn/statistics/17",
+          "addedWords": 504,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "18",
+          "title": "Effect size and clinical importance",
+          "route": "/learn/statistics/18",
+          "addedWords": 486,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "19",
+          "title": "Comparing two groups: the logic of the t test",
+          "route": "/learn/statistics/19",
+          "addedWords": 465,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "20",
+          "title": "When the assumptions fail: robustness and alternatives",
+          "route": "/learn/statistics/20",
+          "addedWords": 466,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "21",
+          "title": "Randomised trials and why randomisation works",
+          "route": "/learn/statistics/21",
+          "addedWords": 442,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "22",
+          "title": "Blinding, placebo effects and the mechanics of a fair comparison",
+          "route": "/learn/statistics/22",
+          "addedWords": 457,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "23",
+          "title": "Cohort studies: following people or animals forward",
+          "route": "/learn/statistics/23",
+          "addedWords": 467,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "24",
+          "title": "Case control studies: working backwards from the outcome",
+          "route": "/learn/statistics/24",
+          "addedWords": 443,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "25",
+          "title": "Cross sectional surveys and what a snapshot cannot show",
+          "route": "/learn/statistics/25",
+          "addedWords": 449,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "26",
+          "title": "A catalogue of bias",
+          "route": "/learn/statistics/26",
+          "addedWords": 454,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "27",
+          "title": "Controlling confounding in analysis",
+          "route": "/learn/statistics/27",
+          "addedWords": 489,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "28",
+          "title": "Missing data and losing participants",
+          "route": "/learn/statistics/28",
+          "addedWords": 453,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "29",
+          "title": "Systematic reviews and meta analysis",
+          "route": "/learn/statistics/29",
+          "addedWords": 466,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "30",
+          "title": "Diagnostic accuracy: sensitivity, specificity and trade offs",
+          "route": "/learn/statistics/30",
+          "addedWords": 485,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "31",
+          "title": "Multiple comparisons and the garden of forking paths",
+          "route": "/learn/statistics/31",
+          "addedWords": 442,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "32",
+          "title": "Replication, pre registration and the credibility of a literature",
+          "route": "/learn/statistics/32",
+          "addedWords": 467,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "33",
+          "title": "Power analysis and sizing a study",
+          "route": "/learn/statistics/33",
+          "addedWords": 455,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "34",
+          "title": "Regression and correlation as descriptions",
+          "route": "/learn/statistics/34",
+          "addedWords": 445,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "35",
+          "title": "Risk ratios, odds ratios and absolute risk",
+          "route": "/learn/statistics/35",
+          "addedWords": 475,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "36",
+          "title": "Time to event and survival analysis",
+          "route": "/learn/statistics/36",
+          "addedWords": 447,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "37",
+          "title": "Reading a forest plot and a trial report",
+          "route": "/learn/statistics/37",
+          "addedWords": 446,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "38",
+          "title": "Reading an abstract critically",
+          "route": "/learn/statistics/38",
+          "addedWords": 408,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "39",
+          "title": "Number needed to treat and communicating risk",
+          "route": "/learn/statistics/39",
+          "addedWords": 431,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "40",
+          "title": "Building a personal evidence routine",
+          "route": "/learn/statistics/40",
+          "addedWords": 439,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "41",
+          "title": "Reliability, measurement error and repeatability",
+          "route": "/learn/statistics/41",
+          "addedWords": 439,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "42",
+          "title": "Comparing two methods: bias and limits of agreement",
+          "route": "/learn/statistics/42",
+          "addedWords": 433,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "43",
+          "title": "Control charts and detecting drift",
+          "route": "/learn/statistics/43",
+          "addedWords": 459,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "44",
+          "title": "Reference intervals and how they are built",
+          "route": "/learn/statistics/44",
+          "addedWords": 475,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "45",
+          "title": "Distributions that are not bell shaped",
+          "route": "/learn/statistics/45",
+          "addedWords": 430,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "46",
+          "title": "Transforming data and what it changes",
+          "route": "/learn/statistics/46",
+          "addedWords": 448,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "47",
+          "title": "Outliers, robust summaries and honest exclusion",
+          "route": "/learn/statistics/47",
+          "addedWords": 461,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "48",
+          "title": "Trends over time and why they mislead",
+          "route": "/learn/statistics/48",
+          "addedWords": 419,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "49",
+          "title": "Screening programmes and their arithmetic",
+          "route": "/learn/statistics/49",
+          "addedWords": 447,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "50",
+          "title": "Reporting numbers someone else can use",
+          "route": "/learn/statistics/50",
+          "addedWords": 403,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "51",
+          "title": "Counterfactuals and the shape of a causal question",
+          "route": "/learn/statistics/51",
+          "addedWords": 429,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "52",
+          "title": "Mediation and interaction: two different structures",
+          "route": "/learn/statistics/52",
+          "addedWords": 452,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "53",
+          "title": "Heterogeneity and when an average is useless",
+          "route": "/learn/statistics/53",
+          "addedWords": 417,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "54",
+          "title": "Bayesian thinking without the machinery",
+          "route": "/learn/statistics/54",
+          "addedWords": 456,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "55",
+          "title": "Simulation and the bootstrap, an intuition pump",
+          "route": "/learn/statistics/55",
+          "addedWords": 460,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "56",
+          "title": "Common statistical fallacies in the news",
+          "route": "/learn/statistics/56",
+          "addedWords": 459,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "57",
+          "title": "Statistics in machine learning claims",
+          "route": "/learn/statistics/57",
+          "addedWords": 414,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "58",
+          "title": "Designing a small study you can defend",
+          "route": "/learn/statistics/58",
+          "addedWords": 421,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "59",
+          "title": "Writing up results that someone can check",
+          "route": "/learn/statistics/59",
+          "addedWords": 384,
+          "readings": 0,
+          "textStudySequence": false
+        },
+        {
+          "id": "60",
+          "title": "Capstone: auditing a paper end to end",
+          "route": "/learn/statistics/60",
+          "addedWords": 418,
+          "readings": 0,
+          "textStudySequence": false
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/statistics/01",
+        "/learn/statistics/02",
+        "/learn/statistics/03",
+        "/learn/statistics/04",
+        "/learn/statistics/05",
+        "/learn/statistics/06",
+        "/learn/statistics/07",
+        "/learn/statistics/08",
+        "/learn/statistics/09",
+        "/learn/statistics/10",
+        "/learn/statistics/11",
+        "/learn/statistics/12",
+        "/learn/statistics/13",
+        "/learn/statistics/14",
+        "/learn/statistics/15",
+        "/learn/statistics/16",
+        "/learn/statistics/17",
+        "/learn/statistics/18",
+        "/learn/statistics/19",
+        "/learn/statistics/20",
+        "/learn/statistics/21",
+        "/learn/statistics/22",
+        "/learn/statistics/23",
+        "/learn/statistics/24",
+        "/learn/statistics/25",
+        "/learn/statistics/26",
+        "/learn/statistics/27",
+        "/learn/statistics/28",
+        "/learn/statistics/29",
+        "/learn/statistics/30",
+        "/learn/statistics/31",
+        "/learn/statistics/32",
+        "/learn/statistics/33",
+        "/learn/statistics/34",
+        "/learn/statistics/35",
+        "/learn/statistics/36",
+        "/learn/statistics/37",
+        "/learn/statistics/38",
+        "/learn/statistics/39",
+        "/learn/statistics/40",
+        "/learn/statistics/41",
+        "/learn/statistics/42",
+        "/learn/statistics/43",
+        "/learn/statistics/44",
+        "/learn/statistics/45",
+        "/learn/statistics/46",
+        "/learn/statistics/47",
+        "/learn/statistics/48",
+        "/learn/statistics/49",
+        "/learn/statistics/50",
+        "/learn/statistics/51",
+        "/learn/statistics/52",
+        "/learn/statistics/53",
+        "/learn/statistics/54",
+        "/learn/statistics/55",
+        "/learn/statistics/56",
+        "/learn/statistics/57",
+        "/learn/statistics/58",
+        "/learn/statistics/59",
+        "/learn/statistics/60"
+      ],
+      "extendedRoutes": []
     }
   ],
   "guideRoutes": [
@@ -15705,7 +17403,7 @@
   ],
   "media": {
     "scope": "All published modern lessons, extended lessons and book guides; excludes decorative brand/art. Legacy repeated scene art is retained but not counted as newly authored topic-specific instruction.",
-    "totalLearningEntries": 1180,
+    "totalLearningEntries": 1300,
     "originalTopicIllustrationsAdded": 4,
     "controllableAnimatedDiagramsAdded": 4,
     "lessonsWithMetadataVerifiedVideo": 9,
@@ -16818,6 +18516,126 @@
       "/learn/cryptology/18",
       "/learn/cryptology/19",
       "/learn/cryptology/20",
+      "/learn/chemistry/01",
+      "/learn/chemistry/02",
+      "/learn/chemistry/03",
+      "/learn/chemistry/04",
+      "/learn/chemistry/05",
+      "/learn/chemistry/06",
+      "/learn/chemistry/07",
+      "/learn/chemistry/08",
+      "/learn/chemistry/09",
+      "/learn/chemistry/10",
+      "/learn/chemistry/11",
+      "/learn/chemistry/12",
+      "/learn/chemistry/13",
+      "/learn/chemistry/14",
+      "/learn/chemistry/15",
+      "/learn/chemistry/16",
+      "/learn/chemistry/17",
+      "/learn/chemistry/18",
+      "/learn/chemistry/19",
+      "/learn/chemistry/20",
+      "/learn/chemistry/21",
+      "/learn/chemistry/22",
+      "/learn/chemistry/23",
+      "/learn/chemistry/24",
+      "/learn/chemistry/25",
+      "/learn/chemistry/26",
+      "/learn/chemistry/27",
+      "/learn/chemistry/28",
+      "/learn/chemistry/29",
+      "/learn/chemistry/30",
+      "/learn/chemistry/31",
+      "/learn/chemistry/32",
+      "/learn/chemistry/33",
+      "/learn/chemistry/34",
+      "/learn/chemistry/35",
+      "/learn/chemistry/36",
+      "/learn/chemistry/37",
+      "/learn/chemistry/38",
+      "/learn/chemistry/39",
+      "/learn/chemistry/40",
+      "/learn/chemistry/41",
+      "/learn/chemistry/42",
+      "/learn/chemistry/43",
+      "/learn/chemistry/44",
+      "/learn/chemistry/45",
+      "/learn/chemistry/46",
+      "/learn/chemistry/47",
+      "/learn/chemistry/48",
+      "/learn/chemistry/49",
+      "/learn/chemistry/50",
+      "/learn/chemistry/51",
+      "/learn/chemistry/52",
+      "/learn/chemistry/53",
+      "/learn/chemistry/54",
+      "/learn/chemistry/55",
+      "/learn/chemistry/56",
+      "/learn/chemistry/57",
+      "/learn/chemistry/58",
+      "/learn/chemistry/59",
+      "/learn/chemistry/60",
+      "/learn/statistics/01",
+      "/learn/statistics/02",
+      "/learn/statistics/03",
+      "/learn/statistics/04",
+      "/learn/statistics/05",
+      "/learn/statistics/06",
+      "/learn/statistics/07",
+      "/learn/statistics/08",
+      "/learn/statistics/09",
+      "/learn/statistics/10",
+      "/learn/statistics/11",
+      "/learn/statistics/12",
+      "/learn/statistics/13",
+      "/learn/statistics/14",
+      "/learn/statistics/15",
+      "/learn/statistics/16",
+      "/learn/statistics/17",
+      "/learn/statistics/18",
+      "/learn/statistics/19",
+      "/learn/statistics/20",
+      "/learn/statistics/21",
+      "/learn/statistics/22",
+      "/learn/statistics/23",
+      "/learn/statistics/24",
+      "/learn/statistics/25",
+      "/learn/statistics/26",
+      "/learn/statistics/27",
+      "/learn/statistics/28",
+      "/learn/statistics/29",
+      "/learn/statistics/30",
+      "/learn/statistics/31",
+      "/learn/statistics/32",
+      "/learn/statistics/33",
+      "/learn/statistics/34",
+      "/learn/statistics/35",
+      "/learn/statistics/36",
+      "/learn/statistics/37",
+      "/learn/statistics/38",
+      "/learn/statistics/39",
+      "/learn/statistics/40",
+      "/learn/statistics/41",
+      "/learn/statistics/42",
+      "/learn/statistics/43",
+      "/learn/statistics/44",
+      "/learn/statistics/45",
+      "/learn/statistics/46",
+      "/learn/statistics/47",
+      "/learn/statistics/48",
+      "/learn/statistics/49",
+      "/learn/statistics/50",
+      "/learn/statistics/51",
+      "/learn/statistics/52",
+      "/learn/statistics/53",
+      "/learn/statistics/54",
+      "/learn/statistics/55",
+      "/learn/statistics/56",
+      "/learn/statistics/57",
+      "/learn/statistics/58",
+      "/learn/statistics/59",
+      "/learn/statistics/60",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -17996,6 +19814,126 @@
       "/learn/cryptology/18",
       "/learn/cryptology/19",
       "/learn/cryptology/20",
+      "/learn/chemistry/01",
+      "/learn/chemistry/02",
+      "/learn/chemistry/03",
+      "/learn/chemistry/04",
+      "/learn/chemistry/05",
+      "/learn/chemistry/06",
+      "/learn/chemistry/07",
+      "/learn/chemistry/08",
+      "/learn/chemistry/09",
+      "/learn/chemistry/10",
+      "/learn/chemistry/11",
+      "/learn/chemistry/12",
+      "/learn/chemistry/13",
+      "/learn/chemistry/14",
+      "/learn/chemistry/15",
+      "/learn/chemistry/16",
+      "/learn/chemistry/17",
+      "/learn/chemistry/18",
+      "/learn/chemistry/19",
+      "/learn/chemistry/20",
+      "/learn/chemistry/21",
+      "/learn/chemistry/22",
+      "/learn/chemistry/23",
+      "/learn/chemistry/24",
+      "/learn/chemistry/25",
+      "/learn/chemistry/26",
+      "/learn/chemistry/27",
+      "/learn/chemistry/28",
+      "/learn/chemistry/29",
+      "/learn/chemistry/30",
+      "/learn/chemistry/31",
+      "/learn/chemistry/32",
+      "/learn/chemistry/33",
+      "/learn/chemistry/34",
+      "/learn/chemistry/35",
+      "/learn/chemistry/36",
+      "/learn/chemistry/37",
+      "/learn/chemistry/38",
+      "/learn/chemistry/39",
+      "/learn/chemistry/40",
+      "/learn/chemistry/41",
+      "/learn/chemistry/42",
+      "/learn/chemistry/43",
+      "/learn/chemistry/44",
+      "/learn/chemistry/45",
+      "/learn/chemistry/46",
+      "/learn/chemistry/47",
+      "/learn/chemistry/48",
+      "/learn/chemistry/49",
+      "/learn/chemistry/50",
+      "/learn/chemistry/51",
+      "/learn/chemistry/52",
+      "/learn/chemistry/53",
+      "/learn/chemistry/54",
+      "/learn/chemistry/55",
+      "/learn/chemistry/56",
+      "/learn/chemistry/57",
+      "/learn/chemistry/58",
+      "/learn/chemistry/59",
+      "/learn/chemistry/60",
+      "/learn/statistics/01",
+      "/learn/statistics/02",
+      "/learn/statistics/03",
+      "/learn/statistics/04",
+      "/learn/statistics/05",
+      "/learn/statistics/06",
+      "/learn/statistics/07",
+      "/learn/statistics/08",
+      "/learn/statistics/09",
+      "/learn/statistics/10",
+      "/learn/statistics/11",
+      "/learn/statistics/12",
+      "/learn/statistics/13",
+      "/learn/statistics/14",
+      "/learn/statistics/15",
+      "/learn/statistics/16",
+      "/learn/statistics/17",
+      "/learn/statistics/18",
+      "/learn/statistics/19",
+      "/learn/statistics/20",
+      "/learn/statistics/21",
+      "/learn/statistics/22",
+      "/learn/statistics/23",
+      "/learn/statistics/24",
+      "/learn/statistics/25",
+      "/learn/statistics/26",
+      "/learn/statistics/27",
+      "/learn/statistics/28",
+      "/learn/statistics/29",
+      "/learn/statistics/30",
+      "/learn/statistics/31",
+      "/learn/statistics/32",
+      "/learn/statistics/33",
+      "/learn/statistics/34",
+      "/learn/statistics/35",
+      "/learn/statistics/36",
+      "/learn/statistics/37",
+      "/learn/statistics/38",
+      "/learn/statistics/39",
+      "/learn/statistics/40",
+      "/learn/statistics/41",
+      "/learn/statistics/42",
+      "/learn/statistics/43",
+      "/learn/statistics/44",
+      "/learn/statistics/45",
+      "/learn/statistics/46",
+      "/learn/statistics/47",
+      "/learn/statistics/48",
+      "/learn/statistics/49",
+      "/learn/statistics/50",
+      "/learn/statistics/51",
+      "/learn/statistics/52",
+      "/learn/statistics/53",
+      "/learn/statistics/54",
+      "/learn/statistics/55",
+      "/learn/statistics/56",
+      "/learn/statistics/57",
+      "/learn/statistics/58",
+      "/learn/statistics/59",
+      "/learn/statistics/60",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -29157,6 +31095,1206 @@
       {
         "key": "cryptology/20",
         "route": "/learn/cryptology/20",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/01",
+        "route": "/learn/chemistry/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/02",
+        "route": "/learn/chemistry/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/03",
+        "route": "/learn/chemistry/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/04",
+        "route": "/learn/chemistry/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/05",
+        "route": "/learn/chemistry/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/06",
+        "route": "/learn/chemistry/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/07",
+        "route": "/learn/chemistry/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/08",
+        "route": "/learn/chemistry/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/09",
+        "route": "/learn/chemistry/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/10",
+        "route": "/learn/chemistry/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/11",
+        "route": "/learn/chemistry/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/12",
+        "route": "/learn/chemistry/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/13",
+        "route": "/learn/chemistry/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/14",
+        "route": "/learn/chemistry/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/15",
+        "route": "/learn/chemistry/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/16",
+        "route": "/learn/chemistry/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/17",
+        "route": "/learn/chemistry/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/18",
+        "route": "/learn/chemistry/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/19",
+        "route": "/learn/chemistry/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/20",
+        "route": "/learn/chemistry/20",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/21",
+        "route": "/learn/chemistry/21",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/22",
+        "route": "/learn/chemistry/22",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/23",
+        "route": "/learn/chemistry/23",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/24",
+        "route": "/learn/chemistry/24",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/25",
+        "route": "/learn/chemistry/25",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/26",
+        "route": "/learn/chemistry/26",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/27",
+        "route": "/learn/chemistry/27",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/28",
+        "route": "/learn/chemistry/28",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/29",
+        "route": "/learn/chemistry/29",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/30",
+        "route": "/learn/chemistry/30",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/31",
+        "route": "/learn/chemistry/31",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/32",
+        "route": "/learn/chemistry/32",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/33",
+        "route": "/learn/chemistry/33",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/34",
+        "route": "/learn/chemistry/34",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/35",
+        "route": "/learn/chemistry/35",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/36",
+        "route": "/learn/chemistry/36",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/37",
+        "route": "/learn/chemistry/37",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/38",
+        "route": "/learn/chemistry/38",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/39",
+        "route": "/learn/chemistry/39",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/40",
+        "route": "/learn/chemistry/40",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/41",
+        "route": "/learn/chemistry/41",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/42",
+        "route": "/learn/chemistry/42",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/43",
+        "route": "/learn/chemistry/43",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/44",
+        "route": "/learn/chemistry/44",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/45",
+        "route": "/learn/chemistry/45",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/46",
+        "route": "/learn/chemistry/46",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/47",
+        "route": "/learn/chemistry/47",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/48",
+        "route": "/learn/chemistry/48",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/49",
+        "route": "/learn/chemistry/49",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/50",
+        "route": "/learn/chemistry/50",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/51",
+        "route": "/learn/chemistry/51",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/52",
+        "route": "/learn/chemistry/52",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/53",
+        "route": "/learn/chemistry/53",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/54",
+        "route": "/learn/chemistry/54",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/55",
+        "route": "/learn/chemistry/55",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/56",
+        "route": "/learn/chemistry/56",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/57",
+        "route": "/learn/chemistry/57",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/58",
+        "route": "/learn/chemistry/58",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/59",
+        "route": "/learn/chemistry/59",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/60",
+        "route": "/learn/chemistry/60",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/01",
+        "route": "/learn/statistics/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/02",
+        "route": "/learn/statistics/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/03",
+        "route": "/learn/statistics/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/04",
+        "route": "/learn/statistics/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/05",
+        "route": "/learn/statistics/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/06",
+        "route": "/learn/statistics/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/07",
+        "route": "/learn/statistics/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/08",
+        "route": "/learn/statistics/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/09",
+        "route": "/learn/statistics/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/10",
+        "route": "/learn/statistics/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/11",
+        "route": "/learn/statistics/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/12",
+        "route": "/learn/statistics/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/13",
+        "route": "/learn/statistics/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/14",
+        "route": "/learn/statistics/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/15",
+        "route": "/learn/statistics/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/16",
+        "route": "/learn/statistics/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/17",
+        "route": "/learn/statistics/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/18",
+        "route": "/learn/statistics/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/19",
+        "route": "/learn/statistics/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/20",
+        "route": "/learn/statistics/20",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/21",
+        "route": "/learn/statistics/21",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/22",
+        "route": "/learn/statistics/22",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/23",
+        "route": "/learn/statistics/23",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/24",
+        "route": "/learn/statistics/24",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/25",
+        "route": "/learn/statistics/25",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/26",
+        "route": "/learn/statistics/26",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/27",
+        "route": "/learn/statistics/27",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/28",
+        "route": "/learn/statistics/28",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/29",
+        "route": "/learn/statistics/29",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/30",
+        "route": "/learn/statistics/30",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/31",
+        "route": "/learn/statistics/31",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/32",
+        "route": "/learn/statistics/32",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/33",
+        "route": "/learn/statistics/33",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/34",
+        "route": "/learn/statistics/34",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/35",
+        "route": "/learn/statistics/35",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/36",
+        "route": "/learn/statistics/36",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/37",
+        "route": "/learn/statistics/37",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/38",
+        "route": "/learn/statistics/38",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/39",
+        "route": "/learn/statistics/39",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/40",
+        "route": "/learn/statistics/40",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/41",
+        "route": "/learn/statistics/41",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/42",
+        "route": "/learn/statistics/42",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/43",
+        "route": "/learn/statistics/43",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/44",
+        "route": "/learn/statistics/44",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/45",
+        "route": "/learn/statistics/45",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/46",
+        "route": "/learn/statistics/46",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/47",
+        "route": "/learn/statistics/47",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/48",
+        "route": "/learn/statistics/48",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/49",
+        "route": "/learn/statistics/49",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/50",
+        "route": "/learn/statistics/50",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/51",
+        "route": "/learn/statistics/51",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/52",
+        "route": "/learn/statistics/52",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/53",
+        "route": "/learn/statistics/53",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/54",
+        "route": "/learn/statistics/54",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/55",
+        "route": "/learn/statistics/55",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/56",
+        "route": "/learn/statistics/56",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/57",
+        "route": "/learn/statistics/57",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/58",
+        "route": "/learn/statistics/58",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/59",
+        "route": "/learn/statistics/59",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/60",
+        "route": "/learn/statistics/60",
         "newTopicIllustration": false,
         "newControllableAnimation": false,
         "videoId": null,

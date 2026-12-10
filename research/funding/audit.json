@@ -164,6 +164,16 @@
       "id": "cryptology",
       "levels": 2,
       "topics": 20
+    },
+    {
+      "id": "chemistry",
+      "levels": 6,
+      "topics": 60
+    },
+    {
+      "id": "statistics",
+      "levels": 6,
+      "topics": 60
     }
   ],
   "routes": [
