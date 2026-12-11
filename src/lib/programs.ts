@@ -3,6 +3,7 @@ import { calculusLevels } from './calculus-course';
 import { cryptologyLevels } from './cryptology-course';
 import { chemistryLevels } from './chemistry-course';
 import { statisticsLevels } from './statistics-course';
+import { courseReadings } from './course-readings';
 import { expandTopic } from './lesson-expansion';
 import { philosophyContinuation } from './philosophy-continuation';
 import { sciences } from './sciences';
@@ -52,12 +53,12 @@ export const programs:Program[]=catalog.map(([id,title,description,first,second]
  if(id==='chemistry')return {id,title,description,levels:chemistryLevels.map(level=>({title:level.title,topics:level.topics.map((lesson):Topic=>({
   id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,
   question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,
-  depth:lesson.depth,tips:lesson.tips
+  depth:lesson.depth,readings:courseReadings[`chemistry/${lesson.id}`],tips:lesson.tips
  }))}))};
  if(id==='statistics')return {id,title,description,levels:statisticsLevels.map(level=>({title:level.title,topics:level.topics.map((lesson):Topic=>({
   id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,
   question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,
-  depth:lesson.depth,tips:lesson.tips
+  depth:lesson.depth,readings:courseReadings[`statistics/${lesson.id}`],tips:lesson.tips
  }))}))};
  const topics=rows[id].map(([title,explanation,example,question,answer,distractor,correction],i):Topic=>({
   id:String(i+1).padStart(2,'0'),title,explanation,example,question,answer,distractor,correction,

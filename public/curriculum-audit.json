@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:40:59.202Z",
+  "generatedAt": "2026-12-11T00:35:59.645Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
     "departments": 15,
@@ -9,7 +9,7 @@
     "historicalRequestedLevels": 800,
     "publishedMainLevels": 120,
     "freshApplicationAssessments": 231,
-    "lessonsWithCitedReadings": 1070,
+    "lessonsWithCitedReadings": 1190,
     "textStudySequences": 1070,
     "supplementalSequences": 3,
     "publishedModernLessons": 1230,
@@ -15995,7 +15995,7 @@
           "title": "Atoms, elements and the periodic table",
           "route": "/learn/chemistry/01",
           "addedWords": 618,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16003,7 +16003,7 @@
           "title": "Isotopes and atomic mass",
           "route": "/learn/chemistry/02",
           "addedWords": 626,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16011,7 +16011,7 @@
           "title": "Ions, charge and ionic bonding",
           "route": "/learn/chemistry/03",
           "addedWords": 599,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16019,7 +16019,7 @@
           "title": "Covalent bonds and molecular shape",
           "route": "/learn/chemistry/04",
           "addedWords": 610,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16027,7 +16027,7 @@
           "title": "The mole and Avogadro's number",
           "route": "/learn/chemistry/05",
           "addedWords": 569,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16035,7 +16035,7 @@
           "title": "Molar mass and converting between mass and moles",
           "route": "/learn/chemistry/06",
           "addedWords": 506,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16043,7 +16043,7 @@
           "title": "Balancing equations and conservation of atoms",
           "route": "/learn/chemistry/07",
           "addedWords": 556,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16051,7 +16051,7 @@
           "title": "Stoichiometry and the limiting reagent",
           "route": "/learn/chemistry/08",
           "addedWords": 564,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16059,7 +16059,7 @@
           "title": "Solutions, molarity and dilution",
           "route": "/learn/chemistry/09",
           "addedWords": 554,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16067,7 +16067,7 @@
           "title": "Acids, bases and the pH scale",
           "route": "/learn/chemistry/10",
           "addedWords": 597,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16075,7 +16075,7 @@
           "title": "Carbon's four bonds and reading a structure",
           "route": "/learn/chemistry/11",
           "addedWords": 541,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16083,7 +16083,7 @@
           "title": "Alkanes, alkenes and naming straight chains",
           "route": "/learn/chemistry/12",
           "addedWords": 518,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16091,7 +16091,7 @@
           "title": "Functional groups: alcohols, carbonyls, acids and amines",
           "route": "/learn/chemistry/13",
           "addedWords": 569,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16099,7 +16099,7 @@
           "title": "Isomers: same formula, different molecule",
           "route": "/learn/chemistry/14",
           "addedWords": 555,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16107,7 +16107,7 @@
           "title": "Polarity, solubility and the rule that like dissolves like",
           "route": "/learn/chemistry/15",
           "addedWords": 535,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16115,7 +16115,7 @@
           "title": "Reaction rates, activation energy and catalysts",
           "route": "/learn/chemistry/16",
           "addedWords": 521,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16123,7 +16123,7 @@
           "title": "Equilibrium and shifting a balance",
           "route": "/learn/chemistry/17",
           "addedWords": 523,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16131,7 +16131,7 @@
           "title": "Buffers and the bicarbonate system",
           "route": "/learn/chemistry/18",
           "addedWords": 556,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16139,7 +16139,7 @@
           "title": "Chirality and why a mirror image can be a different drug",
           "route": "/learn/chemistry/19",
           "addedWords": 555,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16147,7 +16147,7 @@
           "title": "Laboratory safety and reading a safety data sheet",
           "route": "/learn/chemistry/20",
           "addedWords": 573,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16155,7 +16155,7 @@
           "title": "Enthalpy: heat released and heat absorbed",
           "route": "/learn/chemistry/21",
           "addedWords": 484,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16163,7 +16163,7 @@
           "title": "Calorimetry and Hess's law",
           "route": "/learn/chemistry/22",
           "addedWords": 543,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16171,7 +16171,7 @@
           "title": "Entropy and why some reactions happen on their own",
           "route": "/learn/chemistry/23",
           "addedWords": 521,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16179,7 +16179,7 @@
           "title": "Free energy: the one number that predicts",
           "route": "/learn/chemistry/24",
           "addedWords": 506,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16187,7 +16187,7 @@
           "title": "Reaction rates and rate laws",
           "route": "/learn/chemistry/25",
           "addedWords": 500,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16195,7 +16195,7 @@
           "title": "Temperature, catalysts and why a rate constant changes",
           "route": "/learn/chemistry/26",
           "addedWords": 503,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16203,7 +16203,7 @@
           "title": "The equilibrium constant",
           "route": "/learn/chemistry/27",
           "addedWords": 473,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16211,7 +16211,7 @@
           "title": "Working a shift: tables and quantitative predictions",
           "route": "/learn/chemistry/28",
           "addedWords": 510,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16219,7 +16219,7 @@
           "title": "Solubility, precipitation and hard water",
           "route": "/learn/chemistry/29",
           "addedWords": 485,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16227,7 +16227,7 @@
           "title": "Acid strength, buffers by design and titration curves",
           "route": "/learn/chemistry/30",
           "addedWords": 564,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16235,7 +16235,7 @@
           "title": "Redox: electrons moving between atoms",
           "route": "/learn/chemistry/31",
           "addedWords": 493,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16243,7 +16243,7 @@
           "title": "Electrochemistry: turning chemistry into current",
           "route": "/learn/chemistry/32",
           "addedWords": 522,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16251,7 +16251,7 @@
           "title": "Titration and finding an unknown concentration",
           "route": "/learn/chemistry/33",
           "addedWords": 554,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16259,7 +16259,7 @@
           "title": "Measuring concentration by colour: spectrophotometry",
           "route": "/learn/chemistry/34",
           "addedWords": 492,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16267,7 +16267,7 @@
           "title": "Separating a mixture: chromatography",
           "route": "/learn/chemistry/35",
           "addedWords": 502,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16275,7 +16275,7 @@
           "title": "Measurement error, accuracy and significant figures",
           "route": "/learn/chemistry/36",
           "addedWords": 477,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16283,7 +16283,7 @@
           "title": "Units and clinical calculations",
           "route": "/learn/chemistry/37",
           "addedWords": 493,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16291,7 +16291,7 @@
           "title": "Water, disinfection and the chemistry of sterilisation",
           "route": "/learn/chemistry/38",
           "addedWords": 489,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16299,7 +16299,7 @@
           "title": "Reading a full laboratory panel chemically",
           "route": "/learn/chemistry/39",
           "addedWords": 491,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16307,7 +16307,7 @@
           "title": "Designing a safe procedure: putting the course together",
           "route": "/learn/chemistry/40",
           "addedWords": 473,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16315,7 +16315,7 @@
           "title": "Carbohydrates and the glycosidic bond",
           "route": "/learn/chemistry/41",
           "addedWords": 466,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16323,7 +16323,7 @@
           "title": "Amino acids and the peptide bond",
           "route": "/learn/chemistry/42",
           "addedWords": 501,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16331,7 +16331,7 @@
           "title": "Protein structure: from sequence to shape",
           "route": "/learn/chemistry/43",
           "addedWords": 481,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16339,7 +16339,7 @@
           "title": "Enzyme kinetics, inhibition and drug targets",
           "route": "/learn/chemistry/44",
           "addedWords": 485,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16347,7 +16347,7 @@
           "title": "Lipids, membranes and why the bilayer forms itself",
           "route": "/learn/chemistry/45",
           "addedWords": 465,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16355,7 +16355,7 @@
           "title": "Nucleotides, RNA and DNA",
           "route": "/learn/chemistry/46",
           "addedWords": 449,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16363,7 +16363,7 @@
           "title": "Energy coupling and the currency of the cell",
           "route": "/learn/chemistry/47",
           "addedWords": 483,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16371,7 +16371,7 @@
           "title": "Glycolysis: extracting energy in instalments",
           "route": "/learn/chemistry/48",
           "addedWords": 467,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16379,7 +16379,7 @@
           "title": "The citric acid cycle and the electron transport chain",
           "route": "/learn/chemistry/49",
           "addedWords": 480,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16387,7 +16387,7 @@
           "title": "Vitamins, minerals and cofactors",
           "route": "/learn/chemistry/50",
           "addedWords": 479,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16395,7 +16395,7 @@
           "title": "Blood gases: reading an acid base picture",
           "route": "/learn/chemistry/51",
           "addedWords": 482,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16403,7 +16403,7 @@
           "title": "Electrolytes, osmolality and fluid shifts",
           "route": "/learn/chemistry/52",
           "addedWords": 465,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16411,7 +16411,7 @@
           "title": "Acidity and drug absorption: the pH partition idea",
           "route": "/learn/chemistry/53",
           "addedWords": 518,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16419,7 +16419,7 @@
           "title": "Drug metabolism: the two phases",
           "route": "/learn/chemistry/54",
           "addedWords": 436,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16427,7 +16427,7 @@
           "title": "How the kidney handles drugs and why urine pH matters",
           "route": "/learn/chemistry/55",
           "addedWords": 471,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16435,7 +16435,7 @@
           "title": "Poisons and antidotes as chemistry",
           "route": "/learn/chemistry/56",
           "addedWords": 431,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16443,7 +16443,7 @@
           "title": "Antiseptics, disinfectants and selective toxicity",
           "route": "/learn/chemistry/57",
           "addedWords": 436,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16451,7 +16451,7 @@
           "title": "Antibiotics and the targets that make them selective",
           "route": "/learn/chemistry/58",
           "addedWords": 470,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16459,7 +16459,7 @@
           "title": "Quality control, reference intervals and knowing a result is good",
           "route": "/learn/chemistry/59",
           "addedWords": 485,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16467,7 +16467,7 @@
           "title": "Chemistry capstone: auditing a procedure end to end",
           "route": "/learn/chemistry/60",
           "addedWords": 493,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         }
       ],
@@ -16844,7 +16844,7 @@
           "title": "Variables and what kind of number you have",
           "route": "/learn/statistics/01",
           "addedWords": 523,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16852,7 +16852,7 @@
           "title": "Mean, median and mode, and when each one lies",
           "route": "/learn/statistics/02",
           "addedWords": 564,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16860,7 +16860,7 @@
           "title": "Range, variance and standard deviation",
           "route": "/learn/statistics/03",
           "addedWords": 572,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16868,7 +16868,7 @@
           "title": "Shape: skew, tails and outliers",
           "route": "/learn/statistics/04",
           "addedWords": 565,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16876,7 +16876,7 @@
           "title": "Reading a histogram and a scatterplot",
           "route": "/learn/statistics/05",
           "addedWords": 543,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16884,7 +16884,7 @@
           "title": "Correlation and the confounder",
           "route": "/learn/statistics/06",
           "addedWords": 558,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16892,7 +16892,7 @@
           "title": "Sampling, randomness and bias",
           "route": "/learn/statistics/07",
           "addedWords": 519,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16900,7 +16900,7 @@
           "title": "Rates, percentages and the base rate",
           "route": "/learn/statistics/08",
           "addedWords": 555,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16908,7 +16908,7 @@
           "title": "Standardisation and z scores",
           "route": "/learn/statistics/09",
           "addedWords": 547,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16916,7 +16916,7 @@
           "title": "Aggregation traps and grouped averages",
           "route": "/learn/statistics/10",
           "addedWords": 525,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16924,7 +16924,7 @@
           "title": "Probability: the arithmetic of uncertainty",
           "route": "/learn/statistics/11",
           "addedWords": 451,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16932,7 +16932,7 @@
           "title": "Conditional probability and the diagnostic reversal",
           "route": "/learn/statistics/12",
           "addedWords": 483,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16940,7 +16940,7 @@
           "title": "The normal distribution and what it is for",
           "route": "/learn/statistics/13",
           "addedWords": 538,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16948,7 +16948,7 @@
           "title": "Sampling distributions and the standard error",
           "route": "/learn/statistics/14",
           "addedWords": 473,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16956,7 +16956,7 @@
           "title": "Confidence intervals and what ninety five percent means",
           "route": "/learn/statistics/15",
           "addedWords": 509,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16964,7 +16964,7 @@
           "title": "p values: what they say and what they do not",
           "route": "/learn/statistics/16",
           "addedWords": 537,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16972,7 +16972,7 @@
           "title": "Two ways to be wrong, and the power to be right",
           "route": "/learn/statistics/17",
           "addedWords": 504,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16980,7 +16980,7 @@
           "title": "Effect size and clinical importance",
           "route": "/learn/statistics/18",
           "addedWords": 486,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16988,7 +16988,7 @@
           "title": "Comparing two groups: the logic of the t test",
           "route": "/learn/statistics/19",
           "addedWords": 465,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -16996,7 +16996,7 @@
           "title": "When the assumptions fail: robustness and alternatives",
           "route": "/learn/statistics/20",
           "addedWords": 466,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17004,7 +17004,7 @@
           "title": "Randomised trials and why randomisation works",
           "route": "/learn/statistics/21",
           "addedWords": 442,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17012,7 +17012,7 @@
           "title": "Blinding, placebo effects and the mechanics of a fair comparison",
           "route": "/learn/statistics/22",
           "addedWords": 457,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17020,7 +17020,7 @@
           "title": "Cohort studies: following people or animals forward",
           "route": "/learn/statistics/23",
           "addedWords": 467,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17028,7 +17028,7 @@
           "title": "Case control studies: working backwards from the outcome",
           "route": "/learn/statistics/24",
           "addedWords": 443,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17036,7 +17036,7 @@
           "title": "Cross sectional surveys and what a snapshot cannot show",
           "route": "/learn/statistics/25",
           "addedWords": 449,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17044,7 +17044,7 @@
           "title": "A catalogue of bias",
           "route": "/learn/statistics/26",
           "addedWords": 454,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17052,7 +17052,7 @@
           "title": "Controlling confounding in analysis",
           "route": "/learn/statistics/27",
           "addedWords": 489,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17060,7 +17060,7 @@
           "title": "Missing data and losing participants",
           "route": "/learn/statistics/28",
           "addedWords": 453,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17068,7 +17068,7 @@
           "title": "Systematic reviews and meta analysis",
           "route": "/learn/statistics/29",
           "addedWords": 466,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17076,7 +17076,7 @@
           "title": "Diagnostic accuracy: sensitivity, specificity and trade offs",
           "route": "/learn/statistics/30",
           "addedWords": 485,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17084,7 +17084,7 @@
           "title": "Multiple comparisons and the garden of forking paths",
           "route": "/learn/statistics/31",
           "addedWords": 442,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17092,7 +17092,7 @@
           "title": "Replication, pre registration and the credibility of a literature",
           "route": "/learn/statistics/32",
           "addedWords": 467,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17100,7 +17100,7 @@
           "title": "Power analysis and sizing a study",
           "route": "/learn/statistics/33",
           "addedWords": 455,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17108,7 +17108,7 @@
           "title": "Regression and correlation as descriptions",
           "route": "/learn/statistics/34",
           "addedWords": 445,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17116,7 +17116,7 @@
           "title": "Risk ratios, odds ratios and absolute risk",
           "route": "/learn/statistics/35",
           "addedWords": 475,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17124,7 +17124,7 @@
           "title": "Time to event and survival analysis",
           "route": "/learn/statistics/36",
           "addedWords": 447,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17132,7 +17132,7 @@
           "title": "Reading a forest plot and a trial report",
           "route": "/learn/statistics/37",
           "addedWords": 446,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17140,7 +17140,7 @@
           "title": "Reading an abstract critically",
           "route": "/learn/statistics/38",
           "addedWords": 408,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17148,7 +17148,7 @@
           "title": "Number needed to treat and communicating risk",
           "route": "/learn/statistics/39",
           "addedWords": 431,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17156,7 +17156,7 @@
           "title": "Building a personal evidence routine",
           "route": "/learn/statistics/40",
           "addedWords": 439,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17164,7 +17164,7 @@
           "title": "Reliability, measurement error and repeatability",
           "route": "/learn/statistics/41",
           "addedWords": 439,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17172,7 +17172,7 @@
           "title": "Comparing two methods: bias and limits of agreement",
           "route": "/learn/statistics/42",
           "addedWords": 433,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17180,7 +17180,7 @@
           "title": "Control charts and detecting drift",
           "route": "/learn/statistics/43",
           "addedWords": 459,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17188,7 +17188,7 @@
           "title": "Reference intervals and how they are built",
           "route": "/learn/statistics/44",
           "addedWords": 475,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17196,7 +17196,7 @@
           "title": "Distributions that are not bell shaped",
           "route": "/learn/statistics/45",
           "addedWords": 430,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17204,7 +17204,7 @@
           "title": "Transforming data and what it changes",
           "route": "/learn/statistics/46",
           "addedWords": 448,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17212,7 +17212,7 @@
           "title": "Outliers, robust summaries and honest exclusion",
           "route": "/learn/statistics/47",
           "addedWords": 461,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17220,7 +17220,7 @@
           "title": "Trends over time and why they mislead",
           "route": "/learn/statistics/48",
           "addedWords": 419,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17228,7 +17228,7 @@
           "title": "Screening programmes and their arithmetic",
           "route": "/learn/statistics/49",
           "addedWords": 447,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17236,7 +17236,7 @@
           "title": "Reporting numbers someone else can use",
           "route": "/learn/statistics/50",
           "addedWords": 403,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17244,7 +17244,7 @@
           "title": "Counterfactuals and the shape of a causal question",
           "route": "/learn/statistics/51",
           "addedWords": 429,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17252,7 +17252,7 @@
           "title": "Mediation and interaction: two different structures",
           "route": "/learn/statistics/52",
           "addedWords": 452,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17260,7 +17260,7 @@
           "title": "Heterogeneity and when an average is useless",
           "route": "/learn/statistics/53",
           "addedWords": 417,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17268,7 +17268,7 @@
           "title": "Bayesian thinking without the machinery",
           "route": "/learn/statistics/54",
           "addedWords": 456,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17276,7 +17276,7 @@
           "title": "Simulation and the bootstrap, an intuition pump",
           "route": "/learn/statistics/55",
           "addedWords": 460,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17284,7 +17284,7 @@
           "title": "Common statistical fallacies in the news",
           "route": "/learn/statistics/56",
           "addedWords": 459,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17292,7 +17292,7 @@
           "title": "Statistics in machine learning claims",
           "route": "/learn/statistics/57",
           "addedWords": 414,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17300,7 +17300,7 @@
           "title": "Designing a small study you can defend",
           "route": "/learn/statistics/58",
           "addedWords": 421,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17308,7 +17308,7 @@
           "title": "Writing up results that someone can check",
           "route": "/learn/statistics/59",
           "addedWords": 384,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         },
         {
@@ -17316,7 +17316,7 @@
           "title": "Capstone: auditing a paper end to end",
           "route": "/learn/statistics/60",
           "addedWords": 418,
-          "readings": 0,
+          "readings": 2,
           "textStudySequence": false
         }
       ],
