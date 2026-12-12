@@ -28,7 +28,7 @@ it('gives every lesson in the two newest departments a cited reading with a usab
 });
 
 it('renders the reading list on the first and last lesson of both departments',async()=>{
- for(const [subject,topicId] of [['chemistry','01'],['statistics','12'],['chemistry','60'],['statistics','60']] as const){
+ for(const [subject,topicId] of [['chemistry','01'],['statistics','12'],['chemistry','60'],['statistics','60'],['chemistry','61'],['statistics','70']] as const){
   const program=getProgram(subject)!;
   const topics=allTopics(program);
   const upto=topics.findIndex(t=>t.id===topicId);

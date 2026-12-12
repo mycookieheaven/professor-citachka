@@ -6,11 +6,12 @@ import {statisticsLevel3} from './statistics/level3';
 import {statisticsLevel4} from './statistics/level4';
 import {statisticsLevel5} from './statistics/level5';
 import {statisticsLevel6} from './statistics/level6';
+import {statisticsLevel7} from './statistics/level7';
 
 export type {StatisticsLesson};
 
 /**
- * The Statistics course: sixty lessons in six levels.
+ * The Statistics course: seventy lessons in seven levels.
  *
  * Authored level by level so each can be revised alone. Written for reading evidence
  * about brains, behaviour and medicine, so every method is introduced with the
@@ -23,6 +24,7 @@ export const statisticsLessons: StatisticsLesson[] = [
  ...statisticsLevel4,
  ...statisticsLevel5,
  ...statisticsLevel6,
+ ...statisticsLevel7,
 ];
 
 export const statisticsLevels = [
@@ -32,6 +34,7 @@ export const statisticsLevels = [
  {title: "Reading the evidence that reaches you", topics: statisticsLessons.slice(30, 40)},
  {title: "Measurement and the laboratory", topics: statisticsLessons.slice(40, 50)},
  {title: "Thinking in evidence", topics: statisticsLessons.slice(50, 60)},
+ {title: "Evidence under pressure", topics: statisticsLessons.slice(60, 70)},
 ];
 
 /** Kept beside the type so a topic built here carries the same fields as a base lesson. */

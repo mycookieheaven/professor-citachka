@@ -492,4 +492,84 @@ export const courseReadings: Record<string, CitedReading[]> = {
   {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "Use the library to find the standard matching the paper you are auditing, then apply it item by item."},
   {title: "CONSORT statement, official site", url: "https://www.consort-statement.org/", note: "Reading a trial against the CONSORT items is the fastest version of the end to end audit this lesson describes."},
  ],
+ "chemistry/61": [
+  {title: "NIST/SEMATECH e-Handbook, Propagation of Error", url: "https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc55.htm", note: "Read the propagation section to see how the uncertainty of each input carries into a calculated result, which is why an activity based calculation and a concentration based one diverge."},
+  {title: "OpenStax Chemistry 2e, 11.3: Solubility", url: "https://openstax.org/books/chemistry-2e/pages/11-3-solubility", note: "The solubility section treats ions as interacting particles, which is the qualitative version of the distinction between concentration and activity."},
+ ],
+ "chemistry/62": [
+  {title: "OpenStax Chemistry 2e, 12.4: Integrated Rate Laws", url: "https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws", note: "Read the integrated forms and the half life derivation, then note that the half life expression only holds while the order stays first."},
+  {title: "OpenStax Chemistry 2e, 12.3: Rate Laws", url: "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws", note: "The rate law section establishes what order means experimentally, which is the quantity that changes when a pathway saturates."},
+ ],
+ "chemistry/63": [
+  {title: "OpenStax Anatomy and Physiology 2e, 26.3: Electrolyte Balance", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance", note: "Read the sections on sodium and potassium distribution and on regulation, which show the gradient this lesson treats as a transport problem."},
+  {title: "OpenStax Chemistry 2e, 11.2: Electrolytes", url: "https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes", note: "The electrolyte section defines what an ion does in solution and why conductivity follows particle count rather than mass."},
+ ],
+ "chemistry/64": [
+  {title: "OpenStax Chemistry 2e, 11.4: Colligative Properties", url: "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties", note: "Read the section on particle number and distribution between phases, the physical basis for treating a dose as occupying an apparent volume."},
+  {title: "OpenStax Chemistry 2e, 10.1: Intermolecular Forces", url: "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces", note: "The forces section explains why a drug associates with protein or with lipid, which is what binding and tissue distribution are made of."},
+ ],
+ "chemistry/65": [
+  {title: "OpenStax Chemistry 2e, 17.1: Review of Redox Chemistry", url: "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry", note: "Read the oxidation state rules and the worked examples, which are the bookkeeping used to identify which species lost electrons in a damaging reaction."},
+  {title: "OpenStax Chemistry 2e, 16.4: Free Energy", url: "https://openstax.org/books/chemistry-2e/pages/16-4-free-energy", note: "The free energy section explains why an electron transfer that is favourable can proceed without an enzyme and why some need one."},
+ ],
+ "chemistry/66": [
+  {title: "NIST/SEMATECH e-Handbook, How are Bias and Variability Controlled", url: "https://www.itl.nist.gov/div898/handbook/mpc/section2/mpc22.htm", note: "Read the entry on controlling bias and variability, which is the validation question behind a detection limit and a recovery figure."},
+  {title: "NIST/SEMATECH e-Handbook, Propagation of Error", url: "https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc55.htm", note: "The propagation entry shows how a small bias in one step becomes a larger uncertainty in a derived result, which is why acceptance criteria are set step by step."},
+ ],
+ "chemistry/67": [
+  {title: "NIST/SEMATECH e-Handbook, What are Calibration Designs", url: "https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc33.htm", note: "Read the calibration design entry for how standards are placed across a range, which decides the linear range a method can claim."},
+  {title: "OpenStax Chemistry 2e, 4.5: Quantitative Chemical Analysis", url: "https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis", note: "The analysis section shows a measurement converted into a reported quantity through calibration, the same chain an immunoassay uses."},
+ ],
+ "chemistry/68": [
+  {title: "OpenStax Chemistry 2e, 12.4: Integrated Rate Laws", url: "https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws", note: "Read the integrated rate law section for how a concentration falls over time, which is the arithmetic behind a shelf life."},
+  {title: "OpenStax Chemistry 2e, 20.3: Aldehydes, Ketones, Carboxylic Acids, and Esters", url: "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters", note: "The ester section is the functional group that hydrolyses most often in storage, and the page shows how the bond forms and breaks."},
+ ],
+ "chemistry/69": [
+  {title: "OpenStax Chemistry 2e, 15.2: Lewis Acids and Bases", url: "https://openstax.org/books/chemistry-2e/pages/15-2-lewis-acids-and-bases", note: "Read the Lewis section for electron pair acceptance, the interaction a chelator uses to hold a metal ion."},
+  {title: "OpenStax Chemistry 2e, 14.2: pH and pOH", url: "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh", note: "The pH section is the arithmetic behind ion trapping, where a change of pH converts a drug into the form that cannot cross back."},
+ ],
+ "chemistry/70": [
+  {title: "NIST/SEMATECH e-Handbook, What are the Issues for Characterization", url: "https://www.itl.nist.gov/div898/handbook/mpc/section1/mpc11.htm", note: "Read the characterization entry for the questions a measurement process must answer before its numbers can be used in a decision."},
+  {title: "OpenStax Chemistry 2e, 4.5: Quantitative Chemical Analysis", url: "https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis", note: "The analysis section shows a complete chain from sample to reported quantity, which is the object of the audit in this lesson."},
+ ],
+ "statistics/61": [
+  {title: "Seeing Theory, chapter on frequentist inference", url: "https://seeing-theory.brown.edu/frequentist-inference/index.html", note: "The interactive chapter builds a sampling distribution, which is the object a p value describes and the reason it cannot rank alternatives."},
+  {title: "OpenStax Introductory Statistics 2e, 9.1: Null and Alternative Hypotheses", url: "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses", note: "Read the hypothesis setup and the explanation of the distribution assumed under the null, then ask what it says about the values not assumed."},
+ ],
+ "statistics/62": [
+  {title: "OpenStax Introductory Statistics 2e, 12.4: Testing the Significance of the Correlation Coefficient", url: "https://openstax.org/books/introductory-statistics-2e/pages/12-4-testing-the-significance-of-the-correlation-coefficient", note: "The correlation section shows an estimate with its uncertainty, which is what a selected extreme group distorts without any real change."},
+  {title: "Seeing Theory, chapter on regression analysis", url: "https://seeing-theory.brown.edu/regression-analysis/index.html", note: "The regression chapter visualises how noise in the predictor flattens the estimated line, the mechanism behind regression to the mean."},
+ ],
+ "statistics/63": [
+  {title: "OpenStax Introductory Statistics 2e, 13.1: One-Way ANOVA", url: "https://openstax.org/books/introductory-statistics-2e/pages/13-1-one-way-anova", note: "Read the between group and within group variance decomposition, which is exactly the structure clustering introduces."},
+  {title: "OpenStax Introductory Statistics 2e, 13.2: The F Distribution and the F-Ratio", url: "https://openstax.org/books/introductory-statistics-2e/pages/13-2-the-f-distribution-and-the-f-ratio", note: "The ratio section shows how a test compares variation between groups with variation inside them, the quantity that collapses when groups are ignored."},
+ ],
+ "statistics/64": [
+  {title: "Cochrane Handbook for Systematic Reviews of Interventions", url: "https://training.cochrane.org/handbook/current", note: "The chapters on non randomised studies set out which confounding adjustment can address and which cannot, the frame this lesson's limit sits in."},
+  {title: "OpenStax Introductory Statistics 2e, 12.3: The Regression Equation", url: "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation", note: "The regression section shows a model summarising several predictors at once, which is what a propensity score does with treatment as its outcome."},
+ ],
+ "statistics/65": [
+  {title: "Cochrane Handbook for Systematic Reviews of Interventions", url: "https://training.cochrane.org/handbook/current", note: "The chapter on time to event data defines censoring and the hazard, and explains why a proportion at the end of follow up loses the timing."},
+  {title: "STROBE statement, official site", url: "https://www.strobe-statement.org/", note: "The cohort reporting items require follow up time and losses to be stated, which is what a survival curve needs in order to be read."},
+ ],
+ "statistics/66": [
+  {title: "Cochrane Handbook for Systematic Reviews of Interventions", url: "https://training.cochrane.org/handbook/current", note: "The chapters on missing data describe the mechanisms and why an analysis of completers answers a narrower question than the trial asked."},
+  {title: "CONSORT statement, official site", url: "https://www.consort-statement.org/", note: "The checklist items on losses and exclusions require the reason for each, which is the evidence that makes a mechanism identifiable."},
+ ],
+ "statistics/67": [
+  {title: "NIST/SEMATECH e-Handbook, Propagation of Error", url: "https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc55.htm", note: "The propagation entry quantifies how measurement error in an input propagates into an estimate, the same arithmetic as attenuation."},
+  {title: "NIST/SEMATECH e-Handbook, Measures of Scale", url: "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm", note: "The scale entry explains how noise inflates spread, which is the denominator that shrinks an estimated slope."},
+ ],
+ "statistics/68": [
+  {title: "Seeing Theory, chapter on Bayesian inference", url: "https://seeing-theory.brown.edu/bayesian-inference/index.html", note: "The interactive chapter updates a distribution before your eyes, which makes the role of the prior concrete rather than philosophical."},
+  {title: "OpenStax Introductory Statistics 2e, 3.3: Two Basic Rules of Probability", url: "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability", note: "Read the multiplication rule and its conditional form, which is the arithmetic of combining a prior with a likelihood."},
+ ],
+ "statistics/69": [
+  {title: "Cochrane Handbook for Systematic Reviews of Interventions", url: "https://training.cochrane.org/handbook/current", note: "The chapters on heterogeneity and subgroup analysis explain why a difference between groups needs its own test rather than two p values compared."},
+  {title: "PRISMA statement, official site", url: "https://www.prisma-statement.org/", note: "The checklist requires heterogeneity and any subgroup analysis to be reported, which is what makes the claim checkable by a reader."},
+ ],
+ "statistics/70": [
+  {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "Use the library to find the standard matching the design you are auditing, then work through its items as the structure of your review."},
+  {title: "ICMJE, Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work", url: "https://www.icmje.org/recommendations/", note: "The recommendations state what a report must contain for its claims to be assessable, which is the yardstick this capstone applies."},
+ ],
 };

@@ -68,6 +68,7 @@ const rooms = {
       ["04", "Measurement at the bench", "Redox, electrochemistry, titration, spectrophotometry, chromatography, measurement error and clinical calculations."],
       ["05", "The molecules life is built from", "Carbohydrates, amino acids, protein shape, enzyme kinetics, membranes, nucleotides, energy coupling and metabolism."],
       ["06", "Chemistry in the clinic", "Blood gases, electrolytes, drug absorption and metabolism, renal handling, poisons, antiseptics, antibiotics and quality control."],
+      ["07", "The quantitative laboratory", "Activity instead of concentration, saturable elimination, redistribution, apparent volume, oxidative damage, method validation, platforms, degradation, antidotes and auditing a report."],
     ], start: "/learn/chemistry/01",
   },
   statistics: {
@@ -81,6 +82,7 @@ const rooms = {
       ["04", "Reading the evidence that reaches you", "Multiple comparisons, replication, power planning, regression, risk measures, survival analysis and critical appraisal."],
       ["05", "Measurement and the laboratory", "Reliability, method agreement, control charts, reference intervals, distributions, transformation and time series."],
       ["06", "Thinking in evidence", "Counterfactuals, mediation and interaction, heterogeneity, Bayesian updating, simulation and common fallacies."],
+      ["07", "Evidence under pressure", "Likelihood instead of p values, regression to the mean, clustering, propensity scores, censoring, missing data, attenuation, priors, subgroups and a full review of one paper."],
     ], start: "/learn/statistics/01",
   },
 } as const;

@@ -15,10 +15,10 @@ import {allTopics, programs} from './programs';
  * catalogue as it stands and raised as remediation lands.
  */
 const CANONICAL_SUBJECTS = programs.map((program) => program.id);
-/* Measured across the catalogue on the day this was written: 1190 of 1230 lessons cite
-   something and the catalogue holds 3336 readings. Raise both; never lower them. */
-const TOTAL_READINGS_FLOOR = 3336;
-const LESSONS_WITH_READINGS_FLOOR = 1190;
+/* Measured across the catalogue on the day this was written: 1210 of 1250 lessons cite
+   something and the catalogue holds 3376 readings. Raise both; never lower them. */
+const TOTAL_READINGS_FLOOR = 3376;
+const LESSONS_WITH_READINGS_FLOOR = 1210;
 
 const emptyUriOrBadNote = programs.flatMap((program) =>
   allTopics(program).flatMap((topic) =>

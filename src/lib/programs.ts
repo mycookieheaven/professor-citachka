@@ -47,7 +47,7 @@ export const programs:Program[]=catalog.map(([id,title,description,first,second]
   question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,
   depth:lesson.depth,readings:lesson.readings,visual:lesson.visual,tips:lesson.tips
  }))}))};
-/* Chemistry and Statistics are authored as their own modules in six levels each, the
+/* Chemistry and Statistics are authored as their own modules in seven levels each, the
    same way Calculus and Cryptology are, so their lessons carry the full depth set and
    an authored tip set rather than being sliced out of the tuple tables above. */
  if(id==='chemistry')return {id,title,description,levels:chemistryLevels.map(level=>({title:level.title,topics:level.topics.map((lesson):Topic=>({

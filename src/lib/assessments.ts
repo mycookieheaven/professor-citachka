@@ -22,7 +22,8 @@ chemistry:[
  ['Energy, rate and equilibrium','Enthalpy, calorimetry, free energy, rate laws and equilibrium constants'],
  ['Redox, electrochemistry and analysis','Electron transfer, cells, titration, spectrophotometry and measurement error'],
  ['The molecules of life','Carbohydrates, amino acids, protein shape, enzymes, membranes, nucleotides and metabolism'],
- ['Chemistry in the clinic','Blood gases, electrolytes, drug handling, poisons, antiseptics and quality control']
+ ['Chemistry in the clinic','Blood gases, electrolytes, drug handling, poisons, antiseptics and quality control'],
+ ['The quantitative laboratory','Activity, saturable elimination, distribution, oxidative damage, validation, platforms, degradation, antidotes and auditing a result']
 ],
 statistics:[
  ['Centre, spread and shape','Variables, mean and median, standard deviation, skew and reading a plot'],
@@ -30,7 +31,8 @@ statistics:[
  ['Probability and inference','Probability, conditional probability, normal distributions, standard errors and intervals'],
  ['Tests, errors and effect size','p values, two kinds of error, power, effect size and comparing two groups'],
  ['Design decides the claim','Trials, blinding, cohorts, case control, bias and diagnostic accuracy'],
- ['Thinking in evidence','Causal questions, heterogeneity, Bayesian updating, simulation and auditing a paper']
+ ['Thinking in evidence','Causal questions, heterogeneity, Bayesian updating, simulation and auditing a paper'],
+ ['Evidence under pressure','Likelihood, regression to the mean, clustering, propensity scores, censoring, missing data, attenuation, priors and subgroups']
 ]
 };
 export function courseUnits(program:Program):CourseUnit[]{return program.levels.flatMap((level,levelIndex)=>{

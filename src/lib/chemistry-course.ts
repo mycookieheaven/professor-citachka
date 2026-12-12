@@ -6,6 +6,7 @@ import {chemistryLevel3} from './chemistry/level3';
 import {chemistryLevel4} from './chemistry/level4';
 import {chemistryLevel5} from './chemistry/level5';
 import {chemistryLevel6} from './chemistry/level6';
+import {chemistryLevel7} from './chemistry/level7';
 
 export type {ChemistryLesson};
 
@@ -23,6 +24,7 @@ export const chemistryLessons: ChemistryLesson[] = [
  ...chemistryLevel4,
  ...chemistryLevel5,
  ...chemistryLevel6,
+ ...chemistryLevel7,
 ];
 
 export const chemistryLevels = [
@@ -32,6 +34,7 @@ export const chemistryLevels = [
  {title: "Measurement at the bench", topics: chemistryLessons.slice(30, 40)},
  {title: "The molecules life is built from", topics: chemistryLessons.slice(40, 50)},
  {title: "Chemistry in the clinic", topics: chemistryLessons.slice(50, 60)},
+ {title: "The quantitative laboratory", topics: chemistryLessons.slice(60, 70)},
 ];
 
 /** Kept beside the type so a topic built here carries the same fields as a base lesson. */
