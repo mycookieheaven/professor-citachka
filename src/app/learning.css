@@ -112,3 +112,16 @@ progress::-webkit-progress-bar{background:#270b21;border-radius:100px;}progress:
    production minifier's reordering of media blocks cannot let the wide rule win. */
 @media(max-width:760px){.professor-tip.professor-tip{grid-template-columns:minmax(0,1fr);gap:9px;padding:15px 16px;}.professor-tip.professor-tip .professor-tip-kind{justify-self:start;}}
 .lesson-topbar .read-aloud-controls {display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-left:auto;}.read-aloud-controls button {min-height:46px;padding:8px 13px;border:1px solid #ffd6eb;border-radius:12px;background:#f3afd2;color:#46122f;font-size:16px;font-weight:900;cursor:pointer;}.read-aloud-controls button span{margin-right:5px;}.read-aloud-controls .audio-settings-toggle{background:#612044;color:#fff1fa;}.read-aloud-controls label{display:inline-flex;align-items:center;gap:7px;color:#fff1fa;font-size:15px;font-weight:800;}.read-aloud-controls select{min-height:42px;border:1px solid #ffd6eb;border-radius:10px;padding:5px 8px;background:#fff1fa;color:#46122f;font:inherit;}.read-aloud-controls p{width:100%;margin:2px 0 0;color:#ffd9eb;font-size:14px!important;line-height:1.4;}@media(max-width:760px){.lesson-topbar .read-aloud-controls{width:100%;justify-content:flex-start;margin:0;padding:0 0 12px;}.read-aloud-controls button{min-height:48px;}.read-aloud-controls label{width:100%;justify-content:space-between;}}
+
+/* Optional lesson video. Sparse by design: the panel only appears where a lesson has one,
+   and the frame keeps a 16:9 box so the page does not jump when the embed loads. */
+.lesson-video-panel .lesson-video { margin: 0 0 28px; }
+.lesson-video-panel .lesson-video:last-of-type { margin-bottom: 8px; }
+.lesson-video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid #d693b9; border-radius: 18px; background: #2a0f22; }
+.lesson-video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.lesson-video figcaption { display: grid; gap: 6px; padding-top: 13px; }
+.lesson-video figcaption strong { font-size: 20px; line-height: 1.3; }
+.lesson-video figcaption span { color: #ffd0e8; font-size: 14px; font-weight: 900; letter-spacing: .09em; text-transform: uppercase; }
+.lesson-video figcaption p { margin: 0; color: #ffe0f0; }
+.lesson-video figcaption a { min-height: 44px; display: inline-flex; align-items: center; color: #ffcee6; font-size: 17px; text-decoration: underline; }
+@media (max-width: 760px) { .lesson-video-frame { border-radius: 13px; } .lesson-video figcaption strong { font-size: 18px; } }

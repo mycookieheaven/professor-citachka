@@ -7,6 +7,7 @@ import {allTopics,getProgram,requestedUnits,topicHref,type Program} from '@/lib/
 import {resumeTopic,subjectStats,type Progress} from '@/lib/progress';
 import {recordPosition,recordStudy,retryStudySave,useStudy} from '@/lib/study-store';
 import {PronunciationControls} from './PronunciationControls';
+import {lessonVideos} from '@/lib/course-videos';
 import {UnitPath} from './UnitPath';
 import {legacyPaths,legacyTitle} from '@/lib/legacy';
 import {assessmentHref,courseAssessments,courseUnits,lessonDestination} from '@/lib/assessments';
@@ -105,6 +106,8 @@ function LessonSession({program,topicId}:{program:Program;topicId:string}){
  const lectureMode=program.id==='neuroscience';
  const depth=topic.depth??lessonDepth[`${program.id}/${topicId}`];
  const level=program.levels.find(l=>l.topics.some(t=>t.id===topicId))!;
+ /* Sparse by design: only lessons whose subject is a procedure or a mechanism get one. */
+ const videos=lessonVideos[`${program.id}/${topicId}`]??[];
  const sequence=level.supplemental?level.topics:program.levels.filter(l=>!l.supplemental).flatMap(l=>l.topics);
  const sequenceIndex=sequence.findIndex(t=>t.id===topicId);
  const destination=lessonDestination(program,topicId);const nextUrl=destination.url;
@@ -133,6 +136,7 @@ function LessonSession({program,topicId}:{program:Program;topicId:string}){
     {depth&&<><section className="learning-panel"><h2>A second worked example</h2><p>{depth.secondExample}</p></section><section className="learning-panel"><h2>How to apply it</h2><p>{depth.application}</p></section></>}
     <section className="learning-panel lesson-depth"><h2>Common mistake</h2><p>{depth?.mistake??topic.correction}</p></section>
     {depth&&<section className="learning-panel"><h2>What to retain</h2><p>{depth.summary}</p></section>}
+    {!!videos.length&&<section className="learning-panel lesson-video-panel"><h2>Watch, if watching helps</h2><p>Optional, and not required to finish the lesson. Every embed loads from youtube-nocookie, so nothing is set on your device until you press play.</p>{videos.map(video=><figure key={video.id} className="lesson-video"><div className="lesson-video-frame"><iframe src={`https://www.youtube-nocookie.com/embed/${video.id}`} title={`${video.title}, ${video.channel}`} loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen/></div><figcaption><strong>{video.title}</strong><span>{video.channel}</span><p>{video.note}</p><a href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noreferrer">Open on YouTube, if the embed is blocked</a></figcaption></figure>)}</section>}
     {!!topic.readings?.length&&<section className="learning-panel"><h2>Readings and evidence</h2><p>Use these sources to inspect the reasoning. The worked scenarios and practice tasks are original teaching examples, not quotations from the sources.</p><ul>{topic.readings.map(reading=><li key={reading.url+reading.title}><a href={reading.url} target="_blank" rel="noreferrer">{reading.title}</a><p>{reading.note}</p></li>)}</ul></section>}
     {topic.practice&&<section className="learning-panel"><h2>Optional physical micropractice</h2><p>{topic.practice}</p><label className="check-row"><input type="checkbox" checked={practiced} onChange={e=>setPracticed(e.target.checked)} disabled={!!finished}/> I tried the physical practice at a comfortable pace.</label></section>}
     <section className="learning-panel"><h2>{lectureMode?'Lecture notes':'Optional retrieval practice'}</h2>{!lectureMode&&<><fieldset disabled={!!finished}><legend>{topic.question}</legend>{choices.map(choice=><label key={choice} className={`answer-choice ${selected===choice?'selected':''}`}><input type="radio" name={`answer-${topicId}`} checked={selected===choice} onChange={()=>{setSelected(choice);recordPosition(program.id,topicId);}}/>{choice}</label>)}</fieldset>
