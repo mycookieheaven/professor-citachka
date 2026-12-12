@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Nunito_Sans, Rubik_Bubbles, Literata } from "next/font/google";
 import "./globals.css";
 import "./cat.css";
@@ -8,6 +8,7 @@ import "./motion.css";
 import "./lively.css";
 import "./unit-path.css";
 import "./landing.css";
+import "./mobile.css";
 import {CookieBootScreen} from "@/components/CookieBootScreen";
 import {StudyCelebration} from "@/components/StudyCelebration";
 import { PinkGlitterCursor } from "@/components/PinkGlitterCursor";
@@ -55,6 +56,16 @@ const site = Literata({
   subsets: ["latin", "cyrillic"],
   style: ["normal"],
 });
+
+/* The viewport export is what lets the notch area be used deliberately: without
+   viewport-fit=cover, the safe-area insets are all zero and a fixed header would
+   sit under the clock on a modern phone. mobile.css then spends those insets. */
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#3b102d",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://cookieheaven.art"),

@@ -7,6 +7,7 @@ import {statisticsLevel4} from './statistics/level4';
 import {statisticsLevel5} from './statistics/level5';
 import {statisticsLevel6} from './statistics/level6';
 import {statisticsLevel7} from './statistics/level7';
+import {statisticsLevel8} from './statistics/level8';
 
 export type {StatisticsLesson};
 
@@ -25,6 +26,7 @@ export const statisticsLessons: StatisticsLesson[] = [
  ...statisticsLevel5,
  ...statisticsLevel6,
  ...statisticsLevel7,
+ ...statisticsLevel8,
 ];
 
 export const statisticsLevels = [
@@ -35,6 +37,7 @@ export const statisticsLevels = [
  {title: "Measurement and the laboratory", topics: statisticsLessons.slice(40, 50)},
  {title: "Thinking in evidence", topics: statisticsLessons.slice(50, 60)},
  {title: "Evidence under pressure", topics: statisticsLessons.slice(60, 70)},
+ {title: "Models and machines", topics: statisticsLessons.slice(70, 80)},
 ];
 
 /** Kept beside the type so a topic built here carries the same fields as a base lesson. */

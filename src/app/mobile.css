@@ -1,0 +1,295 @@
+/* Mobile refinement layer.
+ * Loaded after every other sheet, and every layout rule here sits inside a narrow
+ * viewport query, so the desktop composition is unchanged. The desktop sheets above
+ * already collapse the big grids; this file fixes the things a phone exposes that a
+ * desktop browser never does: the notch and home indicator, dynamic browser chrome,
+ * the iOS focus zoom, long unbreakable words, and tap targets that stay reachable
+ * with a thumb.
+ */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Total page height must follow the visible viewport, not the URL bar's maximum. */
+@supports (min-height: 100dvh) {
+  .site-shell,
+  .lesson-page,
+  .subject-room-page,
+  .veterinary-lesson-page {
+    min-height: 100dvh;
+  }
+}
+
+@media (max-width: 900px) {
+  /* Decorative orbits and star fields extend past the edge by design. On a phone
+     that turns into a sideways scroll of the entire page, so clip it here rather
+     than in the layout, which would change desktop behaviour. */
+  body {
+    overflow-x: hidden;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  pre,
+  code,
+  kbd,
+  samp {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  /* A single long compound or a citation URL should wrap, not push the column wide. */
+  h1,
+  h2,
+  h3,
+  .lesson-copy h2,
+  .learning-article h1,
+  .source-links a,
+  .block-content p,
+  .learning-panel p {
+    overflow-wrap: break-word;
+  }
+
+  /* Anchored headings must clear the fixed header. */
+  html {
+    scroll-padding-top: 96px;
+  }
+}
+
+/* iPad portrait and small tablets: the fixed 270px sidebar leaves too little room
+   for a lesson column, so the sidebar gives way to the same header phones use. */
+@media (min-width: 761px) and (max-width: 900px) {
+  .sidebar {
+    display: none;
+  }
+
+  .dashboard {
+    margin-left: 0;
+    padding: 118px clamp(24px, 4vw, 48px) 32px;
+  }
+
+  .mobile-header {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 20;
+    min-height: 78px;
+    padding: 0 clamp(20px, 4vw, 40px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    background: rgba(20, 12, 24, 0.72);
+    backdrop-filter: blur(18px);
+  }
+
+  .menu-button {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    display: grid;
+    place-content: center;
+    gap: 6px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ink);
+  }
+
+  .menu-button span {
+    width: 20px;
+    height: 1px;
+    display: block;
+    background: currentColor;
+  }
+
+  .mobile-nav {
+    position: fixed;
+    inset: 78px 0 auto;
+    z-index: 19;
+    padding: 12px clamp(20px, 4vw, 40px) 24px;
+    display: grid;
+    background: rgba(20, 12, 24, 0.82);
+    border-bottom: 1px solid var(--line);
+    max-height: calc(100dvh - 78px);
+    overflow-y: auto;
+  }
+
+  .mobile-nav a {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+  }
+}
+
+@media (max-width: 760px) {
+  /* Keep the notch, the rounded corners and the home indicator out of the content. */
+  .mobile-header {
+    padding-top: max(13px, env(safe-area-inset-top));
+    padding-left: max(18px, env(safe-area-inset-left));
+    padding-right: max(18px, env(safe-area-inset-right));
+  }
+
+  .mobile-nav {
+    padding-left: max(18px, env(safe-area-inset-left));
+    padding-right: max(18px, env(safe-area-inset-right));
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+    max-height: calc(100dvh - 78px);
+    overflow-y: auto;
+  }
+
+  .dashboard {
+    padding-left: max(18px, env(safe-area-inset-left));
+    padding-right: max(18px, env(safe-area-inset-right));
+    padding-bottom: max(30px, env(safe-area-inset-bottom));
+  }
+
+  .learning-page,
+  .subject-room-content,
+  .veterinary-lesson-page {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+    padding-bottom: max(48px, env(safe-area-inset-bottom));
+  }
+
+  /* Text controls below 16px make iOS zoom the whole page on focus, which then
+     leaves the reader scrolled sideways inside a form. */
+  select,
+  textarea,
+  input,
+  .read-aloud-controls select,
+  .read-aloud-controls button {
+    font-size: max(17px, 16px);
+  }
+
+  /* Reading rhythm: keep the sections close enough that a thumb can scroll between
+     them without losing the thread, and keep every actionable row at 44px. */
+  .lesson-block {
+    margin-top: 62px;
+  }
+
+  .learning-panel {
+    margin: 18px 0;
+  }
+
+  .source-links a,
+  .learning-panel p a,
+  .review-banner a,
+  .transfer-prompt a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-block: 4px;
+  }
+
+  .source-links {
+    display: grid;
+    gap: 10px;
+  }
+
+  .finish-actions,
+  .practice-choices,
+  .pronunciation-controls,
+  .unit-end {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .finish-actions > *,
+  .practice-choices > * {
+    width: 100%;
+  }
+
+  .lesson-article {
+    width: 100%;
+    padding-bottom: 48px;
+  }
+
+  .objective {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .lesson-block {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .block-number {
+    padding-top: 0;
+  }
+
+  /* A wide table inside a lesson scrolls on its own instead of widening the page. */
+  .learning-panel table,
+  .block-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .all-departments nav a,
+  .mobile-nav a,
+  .primary-nav a {
+    min-height: 48px;
+  }
+}
+
+@media (max-width: 430px) {
+  body {
+    font-size: 18px;
+  }
+
+  .dashboard-heading h1 {
+    font-size: clamp(34px, 11vw, 46px);
+  }
+
+  .learning-article h1,
+  .lesson-hero h1 {
+    font-size: clamp(30px, 9vw, 40px);
+    line-height: 1.14;
+  }
+
+  .block-content h2,
+  .learning-panel h2 {
+    font-size: clamp(24px, 7vw, 30px);
+  }
+
+  .learning-panel {
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+
+  .lesson-deck {
+    font-size: 19px;
+  }
+
+  .next-lesson {
+    padding: 22px 18px;
+  }
+
+  .world-love-quote {
+    font-size: clamp(30px, 10vw, 42px);
+  }
+
+  .lesson-meta span + span::before {
+    display: none;
+  }
+}
+
+/* Touch devices: hover states that lift a card or a button are noise, and they can
+   leave a card stuck in its lifted state after a tap. */
+@media (hover: none) {
+  .primary-action:hover,
+  .subject-row:hover,
+  .subject-study-card:hover,
+  .answer-choice:hover {
+    transform: none;
+  }
+}

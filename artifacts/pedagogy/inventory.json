@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-12T01:01:53.699Z",
+  "generatedAt": "2026-12-12T01:32:09.829Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
     "departments": 15,
     "requestedCoreUnits": 1500,
-    "publishedCoreUnits": 244,
-    "remainingRequestedCoreUnits": 1256,
+    "publishedCoreUnits": 248,
+    "remainingRequestedCoreUnits": 1252,
     "historicalRequestedLevels": 800,
-    "publishedMainLevels": 122,
+    "publishedMainLevels": 124,
     "freshApplicationAssessments": 231,
-    "lessonsWithCitedReadings": 1210,
+    "lessonsWithCitedReadings": 1230,
     "textStudySequences": 1070,
     "supplementalSequences": 3,
-    "publishedModernLessons": 1250,
-    "modernUnits": 250,
-    "unitQuizzes": 250,
-    "cumulativeLevelTests": 125,
+    "publishedModernLessons": 1270,
+    "modernUnits": 254,
+    "unitQuizzes": 254,
+    "cumulativeLevelTests": 127,
     "extendedLegacyLessons": 66,
     "literatureOpeningGuides": 4,
-    "deeplyExpandedThisRevision": 1250,
+    "deeplyExpandedThisRevision": 1270,
     "modernLessonsNotDeeplyExpandedThisRevision": 0,
-    "newlyAuthoredDepthWords": 993844
+    "newlyAuthoredDepthWords": 1002045
   },
   "subjects": [
     {
@@ -15691,12 +15691,12 @@
       "id": "chemistry",
       "title": "Chemistry",
       "requestedUnits": 100,
-      "publishedCoreUnits": 14,
-      "remainingRequestedUnits": 86,
+      "publishedCoreUnits": 16,
+      "remainingRequestedUnits": 84,
       "historicalRequestedLevels": 50,
-      "publishedMainLevels": 7,
+      "publishedMainLevels": 8,
       "supplementalSequences": 0,
-      "lessonCount": 70,
+      "lessonCount": 80,
       "units": [
         {
           "id": "unit-1-1",
@@ -15864,6 +15864,30 @@
             "68",
             "69",
             "70"
+          ]
+        },
+        {
+          "id": "unit-8-1",
+          "title": "The instruments explained",
+          "level": 8,
+          "lessonIds": [
+            "71",
+            "72",
+            "73",
+            "74",
+            "75"
+          ]
+        },
+        {
+          "id": "unit-8-2",
+          "title": "Chemical potential, buffers, inhibition, absorbance, electrodes, partitioning, freezing point, nuclear chemistry, surfactants and measurement design",
+          "level": 8,
+          "lessonIds": [
+            "76",
+            "77",
+            "78",
+            "79",
+            "80"
           ]
         }
       ],
@@ -16033,6 +16057,30 @@
           "kind": "level",
           "questions": 10,
           "route": "/assess/chemistry/level-7",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-8-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-8-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-8-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/chemistry/unit-8-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-8",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/chemistry/level-8",
           "freshApplicationBank": false,
           "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
         }
@@ -16597,6 +16645,86 @@
           "addedWords": 424,
           "readings": 2,
           "textStudySequence": false
+        },
+        {
+          "id": "71",
+          "title": "Why water moves: chemical potential rather than concentration gradients",
+          "route": "/learn/chemistry/71",
+          "addedWords": 404,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "72",
+          "title": "Designing a buffer: choosing the acid for the job",
+          "route": "/learn/chemistry/72",
+          "addedWords": 462,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "73",
+          "title": "Enzyme inhibition: why an inhibitor changes a curve, not just a number",
+          "route": "/learn/chemistry/73",
+          "addedWords": 476,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "74",
+          "title": "Light and absorbance: what a spectrophotometer actually measures",
+          "route": "/learn/chemistry/74",
+          "addedWords": 412,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "75",
+          "title": "Electrodes: how a blood gas analyser senses a gas or an ion",
+          "route": "/learn/chemistry/75",
+          "addedWords": 448,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "76",
+          "title": "Partitioning: the principle behind chromatography and anaesthesia",
+          "route": "/learn/chemistry/76",
+          "addedWords": 422,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "77",
+          "title": "Freezing point depression: how an osmometer counts particles",
+          "route": "/learn/chemistry/77",
+          "addedWords": 423,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "78",
+          "title": "Nuclear chemistry in medicine: decay, half life and why the isotope matters",
+          "route": "/learn/chemistry/78",
+          "addedWords": 442,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "79",
+          "title": "Surfactants and emulsions: why a disinfectant needs a formulation",
+          "route": "/learn/chemistry/79",
+          "addedWords": 406,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "80",
+          "title": "Capstone: designing a measurement that can answer a clinical question",
+          "route": "/learn/chemistry/80",
+          "addedWords": 430,
+          "readings": 2,
+          "textStudySequence": false
         }
       ],
       "notDeeplyExpandedThisRevision": [],
@@ -16670,7 +16798,17 @@
         "/learn/chemistry/67",
         "/learn/chemistry/68",
         "/learn/chemistry/69",
-        "/learn/chemistry/70"
+        "/learn/chemistry/70",
+        "/learn/chemistry/71",
+        "/learn/chemistry/72",
+        "/learn/chemistry/73",
+        "/learn/chemistry/74",
+        "/learn/chemistry/75",
+        "/learn/chemistry/76",
+        "/learn/chemistry/77",
+        "/learn/chemistry/78",
+        "/learn/chemistry/79",
+        "/learn/chemistry/80"
       ],
       "extendedRoutes": []
     },
@@ -16678,12 +16816,12 @@
       "id": "statistics",
       "title": "Statistics",
       "requestedUnits": 100,
-      "publishedCoreUnits": 14,
-      "remainingRequestedUnits": 86,
+      "publishedCoreUnits": 16,
+      "remainingRequestedUnits": 84,
       "historicalRequestedLevels": 50,
-      "publishedMainLevels": 7,
+      "publishedMainLevels": 8,
       "supplementalSequences": 0,
-      "lessonCount": 70,
+      "lessonCount": 80,
       "units": [
         {
           "id": "unit-1-1",
@@ -16851,6 +16989,30 @@
             "68",
             "69",
             "70"
+          ]
+        },
+        {
+          "id": "unit-8-1",
+          "title": "Models and machines",
+          "level": 8,
+          "lessonIds": [
+            "71",
+            "72",
+            "73",
+            "74",
+            "75"
+          ]
+        },
+        {
+          "id": "unit-8-2",
+          "title": "Coefficients, odds and risk, overfitting, diagnostic accuracy, time series, control charts, distribution checks, absolute effects and analysis plans",
+          "level": 8,
+          "lessonIds": [
+            "76",
+            "77",
+            "78",
+            "79",
+            "80"
           ]
         }
       ],
@@ -17020,6 +17182,30 @@
           "kind": "level",
           "questions": 10,
           "route": "/assess/statistics/level-7",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-8-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-8-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-8-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/statistics/unit-8-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-8",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/statistics/level-8",
           "freshApplicationBank": false,
           "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
         }
@@ -17584,6 +17770,86 @@
           "addedWords": 412,
           "readings": 2,
           "textStudySequence": false
+        },
+        {
+          "id": "71",
+          "title": "A regression coefficient is a comparison, not a force",
+          "route": "/learn/statistics/71",
+          "addedWords": 411,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "72",
+          "title": "Odds ratios and risk ratios: a ratio is not a risk",
+          "route": "/learn/statistics/72",
+          "addedWords": 408,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "73",
+          "title": "Overfitting: why a model that fits your data can fail on the next patient",
+          "route": "/learn/statistics/73",
+          "addedWords": 364,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "74",
+          "title": "Reading a diagnostic accuracy study: sensitivity, specificity and the population behind them",
+          "route": "/learn/statistics/74",
+          "addedWords": 370,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "75",
+          "title": "Time series: why a trend changes what a single number means",
+          "route": "/learn/statistics/75",
+          "addedWords": 356,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "76",
+          "title": "Control charts: the rules that beat the point",
+          "route": "/learn/statistics/76",
+          "addedWords": 392,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "77",
+          "title": "Distribution checks: what a normality test does and does not decide",
+          "route": "/learn/statistics/77",
+          "addedWords": 369,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "78",
+          "title": "Absolute and relative effects: the number that changes the decision",
+          "route": "/learn/statistics/78",
+          "addedWords": 427,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "79",
+          "title": "Multiplicity across a project: the error that accumulates between papers",
+          "route": "/learn/statistics/79",
+          "addedWords": 402,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "80",
+          "title": "Capstone: write the analysis plan before you have data",
+          "route": "/learn/statistics/80",
+          "addedWords": 377,
+          "readings": 2,
+          "textStudySequence": false
         }
       ],
       "notDeeplyExpandedThisRevision": [],
@@ -17657,7 +17923,17 @@
         "/learn/statistics/67",
         "/learn/statistics/68",
         "/learn/statistics/69",
-        "/learn/statistics/70"
+        "/learn/statistics/70",
+        "/learn/statistics/71",
+        "/learn/statistics/72",
+        "/learn/statistics/73",
+        "/learn/statistics/74",
+        "/learn/statistics/75",
+        "/learn/statistics/76",
+        "/learn/statistics/77",
+        "/learn/statistics/78",
+        "/learn/statistics/79",
+        "/learn/statistics/80"
       ],
       "extendedRoutes": []
     }
@@ -17679,7 +17955,7 @@
   ],
   "media": {
     "scope": "All published modern lessons, extended lessons and book guides; excludes decorative brand/art. Legacy repeated scene art is retained but not counted as newly authored topic-specific instruction.",
-    "totalLearningEntries": 1320,
+    "totalLearningEntries": 1340,
     "originalTopicIllustrationsAdded": 4,
     "controllableAnimatedDiagramsAdded": 4,
     "lessonsWithMetadataVerifiedVideo": 9,
@@ -18862,6 +19138,16 @@
       "/learn/chemistry/68",
       "/learn/chemistry/69",
       "/learn/chemistry/70",
+      "/learn/chemistry/71",
+      "/learn/chemistry/72",
+      "/learn/chemistry/73",
+      "/learn/chemistry/74",
+      "/learn/chemistry/75",
+      "/learn/chemistry/76",
+      "/learn/chemistry/77",
+      "/learn/chemistry/78",
+      "/learn/chemistry/79",
+      "/learn/chemistry/80",
       "/learn/statistics/01",
       "/learn/statistics/02",
       "/learn/statistics/03",
@@ -18932,6 +19218,16 @@
       "/learn/statistics/68",
       "/learn/statistics/69",
       "/learn/statistics/70",
+      "/learn/statistics/71",
+      "/learn/statistics/72",
+      "/learn/statistics/73",
+      "/learn/statistics/74",
+      "/learn/statistics/75",
+      "/learn/statistics/76",
+      "/learn/statistics/77",
+      "/learn/statistics/78",
+      "/learn/statistics/79",
+      "/learn/statistics/80",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -20180,6 +20476,16 @@
       "/learn/chemistry/68",
       "/learn/chemistry/69",
       "/learn/chemistry/70",
+      "/learn/chemistry/71",
+      "/learn/chemistry/72",
+      "/learn/chemistry/73",
+      "/learn/chemistry/74",
+      "/learn/chemistry/75",
+      "/learn/chemistry/76",
+      "/learn/chemistry/77",
+      "/learn/chemistry/78",
+      "/learn/chemistry/79",
+      "/learn/chemistry/80",
       "/learn/statistics/01",
       "/learn/statistics/02",
       "/learn/statistics/03",
@@ -20250,6 +20556,16 @@
       "/learn/statistics/68",
       "/learn/statistics/69",
       "/learn/statistics/70",
+      "/learn/statistics/71",
+      "/learn/statistics/72",
+      "/learn/statistics/73",
+      "/learn/statistics/74",
+      "/learn/statistics/75",
+      "/learn/statistics/76",
+      "/learn/statistics/77",
+      "/learn/statistics/78",
+      "/learn/statistics/79",
+      "/learn/statistics/80",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -32119,6 +32435,106 @@
         "playbackVerified": false
       },
       {
+        "key": "chemistry/71",
+        "route": "/learn/chemistry/71",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/72",
+        "route": "/learn/chemistry/72",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/73",
+        "route": "/learn/chemistry/73",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/74",
+        "route": "/learn/chemistry/74",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/75",
+        "route": "/learn/chemistry/75",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/76",
+        "route": "/learn/chemistry/76",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/77",
+        "route": "/learn/chemistry/77",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/78",
+        "route": "/learn/chemistry/78",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/79",
+        "route": "/learn/chemistry/79",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "chemistry/80",
+        "route": "/learn/chemistry/80",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
         "key": "statistics/01",
         "route": "/learn/statistics/01",
         "newTopicIllustration": false,
@@ -32811,6 +33227,106 @@
       {
         "key": "statistics/70",
         "route": "/learn/statistics/70",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/71",
+        "route": "/learn/statistics/71",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/72",
+        "route": "/learn/statistics/72",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/73",
+        "route": "/learn/statistics/73",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/74",
+        "route": "/learn/statistics/74",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/75",
+        "route": "/learn/statistics/75",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/76",
+        "route": "/learn/statistics/76",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/77",
+        "route": "/learn/statistics/77",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/78",
+        "route": "/learn/statistics/78",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/79",
+        "route": "/learn/statistics/79",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "statistics/80",
+        "route": "/learn/statistics/80",
         "newTopicIllustration": false,
         "newControllableAnimation": false,
         "videoId": null,

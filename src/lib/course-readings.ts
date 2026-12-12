@@ -572,4 +572,84 @@ export const courseReadings: Record<string, CitedReading[]> = {
   {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "Use the library to find the standard matching the design you are auditing, then work through its items as the structure of your review."},
   {title: "ICMJE, Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work", url: "https://www.icmje.org/recommendations/", note: "The recommendations state what a report must contain for its claims to be assessable, which is the yardstick this capstone applies."},
  ],
+ "chemistry/71": [
+  {title: "OpenStax Chemistry 2e, 10.1: Intermolecular Forces", url: "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces", note: "Read the forces section for what holds water to water and to solute, which is the microscopic content of a chemical potential difference."},
+  {title: "OpenStax Chemistry 2e, 11.4: Colligative Properties", url: "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties", note: "The colligative section derives the effect of particle number rather than identity, which is why water movement tracks particle count."},
+ ],
+ "chemistry/72": [
+  {title: "OpenStax Chemistry 2e, 14.6: Buffers", url: "https://openstax.org/books/chemistry-2e/pages/14-6-buffers", note: "Read the buffer section and the worked pH calculations, then note what happens when the working pH sits far from the acid's own constant."},
+  {title: "OpenStax Chemistry 2e, 14.3: Relative Strengths of Acids and Bases", url: "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases", note: "The strength table is the data you use to choose an acid for a target pH, and the half dissociation point is the capacity optimum."},
+ ],
+ "chemistry/73": [
+  {title: "OpenStax Chemistry 2e, 12.7: Catalysis", url: "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis", note: "Read the enzyme catalysis section for the active site and the specificity that a competing molecule can exploit."},
+  {title: "OpenStax Chemistry 2e, 12.6: Reaction Mechanisms", url: "https://openstax.org/books/chemistry-2e/pages/12-6-reaction-mechanisms", note: "The mechanisms section shows a reaction as ordered steps, which is the picture in which competition for one step makes sense."},
+ ],
+ "chemistry/74": [
+  {title: "OpenStax Chemistry 2e, 6.3: Development of Quantum Theory", url: "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory", note: "Read the section on photons and quantised energy levels, which explains why a molecule absorbs only particular wavelengths."},
+  {title: "NIST/SEMATECH e-Handbook, What are Calibration Designs", url: "https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc33.htm", note: "The calibration entry shows how standards are placed across a range, which is what defines the linear window of an absorbance method."},
+ ],
+ "chemistry/75": [
+  {title: "OpenStax Chemistry 2e, 17.2: Galvanic Cells", url: "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells", note: "Read the cell conventions for how a potential is generated and measured, which is the origin of an electrode signal."},
+  {title: "NIST/SEMATECH e-Handbook, What are Calibration Designs", url: "https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc33.htm", note: "The calibration entry explains why an instrument is calibrated against standards and why sample matrices need matching."},
+ ],
+ "chemistry/76": [
+  {title: "OpenStax Chemistry 2e, 11.1: The Dissolution Process", url: "https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process", note: "Read the dissolution section for how a solute distributes between phases, the equilibrium that a partition coefficient describes."},
+  {title: "OpenStax Chemistry 2e, 11.3: Solubility", url: "https://openstax.org/books/chemistry-2e/pages/11-3-solubility", note: "The solubility section gives the like dissolves like rule in chemical terms, which is retention behaviour stated as equilibrium."},
+ ],
+ "chemistry/77": [
+  {title: "OpenStax Chemistry 2e, 11.4: Colligative Properties", url: "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties", note: "Read the freezing point depression section and the worked calculation, which is the arithmetic an osmometer performs internally."},
+  {title: "OpenStax Chemistry 2e, 10.3: Phase Transitions", url: "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions", note: "The phase transition section explains why a solute prevents crystal growth and how much cooling the effect requires."},
+ ],
+ "chemistry/78": [
+  {title: "OpenStax Chemistry 2e, 21.1: Nuclear Structure and Stability", url: "https://openstax.org/books/chemistry-2e/pages/21-1-nuclear-structure-and-stability", note: "Read the section on nuclear stability and binding energy for why some nuclei decay and others do not."},
+  {title: "OpenStax Chemistry 2e, 21.3: Radioactive Decay", url: "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay", note: "The decay section works through half life calculations and the different decay modes, which decide imaging versus therapy."},
+ ],
+ "chemistry/79": [
+  {title: "OpenStax Chemistry 2e, 11.5: Colloids", url: "https://openstax.org/books/chemistry-2e/pages/11-5-colloids", note: "Read the colloid section on dispersions and their stability, which is the physical chemistry of an emulsion and of a suspension."},
+  {title: "OpenStax Chemistry 2e, 10.1: Intermolecular Forces", url: "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces", note: "The forces section explains why a surfactant accumulates at an interface, which is the mechanism behind wetting and micelles."},
+ ],
+ "chemistry/80": [
+  {title: "NIST/SEMATECH e-Handbook, What are the Issues for Characterization", url: "https://www.itl.nist.gov/div898/handbook/mpc/section1/mpc11.htm", note: "Read the characterization entry as a checklist: what the process must answer before its numbers can support a decision."},
+  {title: "OpenStax Chemistry 2e, 4.5: Quantitative Chemical Analysis", url: "https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis", note: "The analysis section shows a complete measurement chain, which is the object you are designing in this lesson."},
+ ],
+ "statistics/71": [
+  {title: "OpenStax Introductory Statistics 2e, 12.3: The Regression Equation", url: "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation", note: "Read the regression section for how a fitted line and its coefficients are produced and what the slope describes."},
+  {title: "Seeing Theory, chapter on regression analysis", url: "https://seeing-theory.brown.edu/regression-analysis/index.html", note: "The interactive chapter lets you move points and watch the fitted line, which makes a coefficient feel like a comparison rather than a constant."},
+ ],
+ "statistics/72": [
+  {title: "Cochrane Handbook, chapter 6: effect measures", url: "https://training.cochrane.org/handbook/current/chapter-06", note: "Read the chapter on effect measures for how odds ratios, risk ratios and risk differences are computed and when each is appropriate."},
+  {title: "OpenStax Introductory Statistics 2e, 8.3: A Population Proportion", url: "https://openstax.org/books/introductory-statistics-2e/pages/8-3-a-population-proportion", note: "The proportion section gives the arithmetic of a rate with a denominator, which is what a risk is before it becomes a ratio."},
+ ],
+ "statistics/73": [
+  {title: "Ioannidis, Why Most Published Research Findings Are False", url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124", note: "Read the sections on flexibility and on small studies, which describe the search process that produces optimistic performance."},
+  {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "The library includes the standards for prediction models, which specify what a validated model must report."},
+ ],
+ "statistics/74": [
+  {title: "STARD 2015, reporting guideline for diagnostic accuracy studies", url: "https://www.equator-network.org/reporting-guidelines/stard/", note: "Read the item list, especially those on participant selection and the reference standard, which is where spectrum bias enters a study."},
+  {title: "OpenStax Introductory Statistics 2e, 8.3: A Population Proportion", url: "https://openstax.org/books/introductory-statistics-2e/pages/8-3-a-population-proportion", note: "The proportion section supplies the arithmetic behind sensitivity, specificity and predictive values."},
+ ],
+ "statistics/75": [
+  {title: "NIST/SEMATECH e-Handbook, Definitions, Applications and Techniques", url: "https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc41.htm", note: "Read the time series entry for the definitions of trend, cycle and autocorrelation, which are what make sequential data different."},
+  {title: "NIST/SEMATECH e-Handbook, Moving Average and Smoothing Techniques", url: "https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc42.htm", note: "The smoothing entry shows what a moving average does to a series, including the lag it introduces."},
+ ],
+ "statistics/76": [
+  {title: "NIST/SEMATECH e-Handbook, What are Variables Control Charts", url: "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc32.htm", note: "Read the control chart entry for the limits, the centre line and the patterns that justify action."},
+  {title: "NIST/SEMATECH e-Handbook, What is a Control Chart", url: "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm", note: "The introduction explains the distinction between common cause and assignable cause variation, which is the whole logic of the chart."},
+ ],
+ "statistics/77": [
+  {title: "NIST/SEMATECH e-Handbook, Anderson-Darling Test", url: "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35e.htm", note: "Read the entry for what the test measures and how the statistic behaves as the sample grows."},
+  {title: "OpenStax Introductory Statistics 2e, 12.6: Outliers", url: "https://openstax.org/books/introductory-statistics-2e/pages/12-6-outliers", note: "The outlier section shows why shape and extreme values are better examined directly than inferred from a single test."},
+ ],
+ "statistics/78": [
+  {title: "Cochrane, Our evidence", url: "https://www.cochrane.org/evidence", note: "Use the evidence summaries to see how absolute effects and numbers needed to treat are presented for a decision."},
+  {title: "OpenStax Introductory Statistics 2e, 9.5: Full Hypothesis Test Examples", url: "https://openstax.org/books/introductory-statistics-2e/pages/9-5-additional-information-and-full-hypothesis-test-examples", note: "The worked examples show the same difference described in different ways, which is the bridge from a test to a decision."},
+ ],
+ "statistics/79": [
+  {title: "Ioannidis, Why Most Published Research Findings Are False", url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124", note: "Read the section on multiple testing and on the odds of a finding being true across a literature rather than within a paper."},
+  {title: "CONSORT statement, official site", url: "https://www.consort-statement.org/", note: "The checklist requires all outcomes and analyses to be reported, which is the design level answer to selective reporting."},
+ ],
+ "statistics/80": [
+  {title: "CONSORT statement, official site", url: "https://www.consort-statement.org/", note: "The checklist functions as a template for the decisions an analysis plan must fix before data collection."},
+  {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "Use the library to find the standard for your design, then write the plan so that every item can be answered later."},
+ ],
 };
