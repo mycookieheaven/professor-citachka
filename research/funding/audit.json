@@ -167,13 +167,13 @@
     },
     {
       "id": "chemistry",
-      "levels": 8,
-      "topics": 80
+      "levels": 9,
+      "topics": 90
     },
     {
       "id": "statistics",
-      "levels": 8,
-      "topics": 80
+      "levels": 9,
+      "topics": 90
     }
   ],
   "routes": [

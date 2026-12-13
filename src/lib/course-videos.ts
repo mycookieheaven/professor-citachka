@@ -137,4 +137,28 @@ export const lessonVideos: Record<string, LessonVideo[]> = {
       note: 'Wolfram Schultz describes the experiments in which dopamine neurons fired to the unexpected reward rather than to the reward itself. Hearing the original result from its author is a better use of an hour than any summary, including mine.',
     },
   ],
+  'chemistry/82': [
+    {
+      id: '7u2MkbsE_dw',
+      title: 'Steady state and the Michaelis and Menten equation',
+      channel: 'khanacademymedicine',
+      note: 'Watch the steady state assumption being set up, because that assumption is what turns a mechanism into an equation you can fit. The half saturation constant means nothing without it, and this is the clearest short derivation available.',
+    },
+  ],
+  'chemistry/84': [
+    {
+      id: 'NMeIyioVDUw',
+      title: 'Metabolic acidosis, with the anion gap worked through',
+      channel: 'MedCram - Medical Lectures Explained CLEARLY',
+      note: 'Watch the cases go from a bicarbonate to a gap to a cause list. The calculation is a localising test, and seeing it used on real patterns is what makes it stick better than the formula alone.',
+    },
+  ],
+  'statistics/81': [
+    {
+      id: 'KNPYUVmY3NM',
+      title: 'Causal inference before statistics',
+      channel: 'Richard McElreath',
+      note: 'McElreath wrote Statistical Rethinking, and his argument here is exactly this lesson: the causal question comes first and the statistics serves it. Watch for the distinction between what you can observe and what you are asking about.',
+    },
+  ],
 };

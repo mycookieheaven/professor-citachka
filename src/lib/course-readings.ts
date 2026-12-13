@@ -652,4 +652,84 @@ export const courseReadings: Record<string, CitedReading[]> = {
   {title: "CONSORT statement, official site", url: "https://www.consort-statement.org/", note: "The checklist functions as a template for the decisions an analysis plan must fix before data collection."},
   {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "Use the library to find the standard for your design, then write the plan so that every item can be answered later."},
  ],
+ "chemistry/81": [
+  {title: "OpenStax Anatomy and Physiology 2e, 2.5: Organic Compounds", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning", note: "Read the section on ATP and energy transfer for the phosphate bond this lesson puts numbers on, then compare the phrasing with the free energy treatment in chemistry."},
+  {title: "OpenStax Chemistry 2e, 16.4: Free Energy", url: "https://openstax.org/books/chemistry-2e/pages/16-4-free-energy", note: "The free energy section defines the quantity whose sign decides direction, which is the bookkeeping the coupling argument relies on."},
+ ],
+ "chemistry/82": [
+  {title: "OpenStax Chemistry 2e, 12.7: Catalysis", url: "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis", note: "Read the enzyme section for the active site and saturation argument, then note that the constants in this lesson come from fitting that model."},
+  {title: "OpenStax Chemistry 2e, 12.3: Rate Laws", url: "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws", note: "The rate law section shows how rate depends on concentration, which is the observation a saturation curve is built from."},
+ ],
+ "chemistry/83": [
+  {title: "OpenStax Chemistry 2e, 12.7: Catalysis", url: "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis", note: "The catalysis section describes competition for a site, which is the mechanism an inhibition constant quantifies."},
+  {title: "OpenStax Chemistry 2e, 12.6: Reaction Mechanisms", url: "https://openstax.org/books/chemistry-2e/pages/12-6-reaction-mechanisms", note: "Read the mechanisms section to see a reaction as ordered steps, the picture in which one step can be blocked selectively."},
+ ],
+ "chemistry/84": [
+  {title: "OpenStax Anatomy and Physiology 2e, 26.4: Acid-Base Balance", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance", note: "Read the section on metabolic acidosis and compensation, which is the clinical setting the gap is used in."},
+  {title: "OpenStax Chemistry 2e, 11.2: Electrolytes", url: "https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes", note: "The electrolyte section explains what dissolved ions contribute to a panel, which is what the measured anions are counting."},
+ ],
+ "chemistry/85": [
+  {title: "OpenStax Chemistry 2e, 11.4: Colligative Properties", url: "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties", note: "Read the colligative section for why particle number rather than mass sets osmolality, the basis of the calculation in this lesson."},
+  {title: "OpenStax Anatomy and Physiology 2e, 26.3: Electrolyte Balance", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance", note: "The electrolyte balance section shows which particles a routine panel measures and which it leaves out, which is what creates the gap."},
+ ],
+ "chemistry/86": [
+  {title: "OpenStax Chemistry 2e, 17.2: Galvanic Cells", url: "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells", note: "Read the cell conventions for how a potential difference between couples is measured and reported."},
+  {title: "OpenStax Chemistry 2e, 17.4: Potential, Free Energy, and Equilibrium", url: "https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium", note: "The section connects potential difference to free energy, which is why a ladder of potentials is also a ladder of available energy."},
+ ],
+ "chemistry/87": [
+  {title: "OpenStax Chemistry 2e, 15.1: Precipitation and Dissolution", url: "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution", note: "Read the solubility product definition and the worked problems, then apply the same product argument to a urinary salt."},
+  {title: "OpenStax Chemistry 2e, 11.3: Solubility", url: "https://openstax.org/books/chemistry-2e/pages/11-3-solubility", note: "The solubility section supplies the qualitative rule that pH and chelation shift, both of which matter in stone formation."},
+ ],
+ "chemistry/88": [
+  {title: "OpenStax Chemistry 2e, 12.5: Collision Theory", url: "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory", note: "Read the section on temperature and the activation energy, which is the reason a rate rises steeply over a modest range."},
+  {title: "OpenStax Chemistry 2e, 12.4: Integrated Rate Laws", url: "https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws", note: "The integrated laws show how concentration falls over time, which is what a shelf life actually is."},
+ ],
+ "chemistry/89": [
+  {title: "NIST/SEMATECH e-Handbook, Propagation of Error", url: "https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc55.htm", note: "Read the propagation entry for how independent contributions combine, which is the arithmetic behind an uncertainty budget."},
+  {title: "NIST/SEMATECH e-Handbook, How are Bias and Variability Controlled", url: "https://www.itl.nist.gov/div898/handbook/mpc/section2/mpc22.htm", note: "The entry separates bias from variability, the distinction that decides whether replicates or better references are the fix."},
+ ],
+ "chemistry/90": [
+  {title: "NIST/SEMATECH e-Handbook, What are Variables Control Charts", url: "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc32.htm", note: "Read the chart entry for the limits and the patterns, which is the raw material of a control rule set."},
+  {title: "NIST/SEMATECH e-Handbook, What is a Control Chart", url: "https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm", note: "The introduction defines common cause and assignable cause variation, the distinction every rule is trying to operationalise."},
+ ],
+ "statistics/81": [
+  {title: "Cochrane Handbook for Systematic Reviews of Interventions", url: "https://training.cochrane.org/handbook/current", note: "The chapters on randomised comparisons set out why assignment by chance supports a causal reading, which is the argument this lesson formalises."},
+  {title: "CONSORT statement, official site", url: "https://www.consort-statement.org/", note: "The checklist items on sequence generation are the practical form of exchangeability, and they show what a report must disclose for the claim to be assessed."},
+ ],
+ "statistics/82": [
+  {title: "Cochrane Handbook for Systematic Reviews of Interventions", url: "https://training.cochrane.org/handbook/current", note: "The chapters on non randomised studies describe the confounding that an instrument is meant to bypass, and the assumptions involved."},
+  {title: "STROBE statement, official site", url: "https://www.strobe-statement.org/", note: "The reporting items require the selection process to be described, which is where a reader finds the argument for exogenous variation."},
+ ],
+ "statistics/83": [
+  {title: "STROBE statement, official site", url: "https://www.strobe-statement.org/", note: "Read the cohort reporting items on time period and follow up, which are the details a difference in differences study must state."},
+  {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "The library holds the standards for observational designs, which is where a reader checks whether the comparison group was described well enough to judge."},
+ ],
+ "statistics/84": [
+  {title: "STROBE statement, official site", url: "https://www.strobe-statement.org/", note: "The items on participant selection show what must be reported about how a threshold was applied, which is the crux of this design."},
+  {title: "Cochrane Handbook for Systematic Reviews of Interventions", url: "https://training.cochrane.org/handbook/current", note: "The handbook's discussion of non randomised evidence explains why a local estimate cannot simply be generalised to the whole population."},
+ ],
+ "statistics/85": [
+  {title: "Cochrane Handbook for Systematic Reviews of Interventions", url: "https://training.cochrane.org/handbook/current", note: "The chapters on subgroup and indirect comparisons discuss which effects are direct and which pass through another variable."},
+  {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "Use the library to find the standard for the design you are reading, then check whether the mediator was pre specified or chosen after the fact."},
+ ],
+ "statistics/86": [
+  {title: "Cochrane Handbook for Systematic Reviews of Interventions", url: "https://training.cochrane.org/handbook/current", note: "The chapters on subgroup analysis define the interaction test this lesson requires before a difference between groups is claimed."},
+  {title: "GRADE handbook, working group home", url: "https://www.gradeworkinggroup.org/", note: "The GRADE guidance on indirectness and subgroups shows how an interaction is used when a recommendation has to be made."},
+ ],
+ "statistics/87": [
+  {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "The library includes the reporting standards for prediction models, which require calibration as well as discrimination to be reported."},
+  {title: "STARD 2015, reporting guideline for diagnostic accuracy studies", url: "https://www.equator-network.org/reporting-guidelines/stard/", note: "The STARD items on test performance are the diagnostic version of the same problem, and they make clear why a single summary statistic is not enough."},
+ ],
+ "statistics/88": [
+  {title: "NIST/SEMATECH e-Handbook, Sample Size and Power", url: "https://www.itl.nist.gov/div898/handbook/prc/section2/prc22.htm", note: "Read the sample size entry for how information depends on the events observed rather than on the count of subjects."},
+  {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "The prediction model standards require the number of events and the candidate predictors to be reported, which is how this arithmetic is checked."},
+ ],
+ "statistics/89": [
+  {title: "Ioannidis, Why Most Published Research Findings Are False", url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124", note: "The paper's treatment of bias and of the odds of a finding being true is the argument a sensitivity analysis makes quantitative."},
+  {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "The reporting standards ask for limitations to be specific, which is what a confounder strength calculation provides."},
+ ],
+ "statistics/90": [
+  {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "Use the standard matching the design under audit, then work through the items as the structure of your review."},
+  {title: "ICMJE, Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work", url: "https://www.icmje.org/recommendations/", note: "The recommendations define what a report must state for its claims to be assessable, which is the yardstick this capstone applies."},
+ ],
 };

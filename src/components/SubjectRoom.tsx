@@ -70,6 +70,7 @@ const rooms = {
       ["06", "Chemistry in the clinic", "Blood gases, electrolytes, drug absorption and metabolism, renal handling, poisons, antiseptics, antibiotics and quality control."],
       ["07", "The quantitative laboratory", "Activity instead of concentration, saturable elimination, redistribution, apparent volume, oxidative damage, method validation, platforms, degradation, antidotes and auditing a report."],
       ["08", "The instruments explained", "Chemical potential and water movement, buffer design, inhibition read from curves, absorbance and its limits, electrodes, partitioning, freezing point, nuclear decay, surfactants and measurement design."],
+      ["09", "The arithmetic that changes a decision", "ATP free energy with numbers, Michaelis and Menten constants, competitive inhibition and its constant, the anion gap, the osmolar gap, the redox ladder, a stone forming, heat and shelf life, an uncertainty budget and quality control rules."],
     ], start: "/learn/chemistry/01",
   },
   statistics: {
@@ -85,6 +86,7 @@ const rooms = {
       ["06", "Thinking in evidence", "Counterfactuals, mediation and interaction, heterogeneity, Bayesian updating, simulation and common fallacies."],
       ["07", "Evidence under pressure", "Likelihood instead of p values, regression to the mean, clustering, propensity scores, censoring, missing data, attenuation, priors, subgroups and a full review of one paper."],
       ["08", "Models and machines", "Regression coefficients as comparisons, odds and risk, overfitting and validation, diagnostic accuracy studies, time series, control chart rules, distribution checks, absolute effects, multiplicity and writing an analysis plan."],
+      ["09", "Causal claims and predictions", "Potential outcomes, instrumental variables, difference in differences, regression discontinuity, mediation, interaction, prediction models and calibration, events per variable, sensitivity analysis and a causal claim audit."],
     ], start: "/learn/statistics/01",
   },
 } as const;

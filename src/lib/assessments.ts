@@ -24,7 +24,8 @@ chemistry:[
  ['The molecules of life','Carbohydrates, amino acids, protein shape, enzymes, membranes, nucleotides and metabolism'],
  ['Chemistry in the clinic','Blood gases, electrolytes, drug handling, poisons, antiseptics and quality control'],
  ['The quantitative laboratory','Activity, saturable elimination, distribution, oxidative damage, validation, platforms, degradation, antidotes and auditing a result'],
- ['The instruments explained','Chemical potential, buffers, inhibition, absorbance, electrodes, partitioning, freezing point, nuclear chemistry, surfactants and measurement design']
+ ['The instruments explained','Chemical potential, buffers, inhibition, absorbance, electrodes, partitioning, freezing point, nuclear chemistry, surfactants and measurement design'],
+ ['The arithmetic that changes a decision','ATP free energy, enzyme constants, inhibition, the anion and osmolar gaps, redox potentials, solubility products, shelf life, uncertainty budgets and control rules']
 ],
 statistics:[
  ['Centre, spread and shape','Variables, mean and median, standard deviation, skew and reading a plot'],
@@ -34,7 +35,8 @@ statistics:[
  ['Design decides the claim','Trials, blinding, cohorts, case control, bias and diagnostic accuracy'],
  ['Thinking in evidence','Causal questions, heterogeneity, Bayesian updating, simulation and auditing a paper'],
  ['Evidence under pressure','Likelihood, regression to the mean, clustering, propensity scores, censoring, missing data, attenuation, priors and subgroups'],
- ['Models and machines','Coefficients, odds and risk, overfitting, diagnostic accuracy, time series, control charts, distribution checks, absolute effects and analysis plans']
+ ['Models and machines','Coefficients, odds and risk, overfitting, diagnostic accuracy, time series, control charts, distribution checks, absolute effects and analysis plans'],
+ ['Causal claims and predictions','Potential outcomes, instruments, difference in differences, discontinuity, mediation, interaction, calibration, events per variable and sensitivity analysis']
 ]
 };
 export function courseUnits(program:Program):CourseUnit[]{return program.levels.flatMap((level,levelIndex)=>{
