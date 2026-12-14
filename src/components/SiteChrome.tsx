@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { QuoteBanner } from "./Brand";
 import { StudyAtmosphere } from "./StudyAtmosphere";
+import { LivelyHome } from "./LivelyHome";
 
 const PERSONAL_SITE_ROUTES = new Set([
   "/", "/es", "/ru", "/art", "/photography", "/music", "/prose",
@@ -12,7 +13,9 @@ const PERSONAL_SITE_ROUTES = new Set([
 /** Keeps study-only controls out of every personal cookieheaven page and dashboard. */
 export function SiteChrome() {
   const pathname = usePathname();
-  if (PERSONAL_SITE_ROUTES.has(pathname)) return null;
+  /* The personal pages have no study controls, but they do need the motion runtime:
+     without it the document keeps data-motion="calm" and every lively effect stays off. */
+  if (PERSONAL_SITE_ROUTES.has(pathname)) return <LivelyHome />;
 
   return (
     <>

@@ -22,7 +22,9 @@ cryptology:[['Classical secrecy and what security even means','Threat models, su
  ['Assessment','History, scales, observation, differential diagnosis, comorbidity, adult assessment, limited speech, culture and reports'],
  ['Supports','Behaviour as communication, accommodations, externalised executive function, environment design, sleep, communication, social support and independence'],
  ['Treatment evidence','Stimulants and monitoring, non-stimulants, antidepressants, antipsychotics, therapy, judging claims, alternatives and shared decisions'],
- ['Systems and ethics','Rights, health care access, employment, burnout, research ethics, the ABA debate, cure language, media and a capstone audit']
+ ['Systems and ethics','Rights, health care access, employment, burnout, research ethics, the ABA debate, cure language, media and a capstone audit'],
+ ['Specific populations','Girls and women, older adults, intellectual disability, perinatal, gender diversity, culture, anxiety, depression and suicide risk, eating and sleep disorders']
+ , ['Systems change and personal practice','School plans, transition, higher education, work, relationships, parenting, money and admin, health advocacy, community and an advocacy plan']
 ],
 chemistry:[
  ['Atoms, moles and reactions','Bonding, mole arithmetic, balancing and stoichiometry'],

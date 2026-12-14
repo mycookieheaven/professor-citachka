@@ -1,0 +1,171 @@
+/* Liveliness layer.
+ *
+ * Loaded after every other sheet. Two kinds of rule live here:
+ *
+ * 1. Page furniture that is safe in any motion setting: the scroll progress line and the
+ *    pointer glow, both of which are chrome rather than content.
+ * 2. Effects scoped to html[data-motion="lively"], which is set only when the reader has
+ *    not asked for reduced motion and has not chosen Calm. Under Calm every one of these
+ *    rules is inert, and the site is the calm version it always was.
+ *
+ * Motion is confined to transform and opacity, so it runs on the compositor and never
+ * forces a layout pass while the reader is scrolling a long lesson.
+ */
+
+/* Reading progress: a thin neon line at the very top of the page. */
+.site-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 60;
+  height: 3px;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, #ff4da6, #ffd166 55%, #ff8bc4);
+  box-shadow: 0 0 12px rgba(255, 77, 166, 0.65);
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* A soft warm glow that follows the pointer. Decoration only, never interactive. */
+.pointer-glow {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 360px;
+  height: 360px;
+  z-index: 1;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle, rgba(255, 122, 190, 0.15), rgba(255, 122, 190, 0) 70%);
+  transform: translate3d(calc(var(--px, 50vw) - 180px), calc(var(--py, 50vh) - 180px), 0);
+  transition: opacity 0.5s ease;
+  will-change: transform;
+}
+
+html[data-motion="lively"] .pointer-glow[data-pointer-glow="on"] {
+  opacity: 1;
+}
+
+@media (pointer: coarse) {
+  .pointer-glow { display: none; }
+}
+
+/* Hover and press feedback that works in both modes: these are small state changes
+   rather than movement, so a Calm reader still gets a visible response to a tap. */
+.primary-action:active,
+.secondary-action:active,
+.read-aloud-controls button:active {
+  transform: scale(0.982);
+}
+
+.gallery-item a {
+  display: block;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.gallery-item img {
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s ease;
+}
+
+.gallery-item:hover img,
+.gallery-item:focus-within img {
+  transform: scale(1.035);
+}
+
+.subject-row {
+  transition: background 0.18s ease, padding 0.18s ease, transform 0.25s ease;
+}
+
+.subject-row:hover .subject-code {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.subject-code {
+  transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+details > summary {
+  cursor: pointer;
+}
+
+details[open] > summary .all-departments-chevron,
+details[open] > summary::marker {
+  transform: rotate(90deg);
+}
+
+/* Under Lively only: reveals, tilt, and an animated ink sweep on links. */
+html[data-motion="lively"] .learning-panel,
+html[data-motion="lively"] .subject-row,
+html[data-motion="lively"] .gallery-item {
+  animation: lively-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 30%;
+}
+
+html[data-motion="lively"] .study-map > li:nth-child(2) { animation-delay: 40ms; }
+html[data-motion="lively"] .study-map > li:nth-child(3) { animation-delay: 80ms; }
+html[data-motion="lively"] .study-map > li:nth-child(4) { animation-delay: 120ms; }
+html[data-motion="lively"] .study-map > li:nth-child(5) { animation-delay: 160ms; }
+
+html[data-motion="lively"] .primary-action {
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+html[data-motion="lively"] .primary-action:hover {
+  box-shadow: 0 8px 26px rgba(255, 77, 166, 0.28);
+}
+
+html[data-motion="lively"] .home-nav a,
+html[data-motion="lively"] .primary-nav a {
+  position: relative;
+}
+
+html[data-motion="lively"] .home-nav a::after,
+html[data-motion="lively"] .primary-nav a::after {
+  content: "";
+  position: absolute;
+  inset: auto 10px 4px 10px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform 0.28s ease;
+}
+
+html[data-motion="lively"] .home-nav a:hover::after,
+html[data-motion="lively"] .primary-nav a:hover::after,
+html[data-motion="lively"] .home-nav a:focus-visible::after,
+html[data-motion="lively"] .primary-nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+@keyframes lively-rise {
+  from { opacity: 0; transform: translate3d(0, 18px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Scroll-driven animation is a progressive enhancement: browsers without it simply
+   show everything, because the rule only applies where the timeline is supported. */
+@supports not (animation-timeline: view()) {
+  html[data-motion="lively"] .learning-panel,
+  html[data-motion="lively"] .subject-row,
+  html[data-motion="lively"] .gallery-item {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pointer-glow { display: none; }
+  html[data-motion="lively"] .learning-panel,
+  html[data-motion="lively"] .subject-row,
+  html[data-motion="lively"] .gallery-item {
+    animation: none !important;
+  }
+  .gallery-item img { transition: none; }
+  .gallery-item:hover img { transform: none; }
+  .site-progress { display: none; }
+}

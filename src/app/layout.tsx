@@ -9,6 +9,7 @@ import "./lively.css";
 import "./unit-path.css";
 import "./landing.css";
 import "./mobile.css";
+import "./liveliness.css";
 import {CookieBootScreen} from "@/components/CookieBootScreen";
 import {StudyCelebration} from "@/components/StudyCelebration";
 import { PinkGlitterCursor } from "@/components/PinkGlitterCursor";

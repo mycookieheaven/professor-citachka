@@ -100,6 +100,8 @@ const rooms = {
       ["04", "Supports that work", "Behaviour as communication, accommodations with evidence, externalising executive function, environmental design, sleep treatment, communication aids, social support, carer support, independence and disclosure."],
       ["05", "Medication and treatment evidence", "Stimulants, their safety and monitoring, non-stimulants, antidepressants, antipsychotic overprescribing, therapy, judging an intervention, alternative treatments, monitoring and shared decisions."],
       ["06", "Systems, ethics and advocacy", "Rights and law, health care access, employment, autistic burnout, research ethics, the behavioural intervention debate, cure and prevention, media and self diagnosis, a personal plan and a capstone audit."],
+      ["07", "Specific populations and presentations", "Girls and women in depth, older adults, autism with intellectual disability, pregnancy and the postpartum period, gender diversity, culture, anxiety, depression and suicide risk, avoidant eating and the sleep disorders that mimic the condition."],
+      ["08", "Systems change and personal practice", "School plans that are implemented, the transition cliff, higher education, workplace adjustments, relationships and consent, parenting, money and admin, health advocacy, community spaces and an advocacy plan with evidence."],
     ], start: "/learn/adhd-autism/01",
   },
 } as const;

@@ -5,6 +5,8 @@ import {adhdAutismLevel3} from './adhd-autism/level3';
 import {adhdAutismLevel4} from './adhd-autism/level4';
 import {adhdAutismLevel5} from './adhd-autism/level5';
 import {adhdAutismLevel6} from './adhd-autism/level6';
+import {adhdAutismLevel7} from './adhd-autism/level7';
+import {adhdAutismLevel8} from './adhd-autism/level8';
 
 export type {AdhdAutismLesson};
 
@@ -25,6 +27,8 @@ export const adhdAutismLessons: AdhdAutismLesson[] = [
  ...adhdAutismLevel4,
  ...adhdAutismLevel5,
  ...adhdAutismLevel6,
+ ...adhdAutismLevel7,
+ ...adhdAutismLevel8,
 ];
 
 export const adhdAutismLevels = [
@@ -34,4 +38,6 @@ export const adhdAutismLevels = [
  {title: "Supports that work", topics: adhdAutismLessons.slice(30, 40)},
  {title: "Medication and treatment evidence", topics: adhdAutismLessons.slice(40, 50)},
  {title: "Systems, ethics and advocacy", topics: adhdAutismLessons.slice(50, 60)},
+ {title: "Specific populations and presentations", topics: adhdAutismLessons.slice(60, 70)},
+ {title: "Systems change and personal practice", topics: adhdAutismLessons.slice(70, 80)},
 ];
