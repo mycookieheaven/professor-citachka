@@ -13,7 +13,8 @@ export type SubjectIconName =
   | "calculus"
   | "cryptology"
   | "chemistry"
-  | "statistics";
+  | "statistics"
+  | "adhd-autism";
 
 export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
   if (subject === "russian") {
@@ -65,6 +66,8 @@ export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
         {subject === "chemistry" ? <><path d="M12.5 4.5h7M13.5 4.5v6.6L7.4 23a2.4 2.4 0 0 0 2.1 3.5h13a2.4 2.4 0 0 0 2.1-3.5L18.5 11.1V4.5" /><path d="M10.2 20h11.6" /><path d="M14.6 15.4h2.8" /></> : null}
         {/* Bars and an axis: the discipline that begins with counting what is there. */}
         {subject === "statistics" ? <><path d="M6.5 26V5.5M6.5 26H26" /><path d="M11 26v-8" /><path d="M16 26v-14" /><path d="M21 26v-5" /></> : null}
+        {/* Two linked rings: the neurodiversity symbol, drawn plainly rather than as a puzzle piece. */}
+        {subject === "adhd-autism" ? <><circle cx="11.2" cy="18" r="4.2" /><circle cx="20.2" cy="18" r="4.2" /><path d="M10.5 8.5h3.2a3.2 3.2 0 0 1 0 6.4h-1" /></> : null}
         {/* A curve and its tangent at the turning point: the one picture that says
             derivative without needing a symbol, and legible at icon size. */}
         {subject === "calculus" ? <><path d="M4 24C9 10 23 10 28 24" /><path d="M9 17h14" /><circle cx="16" cy="17" r="1.7" /></> : null}

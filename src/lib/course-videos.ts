@@ -161,4 +161,20 @@ export const lessonVideos: Record<string, LessonVideo[]> = {
       note: 'McElreath wrote Statistical Rethinking, and his argument here is exactly this lesson: the causal question comes first and the statistics serves it. Watch for the distinction between what you can observe and what you are asking about.',
     },
   ],
+  'adhd-autism/14': [
+    {
+      id: 'NUQu-OPrzUc',
+      title: 'Barkley on the executive and motivational account of ADHD',
+      channel: 'UNC Learning Center',
+      note: 'A lecture from the researcher whose model shaped the field. Watch the part on time and delayed consequences, then notice that he describes motivation and self regulation rather than a lack of attention. Long, so use the chapters.',
+    },
+  ],
+  'adhd-autism/16': [
+    {
+      id: '3-zq8r-igAo',
+      title: 'Damian Milton on the double empathy problem',
+      channel: 'Studio 3',
+      note: 'Milton developed the idea, and here he explains it without the simplification that often arrives second hand. Watch for the claim that misunderstanding is mutual, which is exactly the argument the lesson makes.',
+    },
+  ],
 };

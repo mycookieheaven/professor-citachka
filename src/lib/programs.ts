@@ -3,6 +3,7 @@ import { calculusLevels } from './calculus-course';
 import { cryptologyLevels } from './cryptology-course';
 import { chemistryLevels } from './chemistry-course';
 import { statisticsLevels } from './statistics-course';
+import { adhdAutismLevels } from './adhd-autism-course';
 import { courseReadings } from './course-readings';
 import { expandTopic } from './lesson-expansion';
 import { philosophyContinuation } from './philosophy-continuation';
@@ -30,7 +31,8 @@ const catalog: [string,string,string,string,string][] = [
  ['calculus','Calculus','Limits, derivatives and accumulation built from first principles, with equations to solve at every step.','Rates of change and the derivative','Rules, shape and accumulation'],
  ['cryptology','Cryptology','Secrecy from substitution ciphers to post-quantum encryption, with the mathematics that decides what is breakable and what is safe.','Classical secrecy and the making of modern ciphers','Public keys, attacks and the quantum adversary'],
  ['chemistry','Chemistry','Atoms to organic molecules, measurement at the bench and the chemistry a clinic runs on, built for veterinary practice.','Matter, measurement and reactions','Chemistry in the clinic'],
- ['statistics','Statistics','Describing data honestly, stating uncertainty, judging study design and reading evidence about brains and medicine.','Describing data honestly','Thinking in evidence']
+ ['statistics','Statistics','Describing data honestly, stating uncertainty, judging study design and reading evidence about brains and medicine.','Describing data honestly','Thinking in evidence'],
+ ['adhd-autism','Psychiatry: ADHD and Autism','A dedicated psychiatry course on ADHD and autism: recognising both, assessing them honestly, supporting them at home, school and work, and judging what treatments actually deliver.','Foundations, language and recognition','Systems, ethics and advocacy']
 ];
 const rows:Record<string,Row[]>={...humanities,...sciences,...practical,music,russian};
 export const programs:Program[]=catalog.map(([id,title,description,first,second])=>{
@@ -54,6 +56,11 @@ export const programs:Program[]=catalog.map(([id,title,description,first,second]
   id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,
   question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,
   depth:lesson.depth,readings:courseReadings[`chemistry/${lesson.id}`],tips:lesson.tips
+ }))}))};
+ if(id==='adhd-autism')return {id,title,description,levels:adhdAutismLevels.map(level=>({title:level.title,topics:level.topics.map((lesson):Topic=>({
+  id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,
+  question:lesson.question,answer:lesson.answer,distractor:lesson.distractor,correction:lesson.correction,
+  depth:lesson.depth,readings:courseReadings[`adhd-autism/${lesson.id}`],tips:lesson.tips
  }))}))};
  if(id==='statistics')return {id,title,description,levels:statisticsLevels.map(level=>({title:level.title,topics:level.topics.map((lesson):Topic=>({
   id:lesson.id,title:lesson.title,explanation:lesson.explanation,example:lesson.example,

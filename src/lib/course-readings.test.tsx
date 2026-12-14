@@ -6,7 +6,7 @@ import {courseReadings} from '@/lib/course-readings';
 import {emptyProgress,completeTopic,STORAGE_KEY} from '@/lib/progress';
 vi.mock('next/navigation',()=>({useRouter:()=>({push:vi.fn()}),notFound:()=>{throw new Error('NOT_FOUND');}}));
 
-const departments = ['chemistry','statistics'] as const;
+const departments = ['chemistry','statistics','adhd-autism'] as const;
 
 it('gives every lesson in the two newest departments a cited reading with a usable link',()=>{
  for(const subject of departments){

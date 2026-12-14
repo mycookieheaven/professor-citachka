@@ -732,4 +732,244 @@ export const courseReadings: Record<string, CitedReading[]> = {
   {title: "EQUATOR Network, reporting guideline library", url: "https://www.equator-network.org/", note: "Use the standard matching the design under audit, then work through the items as the structure of your review."},
   {title: "ICMJE, Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work", url: "https://www.icmje.org/recommendations/", note: "The recommendations define what a report must state for its claims to be assessable, which is the yardstick this capstone applies."},
  ],
+ "adhd-autism/01": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "Read the recognition and diagnosis sections for the criteria and the requirement of impairment across settings."},
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The overview states the three presentations in plain language, including the inattentive form that is missed."},
+ ],
+ "adhd-autism/02": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "Read what autism is, and note the page's emphasis on support needs per domain rather than a severity line."},
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The NIMH overview describes the range of presentation and the co-occurring conditions in a clinical register."},
+ ],
+ "adhd-autism/03": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The diagnosis section shows how criteria are applied and why a clinical interview is required alongside scales."},
+  {title: "WHO ICD-11 browser, mental, behavioural and neurodevelopmental disorders", url: "https://icd.who.int/browse11/l-m/en", note: "Read the neurodevelopmental chapter headings to see how the international classification frames the same conditions differently."},
+ ],
+ "adhd-autism/04": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The society's material is written from a social model position, which is the clearest short statement of that view."},
+  {title: "OpenStax Psychology 2e, 15.1: What are psychological disorders", url: "https://openstax.org/books/psychology-2e/pages/15-1-what-are-psychological-disorders", note: "The chapter on what a psychological disorder is shows the medical framing this lesson contrasts with the social model."},
+ ],
+ "adhd-autism/05": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "Read the section on neurodiversity for the position as its holders state it, rather than as it is summarised by critics."},
+  {title: "WHO fact sheet: autism spectrum disorders", url: "https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders", note: "The fact sheet shows the institutional framing, which is a useful contrast with the community framing in the same lesson."},
+ ],
+ "adhd-autism/06": [
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "Read the prevalence section and note the caveats about how estimates differ by method and population."},
+  {title: "WHO fact sheet: autism spectrum disorders", url: "https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders", note: "The global figures are explicitly estimates, which is the point this lesson makes about ascertainment."},
+ ],
+ "adhd-autism/07": [
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult autism guideline discusses co-occurring conditions and the need to assess them separately."},
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The overview lists co-occurring conditions, including the developmental ones that overlap with autism."},
+ ],
+ "adhd-autism/08": [
+  {title: "OpenStax Psychology 2e, 9.3: Stages of development", url: "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development", note: "The developmental stages chapter gives the demand shifts that explain why presentation changes with age."},
+  {title: "NICE guideline CG128: autism in under 19s, recognition and referral", url: "https://www.nice.org.uk/guidance/cg128", note: "The under 19s guideline shows how the diagnostic question differs between preschool, school age and adolescence."},
+ ],
+ "adhd-autism/09": [
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline addresses late diagnosis and the reasons adults present only after a crisis."},
+  {title: "OpenStax Psychology 2e, 9.3: Stages of development", url: "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development", note: "The developmental chapter's account of social expectations helps explain why girls' difficulties are noticed later."},
+ ],
+ "adhd-autism/10": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The community material describes masking and its cost in the words of autistic people themselves."},
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The guideline notes that adults may present with anxiety or depression and a history of camouflaging."},
+ ],
+ "adhd-autism/11": [
+  {title: "OpenStax Psychology 2e, 9.3: Stages of development", url: "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development", note: "The stages of development chapter covers the biological and environmental interaction this lesson describes."},
+  {title: "OpenStax Psychology 2e, 9.2: Lifespan theories", url: "https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories", note: "The lifespan theories chapter supplies the frameworks used to explain how experience shapes development."},
+ ],
+ "adhd-autism/12": [
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The treatment section states that stimulants increase dopamine and noradrenaline, which is the fact this lesson limits."},
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The pharmacological section describes mechanisms and effect sizes without claiming a deficiency cause."},
+ ],
+ "adhd-autism/13": [
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The overview describes inattention and organisation difficulties in functional terms rather than as test scores."},
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The guideline requires impairment across settings, which is the reason test profiles cannot diagnose."},
+ ],
+ "adhd-autism/14": [
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "Read the description of difficulties with sustained effort and delayed rewards, which is the delay aversion account."},
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The non pharmacological section recommends structural and behavioural supports that shorten feedback loops."},
+ ],
+ "adhd-autism/15": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The sensory and predictability material describes the experience this lesson explains with predictive processing."},
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The overview mentions restricted and repetitive behaviour without interpreting it, which is the caution this lesson adds."},
+ ],
+ "adhd-autism/16": [
+  {title: "OpenStax Psychology 2e, 12.1: What is social psychology", url: "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology", note: "Read the social psychology chapter on attribution, which is the mechanism behind mutual misreading."},
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The society's communication pages describe the two way difficulty from the autistic side, which is the claim under test."},
+ ],
+ "adhd-autism/17": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The sensory processing pages list hyper and hypo responsiveness across senses, which is the map this lesson builds."},
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The overview mentions sensory differences as part of the diagnostic picture rather than as a separate problem."},
+ ],
+ "adhd-autism/18": [
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "Read the symptom description and note that it is about regulation and consistency rather than the absence of attention."},
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The guideline's functional criteria show why focused engagement does not exclude the diagnosis."},
+ ],
+ "adhd-autism/19": [
+  {title: "NHS: ADHD in children and young people", url: "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/", note: "The NHS page notes associated coordination difficulties, which are often the reason a child is described as clumsy."},
+  {title: "NICE guideline CG128: autism in under 19s, recognition and referral", url: "https://www.nice.org.uk/guidance/cg128", note: "The autism guideline asks about motor development, which is where a coordination disorder is often first noticed."},
+ ],
+ "adhd-autism/20": [
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The overview lists sleep problems as common and treatable rather than as an unavoidable feature."},
+  {title: "NHS: autism", url: "https://www.nhs.uk/conditions/autism/", note: "The NHS autism page describes sleep difficulties and the behavioural approaches that come first."},
+ ],
+ "adhd-autism/21": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "Read the diagnosis section for the components a proper assessment must contain, including developmental history."},
+  {title: "NICE guideline CG128: autism in under 19s, recognition and referral", url: "https://www.nice.org.uk/guidance/cg128", note: "The referral pathway shows what evidence a specialist team expects before it will assess."},
+ ],
+ "adhd-autism/22": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The guideline discusses rating scales as part of assessment, with a clinical interview required alongside them."},
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The NIMH overview describes symptom lists that map onto the scales, which shows what a scale actually counts."},
+ ],
+ "adhd-autism/23": [
+  {title: "NICE guideline CG128: autism in under 19s, recognition and referral", url: "https://www.nice.org.uk/guidance/cg128", note: "The guideline describes the diagnostic assessment, including observation and the need for history from informants."},
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline explains why observation alone is insufficient in adults who have learned to compensate."},
+ ],
+ "adhd-autism/24": [
+  {title: "NICE guideline CG128: autism in under 19s, recognition and referral", url: "https://www.nice.org.uk/guidance/cg128", note: "Read the differential diagnosis section for the conditions the guideline requires clinicians to exclude."},
+  {title: "NHS: ADHD in children and young people", url: "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/", note: "The NHS page lists other conditions that can look like ADHD, which is the list this lesson works through."},
+ ],
+ "adhd-autism/25": [
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline's section on co-occurring mental health conditions is the basis for the ordering argument."},
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The guideline recommends treating comorbid conditions and reviewing the plan as a whole rather than in isolation."},
+ ],
+ "adhd-autism/26": [
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "Read the section on assessment in adults, including the use of informant history and retrospective evidence."},
+  {title: "NHS: ADHD in children and young people", url: "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/", note: "The NHS material describes the childhood presentation that adult assessment must reconstruct."},
+ ],
+ "adhd-autism/27": [
+  {title: "NICE guideline CG128: autism in under 19s, recognition and referral", url: "https://www.nice.org.uk/guidance/cg128", note: "The guideline addresses assessment in children with limited language and the adaptations required."},
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The overview notes that autism occurs across the range of intellectual ability, which the diagnostic rate does not reflect."},
+ ],
+ "adhd-autism/28": [
+  {title: "NICE guideline CG128: autism in under 19s, recognition and referral", url: "https://www.nice.org.uk/guidance/cg128", note: "The guideline requires consideration of language and cultural context in assessment, which is the point this lesson develops."},
+  {title: "OpenStax Psychology 2e, 15.1: What are psychological disorders", url: "https://openstax.org/books/psychology-2e/pages/15-1-what-are-psychological-disorders", note: "The chapter on classification shows how diagnostic categories encode cultural expectations about behaviour."},
+ ],
+ "adhd-autism/29": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "Read what the guideline expects a diagnostic report to inform, including the plan that follows the label."},
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "The support guideline is organised around recommendations, which is the model for the functional section of a report."},
+ ],
+ "adhd-autism/30": [
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline discusses the risks of both missed and inappropriate diagnosis, which is this lesson's pair of errors."},
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The overview's emphasis on early identification shows the service logic that produces both over and under diagnosis."},
+ ],
+ "adhd-autism/31": [
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "The support guideline recommends functional assessment before behavioural intervention, which is the core of this lesson."},
+  {title: "NICE guideline CG128: autism in under 19s, recognition and referral", url: "https://www.nice.org.uk/guidance/cg128", note: "The guideline asks clinicians to consider what a behaviour communicates, particularly where communication is limited."},
+ ],
+ "adhd-autism/32": [
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "Read the recommendations on environmental and classroom adjustments, which are the accommodations with the best support."},
+  {title: "NHS: ADHD in children and young people", url: "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/", note: "The NHS page lists school supports that families can request, which makes the list concrete."},
+ ],
+ "adhd-autism/33": [
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The overview describes organisational difficulty in functional terms, which is what externalising addresses."},
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The guideline's non pharmacological recommendations include structured support and environmental change."},
+ ],
+ "adhd-autism/34": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The sensory environment pages describe the adjustments that reduce load, which is the design argument here."},
+  {title: "NHS: autism", url: "https://www.nhs.uk/conditions/autism/", note: "The NHS page suggests practical environmental changes, which are the cheapest interventions in the lesson."},
+ ],
+ "adhd-autism/35": [
+  {title: "NHS: autism", url: "https://www.nhs.uk/conditions/autism/", note: "The NHS sleep section puts behavioural approaches first and describes the routine and light measures."},
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The overview mentions sleep problems as a co-occurring issue that needs its own assessment."},
+ ],
+ "adhd-autism/36": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The communication pages describe literal interpretation and the value of explicit, written information."},
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "The guideline recommends visual supports and adapted communication, which is the evidence behind this lesson."},
+ ],
+ "adhd-autism/37": [
+  {title: "OpenStax Psychology 2e, 12.1: What is social psychology", url: "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology", note: "The social psychology chapter on group behaviour explains why interest based groups produce friendship."},
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The society's social pages describe what autistic adults found helpful, which is the peer mediated approach."},
+ ],
+ "adhd-autism/38": [
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "The guideline includes parent training and support as a recommended intervention, not an optional extra."},
+  {title: "NHS: autism", url: "https://www.nhs.uk/conditions/autism/", note: "The NHS page describes the support available to families, which is the practical capacity argument here."},
+ ],
+ "adhd-autism/39": [
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "Read the recommendations on independence and daily living skills, which are framed as teachable routines."},
+  {title: "OpenStax Psychology 2e, 9.3: Stages of development", url: "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development", note: "The developmental chapter's account of transitions explains why independence skills fail at points of change."},
+ ],
+ "adhd-autism/40": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The guideline discusses workplace and educational support, which is the accommodation side of the disclosure decision."},
+  {title: "NHS: ADHD in children and young people", url: "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/", note: "The NHS page describes what support can be requested, which is the practical list this lesson organises."},
+ ],
+ "adhd-autism/41": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "Read the pharmacological recommendations for first line options and the requirement to review response."},
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The NIMH treatment section describes stimulant effects and the trial and error of finding a working dose."},
+ ],
+ "adhd-autism/42": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The guideline lists the monitoring required on medication, including height, weight, blood pressure and heart rate."},
+  {title: "NHS: ADHD in children and young people", url: "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/", note: "The NHS page describes common side effects and when to seek advice, which is the safety information in plain language."},
+ ],
+ "adhd-autism/43": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "Read the section on non-stimulant options and the circumstances in which they are preferred."},
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The overview compares stimulant and non-stimulant treatment, including onset and effect size differences."},
+ ],
+ "adhd-autism/44": [
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline discusses medication for co-occurring conditions and cautions against treating core features."},
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The overview distinguishes treating co-occurring conditions from treating autism itself, which is the lesson's argument."},
+ ],
+ "adhd-autism/45": [
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "The guideline restricts antipsychotic use and requires monitoring, which is the regulatory form of this lesson's warning."},
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline notes the risks of sedation and metabolic effects in long term use."},
+ ],
+ "adhd-autism/46": [
+  {title: "OpenStax Psychology 2e, 16.2: Types of treatment", url: "https://openstax.org/books/psychology-2e/pages/16-2-types-of-treatment", note: "The treatment chapter describes the main psychological approaches and what each is designed to change."},
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The guideline recommends adapted psychological support alongside or instead of medication for some people."},
+ ],
+ "adhd-autism/47": [
+  {title: "OpenStax Psychology 2e, 16.2: Types of treatment", url: "https://openstax.org/books/psychology-2e/pages/16-2-types-of-treatment", note: "The treatment chapter shows how outcome measures shape what a therapy appears to achieve."},
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The NIMH treatment pages report effect sizes for the main options, which is the comparison this lesson teaches you to read."},
+ ],
+ "adhd-autism/48": [
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The overview states that there is no cure and warns against treatments marketed without evidence."},
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "The guideline advises against several unproven interventions, which is the institutional version of this lesson's warning."},
+ ],
+ "adhd-autism/49": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "Read the review and monitoring recommendations for what should be measured and when."},
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The guideline's review cycle shows the intervals at which a treatment plan is reassessed."},
+ ],
+ "adhd-autism/50": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "The guideline emphasises shared decision making and the option of stopping treatment, which is this lesson's structure."},
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline discusses discontinuation and review, including the risks of abrupt withdrawal."},
+ ],
+ "adhd-autism/51": [
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "The support guideline describes the education entitlements that follow from a diagnosis, which is the legal structure in practice."},
+  {title: "NICE guideline CG128: autism in under 19s, recognition and referral", url: "https://www.nice.org.uk/guidance/cg128", note: "The recognition guideline explains what evidence services require, which is what an accommodation request must supply."},
+ ],
+ "adhd-autism/52": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The society's health care pages describe the barriers autistic people meet in appointments and waiting rooms."},
+  {title: "NHS: autism", url: "https://www.nhs.uk/conditions/autism/", note: "The NHS page describes reasonable adjustments in health settings, which is the low cost list in this lesson."},
+ ],
+ "adhd-autism/53": [
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline addresses employment and the support that improves retention, not only hiring."},
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The employment pages describe the gap and the adjustments that make work sustainable."},
+ ],
+ "adhd-autism/54": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The burnout material describes the experience and the recovery conditions in the community's own terms."},
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline notes that sustained masking can lead to exhaustion and crisis, which supports the distinction from depression."},
+ ],
+ "adhd-autism/55": [
+  {title: "NIMH: autism spectrum disorder, publication", url: "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder", note: "The publication describes what research is funded and why, which is the agenda this lesson asks you to examine."},
+  {title: "WHO fact sheet: autism spectrum disorders", url: "https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders", note: "The fact sheet's framing of research priorities is an example of how institutions set the questions."},
+ ],
+ "adhd-autism/56": [
+  {title: "NICE guideline CG170: autism in under 19s, support and management", url: "https://www.nice.org.uk/guidance/cg170", note: "The guideline recommends behavioural approaches with stated goals, which is the evidence side of this contested lesson."},
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The overview describes behavioural interventions without addressing the criticism, which is why this lesson supplies it."},
+ ],
+ "adhd-autism/57": [
+  {title: "WHO fact sheet: autism spectrum disorders", url: "https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders", note: "The fact sheet's language about autism is a useful study in how institutional wording frames the condition."},
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The society's position on cure and prevention is the clearest statement of the argument in this lesson."},
+ ],
+ "adhd-autism/58": [
+  {title: "National Autistic Society: what is autism", url: "https://www.autism.org.uk/what-is-autism", note: "The society's media and representation material covers the tragedy and inspiration framing described here."},
+  {title: "NIMH: autism spectrum disorder", url: "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd", note: "The clinical description is conventional and sober, which is a useful contrast with media portrayals."},
+ ],
+ "adhd-autism/59": [
+  {title: "NICE guideline NG87: ADHD diagnosis and management", url: "https://www.nice.org.uk/guidance/ng87", note: "Read the guideline's recommendations as a list of defaults, which is how a support plan should be assembled."},
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The adult guideline's review structure is the model for the monthly review in this lesson."},
+ ],
+ "adhd-autism/60": [
+  {title: "NIMH: attention-deficit/hyperactivity disorder", url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd", note: "The NIMH pages are a test case for the audit: a well sourced overview that still cannot tell you what will work for you."},
+  {title: "NICE guideline CG142: autism spectrum disorder in adults", url: "https://www.nice.org.uk/guidance/cg142", note: "The guideline states the strength of its recommendations, which is the habit the capstone asks you to apply to any claim."},
+ ],
 };

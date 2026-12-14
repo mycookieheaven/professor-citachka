@@ -31,6 +31,7 @@ export const citationBasis: Record<string, CitationBasis> = {
   calculus: 'standards',
   chemistry: 'peer-reviewed',
   statistics: 'peer-reviewed',
+  'adhd-autism': 'peer-reviewed',
   literature: 'scholarly',
   theology: 'scholarly',
   philosophy: 'scholarly',

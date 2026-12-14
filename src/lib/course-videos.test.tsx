@@ -24,7 +24,7 @@ it('points every video at a real lesson and a well formed YouTube id',()=>{
 });
 
 it('embeds a video panel on a lesson that has one, and nothing on a lesson that does not',async()=>{
-  for(const [subject,topicId,expected] of [['chemistry','01',1],['chemistry','02',0],['statistics','30',1],['neuroscience','04',1]] as const){
+  for(const [subject,topicId,expected] of [['chemistry','01',1],['chemistry','02',0],['statistics','30',1],['neuroscience','04',1],['adhd-autism','16',1]] as const){
     const program=getProgram(subject)!;
     const topics=allTopics(program);
     const upto=topics.findIndex(t=>t.id===topicId);

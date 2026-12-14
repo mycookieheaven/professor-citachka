@@ -89,6 +89,19 @@ const rooms = {
       ["09", "Causal claims and predictions", "Potential outcomes, instrumental variables, difference in differences, regression discontinuity, mediation, interaction, prediction models and calibration, events per variable, sensitivity analysis and a causal claim audit."],
     ], start: "/learn/statistics/01",
   },
+  'adhd-autism': {
+    title: "Psychiatry: ADHD and Autism", code: "ND",
+    description: "A dedicated psychiatry course on ADHD and autism: recognition, assessment, supports, medication evidence and the systems around them.",
+    opening: "Two conditions that are commonly missed, commonly confused with each other and commonly described by people who have not read the evidence. This course is written for the person living with one or both, and for the family and clinician around them.",
+    units: [
+      ["01", "Foundations, language and recognition", "Definitions without the cartoon, the models of disability, neurodiversity, prevalence, co-occurrence, presentation across the lifespan, late diagnosis and masking."],
+      ["02", "Biology and cognition, with the caveats", "Development and pruning, catecholamines, executive function and its limits, reward and delay, prediction, double empathy, sensory processing, attention as regulation, coordination and sleep."],
+      ["03", "Assessment from first appointment to report", "What an assessment gathers, rating scales, observation, differential diagnosis, comorbidity, adult assessment, limited speech, culture and language, what a report should contain."],
+      ["04", "Supports that work", "Behaviour as communication, accommodations with evidence, externalising executive function, environmental design, sleep treatment, communication aids, social support, carer support, independence and disclosure."],
+      ["05", "Medication and treatment evidence", "Stimulants, their safety and monitoring, non-stimulants, antidepressants, antipsychotic overprescribing, therapy, judging an intervention, alternative treatments, monitoring and shared decisions."],
+      ["06", "Systems, ethics and advocacy", "Rights and law, health care access, employment, autistic burnout, research ethics, the behavioural intervention debate, cure and prevention, media and self diagnosis, a personal plan and a capstone audit."],
+    ], start: "/learn/adhd-autism/01",
+  },
 } as const;
 
 const neuroscienceLessonPaths = [

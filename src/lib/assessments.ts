@@ -16,6 +16,14 @@ const unitTitles:Record<string,string[][]>={
  philosophy:[['Argument structure and evidential support','Conditions, knowledge and ethical interpretation'],['Ethical approaches, freedom and mind','Identity, justice and argument revision'],['Connectives and conditional inference','Negation, countermodels and quantifiers'],['Justification, defeaters and regress','Testimony, disagreement and epistemic audit'],['Testing theories and interpreting models','Explanation, causation and research design'],['Consequences, duties and intended means','Responsibility, contractualism and public justification']],
 calculus:[['Rates, limits and the definition of the derivative','Average and instantaneous change, limits, continuity, and differentiating from first principles'],['Rules of differentiation and where a curve turns','The power, product, quotient and chain rules, second derivatives, extrema, and antiderivatives']],
 cryptology:[['Classical secrecy and what security even means','Threat models, substitution ciphers, frequency analysis, the one-time pad and entropy'],['Symmetric machinery that real systems use','Block ciphers, AES, modes of operation, hash functions and message authentication']],
+'adhd-autism':[
+ ['Foundations and recognition','Definitions, models of disability, prevalence, co-occurrence, lifespan presentation, late diagnosis and masking'],
+ ['Biology and cognition','Development, catecholamines, executive function, reward, prediction, double empathy, sensory processing, attention regulation and sleep'],
+ ['Assessment','History, scales, observation, differential diagnosis, comorbidity, adult assessment, limited speech, culture and reports'],
+ ['Supports','Behaviour as communication, accommodations, externalised executive function, environment design, sleep, communication, social support and independence'],
+ ['Treatment evidence','Stimulants and monitoring, non-stimulants, antidepressants, antipsychotics, therapy, judging claims, alternatives and shared decisions'],
+ ['Systems and ethics','Rights, health care access, employment, burnout, research ethics, the ABA debate, cure language, media and a capstone audit']
+],
 chemistry:[
  ['Atoms, moles and reactions','Bonding, mole arithmetic, balancing and stoichiometry'],
  ['Solutions, acids and the chemistry of carbon','Concentration, pH, carbon frames and functional groups'],

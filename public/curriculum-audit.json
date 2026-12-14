@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-13T23:01:11.211Z",
+  "generatedAt": "2026-12-14T00:37:41.103Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
-    "departments": 15,
-    "requestedCoreUnits": 1500,
-    "publishedCoreUnits": 252,
-    "remainingRequestedCoreUnits": 1248,
-    "historicalRequestedLevels": 800,
-    "publishedMainLevels": 126,
+    "departments": 16,
+    "requestedCoreUnits": 1600,
+    "publishedCoreUnits": 264,
+    "remainingRequestedCoreUnits": 1336,
+    "historicalRequestedLevels": 850,
+    "publishedMainLevels": 132,
     "freshApplicationAssessments": 231,
-    "lessonsWithCitedReadings": 1250,
+    "lessonsWithCitedReadings": 1310,
     "textStudySequences": 1070,
     "supplementalSequences": 3,
-    "publishedModernLessons": 1290,
-    "modernUnits": 258,
-    "unitQuizzes": 258,
-    "cumulativeLevelTests": 129,
+    "publishedModernLessons": 1350,
+    "modernUnits": 270,
+    "unitQuizzes": 270,
+    "cumulativeLevelTests": 135,
     "extendedLegacyLessons": 66,
     "literatureOpeningGuides": 4,
-    "deeplyExpandedThisRevision": 1290,
+    "deeplyExpandedThisRevision": 1350,
     "modernLessonsNotDeeplyExpandedThisRevision": 0,
-    "newlyAuthoredDepthWords": 1009289
+    "newlyAuthoredDepthWords": 1024162
   },
   "subjects": [
     {
@@ -18212,6 +18212,855 @@
         "/learn/statistics/90"
       ],
       "extendedRoutes": []
+    },
+    {
+      "id": "adhd-autism",
+      "title": "Psychiatry: ADHD and Autism",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 12,
+      "remainingRequestedUnits": 88,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 6,
+      "supplementalSequences": 0,
+      "lessonCount": 60,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "Foundations and recognition",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Definitions, models of disability, prevalence, co-occurrence, lifespan presentation, late diagnosis and masking",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Biology and cognition",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "Development, catecholamines, executive function, reward, prediction, double empathy, sensory processing, attention regulation and sleep",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "unit-3-1",
+          "title": "Assessment",
+          "level": 3,
+          "lessonIds": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25"
+          ]
+        },
+        {
+          "id": "unit-3-2",
+          "title": "History, scales, observation, differential diagnosis, comorbidity, adult assessment, limited speech, culture and reports",
+          "level": 3,
+          "lessonIds": [
+            "26",
+            "27",
+            "28",
+            "29",
+            "30"
+          ]
+        },
+        {
+          "id": "unit-4-1",
+          "title": "Supports",
+          "level": 4,
+          "lessonIds": [
+            "31",
+            "32",
+            "33",
+            "34",
+            "35"
+          ]
+        },
+        {
+          "id": "unit-4-2",
+          "title": "Behaviour as communication, accommodations, externalised executive function, environment design, sleep, communication, social support and independence",
+          "level": 4,
+          "lessonIds": [
+            "36",
+            "37",
+            "38",
+            "39",
+            "40"
+          ]
+        },
+        {
+          "id": "unit-5-1",
+          "title": "Treatment evidence",
+          "level": 5,
+          "lessonIds": [
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        },
+        {
+          "id": "unit-5-2",
+          "title": "Stimulants and monitoring, non-stimulants, antidepressants, antipsychotics, therapy, judging claims, alternatives and shared decisions",
+          "level": 5,
+          "lessonIds": [
+            "46",
+            "47",
+            "48",
+            "49",
+            "50"
+          ]
+        },
+        {
+          "id": "unit-6-1",
+          "title": "Systems and ethics",
+          "level": 6,
+          "lessonIds": [
+            "51",
+            "52",
+            "53",
+            "54",
+            "55"
+          ]
+        },
+        {
+          "id": "unit-6-2",
+          "title": "Rights, health care access, employment, burnout, research ethics, the ABA debate, cure language, media and a capstone audit",
+          "level": 6,
+          "lessonIds": [
+            "56",
+            "57",
+            "58",
+            "59",
+            "60"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/adhd-autism/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/adhd-autism/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-3-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-3-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-3-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-3-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-3",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/adhd-autism/level-3",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-4-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-4-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-4-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-4-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-4",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/adhd-autism/level-4",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-5-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-5-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-5-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-5-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-5",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/adhd-autism/level-5",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-6-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-6-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-6-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/adhd-autism/unit-6-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-6",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/adhd-autism/level-6",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "What ADHD is, and what the name gets wrong",
+          "route": "/learn/adhd-autism/01",
+          "addedWords": 305,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "02",
+          "title": "What autism is: a different developmental path, not a lesser one",
+          "route": "/learn/adhd-autism/02",
+          "addedWords": 309,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "03",
+          "title": "Diagnosis is a threshold, not a discovery",
+          "route": "/learn/adhd-autism/03",
+          "addedWords": 319,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "04",
+          "title": "Two models of disability, and why both are useful",
+          "route": "/learn/adhd-autism/04",
+          "addedWords": 298,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "05",
+          "title": "Neurodiversity: what the idea claims, and what it does not",
+          "route": "/learn/adhd-autism/05",
+          "addedWords": 289,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "06",
+          "title": "Prevalence: why the numbers keep changing",
+          "route": "/learn/adhd-autism/06",
+          "addedWords": 269,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "07",
+          "title": "ADHD and autism together: the overlap that gets missed",
+          "route": "/learn/adhd-autism/07",
+          "addedWords": 289,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "08",
+          "title": "The same condition at four ages",
+          "route": "/learn/adhd-autism/08",
+          "addedWords": 267,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "09",
+          "title": "Why girls and women are diagnosed late",
+          "route": "/learn/adhd-autism/09",
+          "addedWords": 266,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "10",
+          "title": "Masking and the price of passing",
+          "route": "/learn/adhd-autism/10",
+          "addedWords": 264,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "11",
+          "title": "A developing brain, not a broken one",
+          "route": "/learn/adhd-autism/11",
+          "addedWords": 249,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "12",
+          "title": "Dopamine and noradrenaline: the evidence and its limits",
+          "route": "/learn/adhd-autism/12",
+          "addedWords": 239,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "13",
+          "title": "Executive function: a useful model with real limits",
+          "route": "/learn/adhd-autism/13",
+          "addedWords": 261,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "14",
+          "title": "Reward, delay and motivation",
+          "route": "/learn/adhd-autism/14",
+          "addedWords": 241,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "15",
+          "title": "Autism and prediction: a strong theory, carefully stated",
+          "route": "/learn/adhd-autism/15",
+          "addedWords": 269,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "16",
+          "title": "The double empathy problem",
+          "route": "/learn/adhd-autism/16",
+          "addedWords": 242,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "17",
+          "title": "Sensory processing and interoception",
+          "route": "/learn/adhd-autism/17",
+          "addedWords": 240,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "18",
+          "title": "Attention is regulation, not absence",
+          "route": "/learn/adhd-autism/18",
+          "addedWords": 232,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "19",
+          "title": "Coordination, movement and dyspraxia",
+          "route": "/learn/adhd-autism/19",
+          "addedWords": 232,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "20",
+          "title": "Sleep: the problem that makes everything else worse",
+          "route": "/learn/adhd-autism/20",
+          "addedWords": 242,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "21",
+          "title": "What a good assessment actually gathers",
+          "route": "/learn/adhd-autism/21",
+          "addedWords": 250,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "22",
+          "title": "Rating scales: useful instruments, not verdicts",
+          "route": "/learn/adhd-autism/22",
+          "addedWords": 268,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "23",
+          "title": "Observation in autism assessment, and its limits",
+          "route": "/learn/adhd-autism/23",
+          "addedWords": 243,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "24",
+          "title": "Differential diagnosis: what else looks like this",
+          "route": "/learn/adhd-autism/24",
+          "addedWords": 247,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "25",
+          "title": "Comorbidity: the rule, not the exception",
+          "route": "/learn/adhd-autism/25",
+          "addedWords": 250,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "26",
+          "title": "Assessment in adulthood: reconstructing a childhood",
+          "route": "/learn/adhd-autism/26",
+          "addedWords": 225,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "27",
+          "title": "Assessment when speech is limited",
+          "route": "/learn/adhd-autism/27",
+          "addedWords": 253,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "28",
+          "title": "Culture, language and the same behaviour read differently",
+          "route": "/learn/adhd-autism/28",
+          "addedWords": 241,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "29",
+          "title": "What a report should contain",
+          "route": "/learn/adhd-autism/29",
+          "addedWords": 241,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "30",
+          "title": "The two errors: over diagnosis and under diagnosis",
+          "route": "/learn/adhd-autism/30",
+          "addedWords": 268,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "31",
+          "title": "Behaviour is communication, and consequences do not teach skills",
+          "route": "/learn/adhd-autism/31",
+          "addedWords": 217,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "32",
+          "title": "Accommodations that have evidence behind them",
+          "route": "/learn/adhd-autism/32",
+          "addedWords": 260,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "33",
+          "title": "Externalising the executive function",
+          "route": "/learn/adhd-autism/33",
+          "addedWords": 246,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "34",
+          "title": "Designing a tolerable environment",
+          "route": "/learn/adhd-autism/34",
+          "addedWords": 237,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "35",
+          "title": "Sleep: what actually works",
+          "route": "/learn/adhd-autism/35",
+          "addedWords": 230,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "36",
+          "title": "Communication that does not depend on inference",
+          "route": "/learn/adhd-autism/36",
+          "addedWords": 225,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "37",
+          "title": "Social support: what helps and what does not",
+          "route": "/learn/adhd-autism/37",
+          "addedWords": 248,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "38",
+          "title": "Parents and carers: support, and the cost of coping",
+          "route": "/learn/adhd-autism/38",
+          "addedWords": 236,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "39",
+          "title": "Independence, one skill at a time",
+          "route": "/learn/adhd-autism/39",
+          "addedWords": 215,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "40",
+          "title": "Work and study: disclosure, accommodations and the cost of passing",
+          "route": "/learn/adhd-autism/40",
+          "addedWords": 218,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "41",
+          "title": "Stimulants: the largest effect in the formulary",
+          "route": "/learn/adhd-autism/41",
+          "addedWords": 253,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "42",
+          "title": "Stimulant safety: the side effects that matter",
+          "route": "/learn/adhd-autism/42",
+          "addedWords": 232,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "43",
+          "title": "Non-stimulants: slower, smaller, sometimes better",
+          "route": "/learn/adhd-autism/43",
+          "addedWords": 247,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "44",
+          "title": "Antidepressants and autism: what SSRIs do and do not do",
+          "route": "/learn/adhd-autism/44",
+          "addedWords": 234,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "45",
+          "title": "Antipsychotics for behaviour: the overprescribing problem",
+          "route": "/learn/adhd-autism/45",
+          "addedWords": 235,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "46",
+          "title": "Psychological therapies: what has evidence",
+          "route": "/learn/adhd-autism/46",
+          "addedWords": 247,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "47",
+          "title": "Judging an intervention without a statistics degree",
+          "route": "/learn/adhd-autism/47",
+          "addedWords": 233,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "48",
+          "title": "Complementary and alternative: the harm that comes with hope",
+          "route": "/learn/adhd-autism/48",
+          "addedWords": 234,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "49",
+          "title": "Monitoring a treatment: measure what you care about",
+          "route": "/learn/adhd-autism/49",
+          "addedWords": 220,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "50",
+          "title": "Shared decisions, and how to stop",
+          "route": "/learn/adhd-autism/50",
+          "addedWords": 232,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "51",
+          "title": "Rights, accommodations and the law",
+          "route": "/learn/adhd-autism/51",
+          "addedWords": 248,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "52",
+          "title": "Health care is a sensory environment, and that is a design choice",
+          "route": "/learn/adhd-autism/52",
+          "addedWords": 234,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "53",
+          "title": "Work: the gap and what actually closes it",
+          "route": "/learn/adhd-autism/53",
+          "addedWords": 242,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "54",
+          "title": "Autistic burnout is not depression",
+          "route": "/learn/adhd-autism/54",
+          "addedWords": 254,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "55",
+          "title": "Research: who is studied, who is asked, who benefits",
+          "route": "/learn/adhd-autism/55",
+          "addedWords": 236,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "56",
+          "title": "Behavioural intervention: history, evidence and the argument",
+          "route": "/learn/adhd-autism/56",
+          "addedWords": 252,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "57",
+          "title": "Cure, prevention and the history that should not be repeated",
+          "route": "/learn/adhd-autism/57",
+          "addedWords": 220,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "58",
+          "title": "Media, stigma and self diagnosis",
+          "route": "/learn/adhd-autism/58",
+          "addedWords": 221,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "59",
+          "title": "Building a support plan that survives a bad week",
+          "route": "/learn/adhd-autism/59",
+          "addedWords": 210,
+          "readings": 2,
+          "textStudySequence": false
+        },
+        {
+          "id": "60",
+          "title": "Capstone: auditing a claim about ADHD or autism",
+          "route": "/learn/adhd-autism/60",
+          "addedWords": 249,
+          "readings": 2,
+          "textStudySequence": false
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/adhd-autism/01",
+        "/learn/adhd-autism/02",
+        "/learn/adhd-autism/03",
+        "/learn/adhd-autism/04",
+        "/learn/adhd-autism/05",
+        "/learn/adhd-autism/06",
+        "/learn/adhd-autism/07",
+        "/learn/adhd-autism/08",
+        "/learn/adhd-autism/09",
+        "/learn/adhd-autism/10",
+        "/learn/adhd-autism/11",
+        "/learn/adhd-autism/12",
+        "/learn/adhd-autism/13",
+        "/learn/adhd-autism/14",
+        "/learn/adhd-autism/15",
+        "/learn/adhd-autism/16",
+        "/learn/adhd-autism/17",
+        "/learn/adhd-autism/18",
+        "/learn/adhd-autism/19",
+        "/learn/adhd-autism/20",
+        "/learn/adhd-autism/21",
+        "/learn/adhd-autism/22",
+        "/learn/adhd-autism/23",
+        "/learn/adhd-autism/24",
+        "/learn/adhd-autism/25",
+        "/learn/adhd-autism/26",
+        "/learn/adhd-autism/27",
+        "/learn/adhd-autism/28",
+        "/learn/adhd-autism/29",
+        "/learn/adhd-autism/30",
+        "/learn/adhd-autism/31",
+        "/learn/adhd-autism/32",
+        "/learn/adhd-autism/33",
+        "/learn/adhd-autism/34",
+        "/learn/adhd-autism/35",
+        "/learn/adhd-autism/36",
+        "/learn/adhd-autism/37",
+        "/learn/adhd-autism/38",
+        "/learn/adhd-autism/39",
+        "/learn/adhd-autism/40",
+        "/learn/adhd-autism/41",
+        "/learn/adhd-autism/42",
+        "/learn/adhd-autism/43",
+        "/learn/adhd-autism/44",
+        "/learn/adhd-autism/45",
+        "/learn/adhd-autism/46",
+        "/learn/adhd-autism/47",
+        "/learn/adhd-autism/48",
+        "/learn/adhd-autism/49",
+        "/learn/adhd-autism/50",
+        "/learn/adhd-autism/51",
+        "/learn/adhd-autism/52",
+        "/learn/adhd-autism/53",
+        "/learn/adhd-autism/54",
+        "/learn/adhd-autism/55",
+        "/learn/adhd-autism/56",
+        "/learn/adhd-autism/57",
+        "/learn/adhd-autism/58",
+        "/learn/adhd-autism/59",
+        "/learn/adhd-autism/60"
+      ],
+      "extendedRoutes": []
     }
   ],
   "guideRoutes": [
@@ -18231,7 +19080,7 @@
   ],
   "media": {
     "scope": "All published modern lessons, extended lessons and book guides; excludes decorative brand/art. Legacy repeated scene art is retained but not counted as newly authored topic-specific instruction.",
-    "totalLearningEntries": 1360,
+    "totalLearningEntries": 1420,
     "originalTopicIllustrationsAdded": 4,
     "controllableAnimatedDiagramsAdded": 4,
     "lessonsWithMetadataVerifiedVideo": 9,
@@ -19524,6 +20373,66 @@
       "/learn/statistics/88",
       "/learn/statistics/89",
       "/learn/statistics/90",
+      "/learn/adhd-autism/01",
+      "/learn/adhd-autism/02",
+      "/learn/adhd-autism/03",
+      "/learn/adhd-autism/04",
+      "/learn/adhd-autism/05",
+      "/learn/adhd-autism/06",
+      "/learn/adhd-autism/07",
+      "/learn/adhd-autism/08",
+      "/learn/adhd-autism/09",
+      "/learn/adhd-autism/10",
+      "/learn/adhd-autism/11",
+      "/learn/adhd-autism/12",
+      "/learn/adhd-autism/13",
+      "/learn/adhd-autism/14",
+      "/learn/adhd-autism/15",
+      "/learn/adhd-autism/16",
+      "/learn/adhd-autism/17",
+      "/learn/adhd-autism/18",
+      "/learn/adhd-autism/19",
+      "/learn/adhd-autism/20",
+      "/learn/adhd-autism/21",
+      "/learn/adhd-autism/22",
+      "/learn/adhd-autism/23",
+      "/learn/adhd-autism/24",
+      "/learn/adhd-autism/25",
+      "/learn/adhd-autism/26",
+      "/learn/adhd-autism/27",
+      "/learn/adhd-autism/28",
+      "/learn/adhd-autism/29",
+      "/learn/adhd-autism/30",
+      "/learn/adhd-autism/31",
+      "/learn/adhd-autism/32",
+      "/learn/adhd-autism/33",
+      "/learn/adhd-autism/34",
+      "/learn/adhd-autism/35",
+      "/learn/adhd-autism/36",
+      "/learn/adhd-autism/37",
+      "/learn/adhd-autism/38",
+      "/learn/adhd-autism/39",
+      "/learn/adhd-autism/40",
+      "/learn/adhd-autism/41",
+      "/learn/adhd-autism/42",
+      "/learn/adhd-autism/43",
+      "/learn/adhd-autism/44",
+      "/learn/adhd-autism/45",
+      "/learn/adhd-autism/46",
+      "/learn/adhd-autism/47",
+      "/learn/adhd-autism/48",
+      "/learn/adhd-autism/49",
+      "/learn/adhd-autism/50",
+      "/learn/adhd-autism/51",
+      "/learn/adhd-autism/52",
+      "/learn/adhd-autism/53",
+      "/learn/adhd-autism/54",
+      "/learn/adhd-autism/55",
+      "/learn/adhd-autism/56",
+      "/learn/adhd-autism/57",
+      "/learn/adhd-autism/58",
+      "/learn/adhd-autism/59",
+      "/learn/adhd-autism/60",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -20882,6 +21791,66 @@
       "/learn/statistics/88",
       "/learn/statistics/89",
       "/learn/statistics/90",
+      "/learn/adhd-autism/01",
+      "/learn/adhd-autism/02",
+      "/learn/adhd-autism/03",
+      "/learn/adhd-autism/04",
+      "/learn/adhd-autism/05",
+      "/learn/adhd-autism/06",
+      "/learn/adhd-autism/07",
+      "/learn/adhd-autism/08",
+      "/learn/adhd-autism/09",
+      "/learn/adhd-autism/10",
+      "/learn/adhd-autism/11",
+      "/learn/adhd-autism/12",
+      "/learn/adhd-autism/13",
+      "/learn/adhd-autism/14",
+      "/learn/adhd-autism/15",
+      "/learn/adhd-autism/16",
+      "/learn/adhd-autism/17",
+      "/learn/adhd-autism/18",
+      "/learn/adhd-autism/19",
+      "/learn/adhd-autism/20",
+      "/learn/adhd-autism/21",
+      "/learn/adhd-autism/22",
+      "/learn/adhd-autism/23",
+      "/learn/adhd-autism/24",
+      "/learn/adhd-autism/25",
+      "/learn/adhd-autism/26",
+      "/learn/adhd-autism/27",
+      "/learn/adhd-autism/28",
+      "/learn/adhd-autism/29",
+      "/learn/adhd-autism/30",
+      "/learn/adhd-autism/31",
+      "/learn/adhd-autism/32",
+      "/learn/adhd-autism/33",
+      "/learn/adhd-autism/34",
+      "/learn/adhd-autism/35",
+      "/learn/adhd-autism/36",
+      "/learn/adhd-autism/37",
+      "/learn/adhd-autism/38",
+      "/learn/adhd-autism/39",
+      "/learn/adhd-autism/40",
+      "/learn/adhd-autism/41",
+      "/learn/adhd-autism/42",
+      "/learn/adhd-autism/43",
+      "/learn/adhd-autism/44",
+      "/learn/adhd-autism/45",
+      "/learn/adhd-autism/46",
+      "/learn/adhd-autism/47",
+      "/learn/adhd-autism/48",
+      "/learn/adhd-autism/49",
+      "/learn/adhd-autism/50",
+      "/learn/adhd-autism/51",
+      "/learn/adhd-autism/52",
+      "/learn/adhd-autism/53",
+      "/learn/adhd-autism/54",
+      "/learn/adhd-autism/55",
+      "/learn/adhd-autism/56",
+      "/learn/adhd-autism/57",
+      "/learn/adhd-autism/58",
+      "/learn/adhd-autism/59",
+      "/learn/adhd-autism/60",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -33843,6 +34812,606 @@
       {
         "key": "statistics/90",
         "route": "/learn/statistics/90",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/01",
+        "route": "/learn/adhd-autism/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/02",
+        "route": "/learn/adhd-autism/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/03",
+        "route": "/learn/adhd-autism/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/04",
+        "route": "/learn/adhd-autism/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/05",
+        "route": "/learn/adhd-autism/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/06",
+        "route": "/learn/adhd-autism/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/07",
+        "route": "/learn/adhd-autism/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/08",
+        "route": "/learn/adhd-autism/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/09",
+        "route": "/learn/adhd-autism/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/10",
+        "route": "/learn/adhd-autism/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/11",
+        "route": "/learn/adhd-autism/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/12",
+        "route": "/learn/adhd-autism/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/13",
+        "route": "/learn/adhd-autism/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/14",
+        "route": "/learn/adhd-autism/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/15",
+        "route": "/learn/adhd-autism/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/16",
+        "route": "/learn/adhd-autism/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/17",
+        "route": "/learn/adhd-autism/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/18",
+        "route": "/learn/adhd-autism/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/19",
+        "route": "/learn/adhd-autism/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/20",
+        "route": "/learn/adhd-autism/20",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/21",
+        "route": "/learn/adhd-autism/21",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/22",
+        "route": "/learn/adhd-autism/22",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/23",
+        "route": "/learn/adhd-autism/23",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/24",
+        "route": "/learn/adhd-autism/24",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/25",
+        "route": "/learn/adhd-autism/25",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/26",
+        "route": "/learn/adhd-autism/26",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/27",
+        "route": "/learn/adhd-autism/27",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/28",
+        "route": "/learn/adhd-autism/28",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/29",
+        "route": "/learn/adhd-autism/29",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/30",
+        "route": "/learn/adhd-autism/30",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/31",
+        "route": "/learn/adhd-autism/31",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/32",
+        "route": "/learn/adhd-autism/32",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/33",
+        "route": "/learn/adhd-autism/33",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/34",
+        "route": "/learn/adhd-autism/34",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/35",
+        "route": "/learn/adhd-autism/35",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/36",
+        "route": "/learn/adhd-autism/36",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/37",
+        "route": "/learn/adhd-autism/37",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/38",
+        "route": "/learn/adhd-autism/38",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/39",
+        "route": "/learn/adhd-autism/39",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/40",
+        "route": "/learn/adhd-autism/40",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/41",
+        "route": "/learn/adhd-autism/41",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/42",
+        "route": "/learn/adhd-autism/42",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/43",
+        "route": "/learn/adhd-autism/43",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/44",
+        "route": "/learn/adhd-autism/44",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/45",
+        "route": "/learn/adhd-autism/45",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/46",
+        "route": "/learn/adhd-autism/46",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/47",
+        "route": "/learn/adhd-autism/47",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/48",
+        "route": "/learn/adhd-autism/48",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/49",
+        "route": "/learn/adhd-autism/49",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/50",
+        "route": "/learn/adhd-autism/50",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/51",
+        "route": "/learn/adhd-autism/51",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/52",
+        "route": "/learn/adhd-autism/52",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/53",
+        "route": "/learn/adhd-autism/53",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/54",
+        "route": "/learn/adhd-autism/54",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/55",
+        "route": "/learn/adhd-autism/55",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/56",
+        "route": "/learn/adhd-autism/56",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/57",
+        "route": "/learn/adhd-autism/57",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/58",
+        "route": "/learn/adhd-autism/58",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/59",
+        "route": "/learn/adhd-autism/59",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "adhd-autism/60",
+        "route": "/learn/adhd-autism/60",
         "newTopicIllustration": false,
         "newControllableAnimation": false,
         "videoId": null,
