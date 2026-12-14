@@ -6,8 +6,8 @@ import path from "node:path";
  *
  * Drop image files into `public/art/` or `public/photography/` and they appear on
  * the homepage automatically: no code change needed. Optional per-file wording
- * (title, alt text, caption) lives in `src/data/gallery.json`; anything not listed
- * there still appears, with a caption derived from its filename.
+ * (title and alt text) lives in `src/data/gallery.json`; anything not listed
+ * there still appears, with readable alt text derived from its filename.
  *
  * Alt text is required for an accessible gallery, so every image gets one: either
  * the wording you supply, or the filename turned into readable words. Alt text is
@@ -18,7 +18,6 @@ export type GalleryImage = {
   src: string;
   alt: string;
   title: string;
-  caption: string;
   kind: "art" | "photography";
   /**
    * The photograph's own pixel size, when it can be read from the file's header.
@@ -30,7 +29,7 @@ export type GalleryImage = {
   size: { width: number; height: number } | null;
 };
 
-type Wording = { title?: string; alt?: string; caption?: string };
+type Wording = { title?: string; alt?: string };
 type GalleryWording = Partial<Record<"art" | "photography", Record<string, Wording>>>;
 
 const IMAGE_PATTERN = /\.(jpe?g|png|webp|avif|gif)$/i;
@@ -131,7 +130,6 @@ export function readGallery(kind: "art" | "photography"): GalleryImage[] {
         src: `/${kind}/${name.split("/").map(encodeURIComponent).join("/")}`,
         alt: entry.alt ?? entry.title ?? fallback,
         title: entry.title ?? fallback,
-        caption: entry.caption ?? "",
         kind,
         size: readImageSize(path.join(directory, name)),
       } satisfies GalleryImage;

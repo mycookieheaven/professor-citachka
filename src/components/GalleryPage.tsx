@@ -11,6 +11,5 @@ export function GalleryPage({ title, note, images }: { title: string; note: stri
           right space before the picture arrives instead of the page jumping. */}
       <img src={image.src} alt={image.alt} width={image.size?.width} height={image.size?.height} loading="lazy" decoding="async" />
     </a>
-    {image.caption ? <p className="gallery-caption">{image.caption}</p> : null}
   </li>)}</ul> : <p className="home-empty">The room is waiting for its pictures.</p>}<Link className="secondary-action" href="/">Back to cookieheaven</Link></section></div></main>;
 }
