@@ -382,9 +382,9 @@
      No glow: the pink is a flat fill, and a single cream edge underneath it lifts
      the letters off the dough without lighting them up. */
   color: #ff2e8d;
-  text-shadow:
-    0 2px 0 rgba(255, 250, 224, 0.92),
-    0 5px 16px rgba(183, 24, 100, 0.16);
+  /* A solid cream edge only. No blur, no halo, no glow: the letters are flat pink
+     and the shadow is one step of depth so they sit on the dough. */
+  text-shadow: 0 2px 0 rgba(255, 250, 224, 0.92);
 }
 
 /* The homepage wordmark, and only the homepage wordmark: a bubble face with an
@@ -399,48 +399,17 @@
   font-weight: 400;
   -webkit-text-stroke: clamp(1.4px, 0.5vw, 7px) #5c0b2c;
   paint-order: stroke fill;
-  text-shadow:
-    0 3px 0 rgba(255, 250, 224, 0.95),
-    0 7px 18px rgba(92, 11, 44, 0.22);
+  text-shadow: 0 3px 0 rgba(255, 250, 224, 0.95);
 }
 
-/* The title's letters, lit one at a time.
-   Each letter carries its own index, so one animation with a per-letter delay
-   becomes a wave that travels the words. Nothing changes colour in the resting
-   state: the letters are pink, and hover sends a bright pulse along them. Only
-   the text itself triggers it, not the full-width band the title sits in. */
+/* The title is split into spans so the accessible name is still one string and the
+   letters can be spaced by the face itself. Nothing animates them: the wordmark is
+   flat pink, with no pulse, no sheen and no glow. */
 .home-title-text { display: inline-block; }
 .home-title-letter { display: inline-block; }
 
-@media (hover: hover) {
-  .home-title-text:hover .home-title-letter {
-    animation: title-letter-light calc(var(--title-letters, 13) * 82ms) linear infinite;
-    animation-delay: calc(var(--letter-index, 0) * 82ms);
-  }
-}
-
-/* The pulse is a lighter pink travelling along the words, not a glow: the point
-   is that a letter lifts, the way a serif catches light, not that it ignites. */
-@keyframes title-letter-light {
-  0%, 100% {
-    color: #ff2e8d;
-    text-shadow:
-      0 2px 0 rgba(255, 250, 224, 0.92),
-      0 5px 16px rgba(183, 24, 100, 0.16);
-  }
-  5% {
-    color: #ff70b5;
-    text-shadow:
-      0 2px 0 rgba(255, 252, 236, 0.98),
-      0 6px 18px rgba(183, 24, 100, 0.2);
-  }
-  12% {
-    color: #ff2e8d;
-    text-shadow:
-      0 2px 0 rgba(255, 250, 224, 0.92),
-      0 5px 16px rgba(183, 24, 100, 0.16);
-  }
-}
+/* The wordmark stays flat pink. There is no hover pulse and no travelling light:
+   the title is a title, not an effect. */
 
 .home-lede {
   max-width: 60ch;
@@ -895,10 +864,6 @@ html[data-motion="calm"] .pixel-cat-tail { animation: cat-tail-wag 780ms steps(4
 html[data-motion="calm"] .pixel-smile-cookie { animation: smile-cookie-bob 3.8s ease-in-out infinite !important; }
 html[data-motion="calm"] .home-cat-lane { animation: home-cat-patrol-cross 44s linear infinite !important; }
 html[data-motion="calm"] .home .cat-sprite { animation: cat-paws 520ms steps(4) infinite !important; }
-html[data-motion="calm"] .home-title-text:hover .home-title-letter {
-  animation: title-letter-light calc(var(--title-letters, 13) * 82ms) linear infinite !important;
-  animation-delay: calc(var(--letter-index, 0) * 82ms) !important;
-}
 
 /* Lively adds the faster, brighter layers. Calm keeps only the slow glitter, which
    is movement you notice without being asked to watch it. */
@@ -938,7 +903,6 @@ html[data-motion="lively"] .home h2 {
    The glitter is left visible but static, so the page is still pink and sparkling
    rather than simply stripped. */
 @media (prefers-reduced-motion: reduce) {
-  .home-title-text:hover .home-title-letter { animation: none; }
 
   .home,
   .home::before,

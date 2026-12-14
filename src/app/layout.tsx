@@ -12,7 +12,6 @@ import "./mobile.css";
 import "./liveliness.css";
 import {CookieBootScreen} from "@/components/CookieBootScreen";
 import {StudyCelebration} from "@/components/StudyCelebration";
-import { PinkGlitterCursor } from "@/components/PinkGlitterCursor";
 import { AmbientField } from "@/components/AmbientField";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { SiteChrome } from "@/components/SiteChrome";
@@ -120,7 +119,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteChrome />
         <SiteNavigation />
         <StudyCelebration />
-        <PinkGlitterCursor />
         {children}
         <ReadAloudControls targetSelector=".learning-article,.lesson-article" />
       </body>

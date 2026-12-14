@@ -109,15 +109,6 @@ describe("the cost of the motion", () => {
     expect(rule(landing, ".pixel-cookie-field")).toMatch(/contain:\s*paint/);
   });
 
-  it("keeps the pointer off React: it is moved by the animation frame", () => {
-    const cursor = readFileSync("src/components/PinkGlitterCursor.tsx", "utf8");
-    /* A composited transform, never left/top, and no render per event. */
-    expect(cursor).toMatch(/node\.style\.transform = `translate3d/);
-    expect(cursor).not.toMatch(/style\.left =/);
-    /* No setState in the pointermove handler itself. */
-    const handler = cursor.slice(cursor.indexOf("const onMove"), cursor.indexOf("const onLeave"));
-    expect(handler).not.toMatch(/setPosition/);
-  });
 });
 
 describe("the smiling cookie", () => {
@@ -157,9 +148,10 @@ describe("Calm mode", () => {
     for (const line of rules.filter((line) => line.endsWith("}"))) expect(line).toContain("!important");
   });
 
-  it("keeps the cat walking and the letters lighting up", () => {
+  it("keeps the cat walking, and keeps the title still", () => {
     expect(calm(landing).join("\n")).toMatch(/\.home .cat-sprite \{ animation: cat-paws 520ms steps\(4\) infinite !important/);
-    expect(calm(landing).join("\n")).toMatch(/\.home-title-text:hover \.home-title-letter \{/);
+    /* The wordmark is flat pink now, in Calm and in Lively alike. */
+    expect(calm(landing).join("\n")).not.toMatch(/\.home-title-text:hover \.home-title-letter/);
     expect(calm(bootCss).join("\n")).toMatch(/#cookie-boot \.cat-sprite \{ animation: cat-paws/);
   });
 

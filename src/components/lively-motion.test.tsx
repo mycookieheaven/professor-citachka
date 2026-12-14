@@ -76,7 +76,7 @@ describe('lively stylesheet', () => {
       .map((rule) => rule.selector.slice(0, 70));
     expect(unscoped).toEqual([]);
     /* And there is real motion to scope, so the assertion above is not vacuous. */
-    expect(rules.filter((rule) => /(^|[^-\w])animation\s*:/.test(rule.body)).length).toBeGreaterThanOrEqual(8);
+    expect(rules.filter((rule) => /(^|[^-\w])animation\s*:/.test(rule.body)).length).toBeGreaterThanOrEqual(7);
   });
 
   it('keeps the compositor rules this project paid for', () => {

@@ -26,30 +26,9 @@
   will-change: transform;
 }
 
-/* A soft warm glow that follows the pointer. Decoration only, never interactive. */
-.pointer-glow {
-  position: fixed;
-  left: 0;
-  top: 0;
-  width: 360px;
-  height: 360px;
-  z-index: 1;
-  border-radius: 50%;
-  pointer-events: none;
-  opacity: 0;
-  background: radial-gradient(circle, rgba(255, 122, 190, 0.15), rgba(255, 122, 190, 0) 70%);
-  transform: translate3d(calc(var(--px, 50vw) - 180px), calc(var(--py, 50vh) - 180px), 0);
-  transition: opacity 0.5s ease;
-  will-change: transform;
-}
-
-html[data-motion="lively"] .pointer-glow[data-pointer-glow="on"] {
-  opacity: 1;
-}
-
-@media (pointer: coarse) {
-  .pointer-glow { display: none; }
-}
+/* Nothing on the site follows the pointer. A follower cannot keep up with the native
+   cursor, which is exactly what made the mouse feel slow, so there is only the real
+   cursor and the reading progress line. */
 
 /* Hover and press feedback that works in both modes: these are small state changes
    rather than movement, so a Calm reader still gets a visible response to a tap. */
@@ -159,7 +138,6 @@ html[data-motion="lively"] .primary-nav a:focus-visible::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pointer-glow { display: none; }
   html[data-motion="lively"] .learning-panel,
   html[data-motion="lively"] .subject-row,
   html[data-motion="lively"] .gallery-item {

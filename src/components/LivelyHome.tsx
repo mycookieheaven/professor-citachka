@@ -71,36 +71,9 @@ export function LivelyHome() {
     };
   }, []);
 
-  useEffect(() => {
-    const glow = document.querySelector<HTMLElement>("[data-pointer-glow]");
-    if (!glow) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    if (window.matchMedia("(pointer: coarse)").matches) return;
-    let frame = 0;
-    let x = 0;
-    let y = 0;
-    const paint = () => {
-      frame = 0;
-      document.documentElement.style.setProperty("--px", `${x}px`);
-      document.documentElement.style.setProperty("--py", `${y}px`);
-      glow.dataset.pointerGlow = "on";
-    };
-    const onMove = (event: PointerEvent) => {
-      x = event.clientX;
-      y = event.clientY;
-      if (!frame) frame = requestAnimationFrame(paint);
-    };
-    window.addEventListener("pointermove", onMove, { passive: true });
-    return () => {
-      window.removeEventListener("pointermove", onMove);
-      if (frame) cancelAnimationFrame(frame);
-    };
-  }, []);
-
   return (
     <>
       <div className="site-progress" data-scroll-progress aria-hidden="true" />
-      <div className="pointer-glow" data-pointer-glow aria-hidden="true" />
     </>
   );
 }

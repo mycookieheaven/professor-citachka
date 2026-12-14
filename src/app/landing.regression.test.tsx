@@ -61,15 +61,20 @@ describe("the sections tab", () => {
 });
 
 describe("the title's letters", () => {
-  it("light one at a time on hover, and only over the words themselves", () => {
-    expect(css).toMatch(/\.home-title-text:hover \.home-title-letter \{/);
-    expect(css).toMatch(/animation-delay:\s*calc\(var\(--letter-index, 0\) \* 82ms\)/);
+  /* The owner asked for a flat pink wordmark and no neon. That means no hover pulse,
+     no travelling light and no blurred halo behind the letters. The letters are still
+     separate spans, because the accessible name and the face spacing depend on it. */
+  it("do not light up, travel or glow on hover", () => {
+    expect(css).not.toMatch(/\.home-title-text:hover \.home-title-letter/);
+    expect(css).not.toContain("title-letter-light");
     expect(rule(css, ".home-title-text")).toMatch(/display:\s*inline-block/);
   });
 
-  it("stay still for a reader who asked for no motion", () => {
-    const reduced = css.slice(css.indexOf("@media (prefers-reduced-motion: reduce)"));
-    expect(reduced).toMatch(/\.home-title-text:hover \.home-title-letter \{ animation: none; \}/);
+  it("carry one flat cream edge and no blurred shadow", () => {
+    const title = rule(css, ".home h1");
+    expect(title).toMatch(/color:\s*#ff2e8d/);
+    expect(title).toMatch(/text-shadow:\s*0 2px 0/);
+    expect(title).not.toMatch(/text-shadow:[^;]*\b\d+px\s+\d+px/);
   });
 });
 
