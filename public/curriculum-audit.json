@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:10:09.740Z",
+  "generatedAt": "2026-12-15T03:40:35.959Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
     "departments": 16,

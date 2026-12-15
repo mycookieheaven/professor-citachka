@@ -103,9 +103,12 @@ describe("the cost of the motion", () => {
     expect(rule(landing, ".home")).not.toMatch(/animation:/);
   });
 
-  it("gives the floating cookies one shadow each, not two", () => {
+  it("gives the floating cookies no glow, and keeps them in a paint container", () => {
+    /* The cookies used to carry a warm halo. The owner asked for no neon on the site,
+       so the filter is gone: pixel art reads through its shape, not through a glow. */
     const cookie = rule(landing, ".pixel-cookie");
-    expect((cookie.match(/drop-shadow/g) ?? []).length).toBe(1);
+    expect(cookie).not.toMatch(/drop-shadow\(0 0/);
+    expect(cookie).not.toMatch(/filter:\s*drop-shadow/);
     expect(rule(landing, ".pixel-cookie-field")).toMatch(/contain:\s*paint/);
   });
 

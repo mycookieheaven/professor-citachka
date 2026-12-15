@@ -228,7 +228,6 @@
   background: url("/images/pixel-cookie.svg") center / contain no-repeat;
   image-rendering: pixelated;
   /* One shadow, not two: this element is duplicated thirty times and animates. */
-  filter: drop-shadow(0 0 9px rgba(255, 200, 120, 0.62));
   animation: pixel-cookie-float 11s ease-in-out infinite;
   will-change: translate, rotate;
 }
@@ -246,7 +245,6 @@
   width: clamp(122px, 17vw, 202px);
   align-self: end;
   margin: 0 -26px 2px 0;
-  filter: drop-shadow(0 0 16px rgba(168, 255, 69, 0.42));
   animation: pixel-cat-watch 2.8s steps(2, end) infinite;
 }
 .pixel-cat-guardian img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
@@ -426,7 +424,6 @@
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--pink-pale);
-  text-shadow: 0 0 14px rgba(255, 61, 154, 0.55);
 }
 
 .home-actions {
@@ -594,9 +591,8 @@
   line-height: 1.12;
   letter-spacing: -0.02em;
   color: #fff6fc;
-  text-shadow:
-    0 0 16px rgba(255, 61, 154, 0.7),
-    0 0 42px rgba(255, 61, 154, 0.35);
+  /* Flat text. No halo behind section titles. */
+  text-shadow: none;
 }
 
 .home-section p {
@@ -877,27 +873,7 @@ html[data-motion="lively"] .home::after {
   animation-duration: 23s, 4.2s;
 }
 
-html[data-motion="lively"] .home h1,
-html[data-motion="lively"] .home h2 {
-  animation: pink-title-pulse 5.5s ease-in-out infinite;
-}
 
-@keyframes pink-title-pulse {
-  0%, 100% {
-    text-shadow:
-      0 0 3px #fff3aa,
-      0 0 22px rgba(255, 24, 132, 0.9),
-      0 0 46px rgba(255, 61, 154, 0.64),
-      0 0 92px rgba(183, 24, 100, 0.4);
-  }
-  50% {
-    text-shadow:
-      0 0 6px #fff8dc,
-      0 0 34px rgba(255, 122, 192, 1),
-      0 0 74px rgba(255, 61, 154, 0.85),
-      0 0 132px rgba(255, 24, 132, 0.6);
-  }
-}
 
 /* The reader's OS setting is the final word: no animation reaches them at all.
    The glitter is left visible but static, so the page is still pink and sparkling

@@ -13,11 +13,10 @@ body { isolation:isolate; background:#8b365f; }
 /* All departments and lessons share plain rose pink; only / mounts wallpaper. */
 .subject-room-page,.lesson-page,.veterinary-lesson-page,.learning-page {background:#8b365f;}
 .world-quote-banner {position:relative;z-index:30;min-height:78px;display:flex;align-items:center;justify-content:center;gap:18px;padding:14px 24px;background:linear-gradient(115deg,#5c123e,#81224f,#551237);border-bottom:1px solid #f3acd4;box-shadow:0 5px 30px #ec4a9e25;text-align:center;}
-.world-quote-banner p {margin:0;color:#ffd4ec;font-size:clamp(19px,2.2vw,25px);font-weight:900;line-height:1.5;text-shadow:0 0 12px #ff60b54d;animation:quote-shimmer 8s ease-in-out infinite;}
+.world-quote-banner p {margin:0;color:#ffd4ec;font-size:clamp(19px,2.2vw,25px);font-weight:900;line-height:1.5;}
 .quote-sparkle {color:#ffe6f5;animation:soft-float 7s ease-in-out infinite;font-size:24px;}
-@keyframes quote-shimmer {0%,100%{text-shadow:0 0 8px #ff60b533;}50%{text-shadow:0 0 16px #ff9ed27a;}}
 @keyframes soft-float {0%,100%{transform:translateY(0);}50%{transform:translateY(-5px);}}
-.reader-brand {display:block;width:64px;height:64px;flex:0 0 64px;color:#ffc5e3;filter:drop-shadow(0 2px 8px #ff73bb25);}
+.reader-brand {display:block;width:64px;height:64px;flex:0 0 64px;color:#ffc5e3;}
 .sidebar {top:78px;overflow-y:auto;background:#39112fe8;padding:24px 18px;}
 .sidebar .brand {gap:9px;}.sidebar .brand strong {font-size:19px;font-weight:900;}.sidebar .brand div>span{font-size:15px;letter-spacing:0;text-transform:none;color:#f8c6e3;}
 .primary-nav {margin-top:22px;}.primary-nav a {min-height:47px;font-size:18px;padding-block:8px;}.sidebar-note {margin-top:24px;}.sidebar-note p{font-size:17px;}.sidebar-note blockquote{font-size:18px;}

@@ -13,7 +13,8 @@ import { useEffect } from "react";
  *
  * This component owns the same attribute on those routes, reading the same storage key
  * so a reader who chose Calm anywhere keeps Calm everywhere. It also draws two pieces
- * of feedback that work on any page: a scroll progress line and a soft pointer glow.
+ * of feedback that work on any page: a reading progress line. Nothing here follows
+ * the pointer, because a follower cannot keep up with the native cursor.
  *
  * Everything here is opt out by construction. Reduced motion sets calm and removes the
  * glow; a browser without JavaScript never runs this file and keeps the shipped calm
