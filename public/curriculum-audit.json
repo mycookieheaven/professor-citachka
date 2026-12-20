@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:19:53.785Z",
+  "generatedAt": "2026-12-20T06:38:16.001Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
     "departments": 21,
@@ -20,7 +20,7 @@
     "literatureOpeningGuides": 4,
     "deeplyExpandedThisRevision": 1470,
     "modernLessonsNotDeeplyExpandedThisRevision": 0,
-    "newlyAuthoredDepthWords": 1082343
+    "newlyAuthoredDepthWords": 1113667
   },
   "subjects": [
     {
@@ -19453,47 +19453,47 @@
           "id": "01",
           "title": "Running Python: the interpreter, the REPL and scripts",
           "route": "/learn/python/01",
-          "addedWords": 535,
-          "readings": 2,
+          "addedWords": 865,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "02",
           "title": "Values, types and variables: names bound to objects",
           "route": "/learn/python/02",
-          "addedWords": 545,
-          "readings": 2,
+          "addedWords": 843,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "03",
           "title": "Strings, characters and formatted output",
           "route": "/learn/python/03",
-          "addedWords": 526,
-          "readings": 2,
+          "addedWords": 815,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "04",
           "title": "Lists, tuples and slicing",
           "route": "/learn/python/04",
-          "addedWords": 552,
-          "readings": 2,
+          "addedWords": 884,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "05",
           "title": "Dictionaries and sets",
           "route": "/learn/python/05",
-          "addedWords": 561,
-          "readings": 2,
+          "addedWords": 837,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "06",
           "title": "Booleans, comparisons and if statements",
           "route": "/learn/python/06",
-          "addedWords": 547,
+          "addedWords": 808,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19501,7 +19501,7 @@
           "id": "07",
           "title": "Loops: for, while and controlling iteration",
           "route": "/learn/python/07",
-          "addedWords": 554,
+          "addedWords": 781,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19509,7 +19509,7 @@
           "id": "08",
           "title": "Writing functions: parameters, arguments and return values",
           "route": "/learn/python/08",
-          "addedWords": 565,
+          "addedWords": 807,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19517,7 +19517,7 @@
           "id": "09",
           "title": "Errors, exceptions and reading a traceback",
           "route": "/learn/python/09",
-          "addedWords": 555,
+          "addedWords": 826,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19525,15 +19525,15 @@
           "id": "10",
           "title": "Modules, packages and the standard library",
           "route": "/learn/python/10",
-          "addedWords": 541,
-          "readings": 2,
+          "addedWords": 784,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "11",
           "title": "Classes and objects: attributes, methods and initialization",
           "route": "/learn/python/11",
-          "addedWords": 500,
+          "addedWords": 824,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19541,7 +19541,7 @@
           "id": "12",
           "title": "Data classes and value objects",
           "route": "/learn/python/12",
-          "addedWords": 519,
+          "addedWords": 834,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19549,39 +19549,39 @@
           "id": "13",
           "title": "Iterators and generators",
           "route": "/learn/python/13",
-          "addedWords": 550,
-          "readings": 2,
+          "addedWords": 848,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "14",
           "title": "Comprehensions and the functional tools",
           "route": "/learn/python/14",
-          "addedWords": 552,
-          "readings": 2,
+          "addedWords": 852,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "15",
           "title": "Context managers and the with statement",
           "route": "/learn/python/15",
-          "addedWords": 498,
-          "readings": 2,
+          "addedWords": 925,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "16",
           "title": "Files, paths, text encodings and JSON",
           "route": "/learn/python/16",
-          "addedWords": 520,
-          "readings": 2,
+          "addedWords": 924,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "17",
           "title": "Testing your code with pytest",
           "route": "/learn/python/17",
-          "addedWords": 528,
+          "addedWords": 869,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19589,24 +19589,24 @@
           "id": "18",
           "title": "Virtual environments, pip and project packaging",
           "route": "/learn/python/18",
-          "addedWords": 526,
-          "readings": 2,
+          "addedWords": 855,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "19",
           "title": "Working with HTTP and web APIs",
           "route": "/learn/python/19",
-          "addedWords": 570,
-          "readings": 1,
+          "addedWords": 846,
+          "readings": 2,
           "textStudySequence": true
         },
         {
           "id": "20",
           "title": "Debugging and a working capstone program",
           "route": "/learn/python/20",
-          "addedWords": 571,
-          "readings": 2,
+          "addedWords": 824,
+          "readings": 3,
           "textStudySequence": true
         }
       ],
@@ -19750,15 +19750,15 @@
           "id": "01",
           "title": "What a compiler does: preprocessing, translation and linking",
           "route": "/learn/cpp/01",
-          "addedWords": 498,
-          "readings": 2,
+          "addedWords": 856,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "02",
           "title": "Compiling your first program and reading compiler errors",
           "route": "/learn/cpp/02",
-          "addedWords": 541,
+          "addedWords": 830,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19766,7 +19766,7 @@
           "id": "03",
           "title": "Fundamental types, variables and initialization",
           "route": "/learn/cpp/03",
-          "addedWords": 540,
+          "addedWords": 818,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19774,7 +19774,7 @@
           "id": "04",
           "title": "Arithmetic, operators and type conversions",
           "route": "/learn/cpp/04",
-          "addedWords": 522,
+          "addedWords": 803,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19782,7 +19782,7 @@
           "id": "05",
           "title": "Control flow: if, switch and loops",
           "route": "/learn/cpp/05",
-          "addedWords": 535,
+          "addedWords": 879,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19790,15 +19790,15 @@
           "id": "06",
           "title": "Functions, parameters and overloading",
           "route": "/learn/cpp/06",
-          "addedWords": 530,
-          "readings": 2,
+          "addedWords": 850,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "07",
           "title": "Headers, source files and separate compilation",
           "route": "/learn/cpp/07",
-          "addedWords": 523,
+          "addedWords": 858,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19806,7 +19806,7 @@
           "id": "08",
           "title": "References, const and argument passing",
           "route": "/learn/cpp/08",
-          "addedWords": 497,
+          "addedWords": 873,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19814,15 +19814,15 @@
           "id": "09",
           "title": "std::string, std::vector and std::array",
           "route": "/learn/cpp/09",
-          "addedWords": 510,
-          "readings": 2,
+          "addedWords": 797,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "10",
           "title": "Structs, enums and user-defined types",
           "route": "/learn/cpp/10",
-          "addedWords": 534,
+          "addedWords": 881,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19830,7 +19830,7 @@
           "id": "11",
           "title": "Classes, constructors and encapsulation",
           "route": "/learn/cpp/11",
-          "addedWords": 519,
+          "addedWords": 841,
           "readings": 2,
           "textStudySequence": true
         },
@@ -19838,72 +19838,72 @@
           "id": "12",
           "title": "Object lifetimes, RAII and destructors",
           "route": "/learn/cpp/12",
-          "addedWords": 518,
-          "readings": 2,
+          "addedWords": 799,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "13",
           "title": "Copying, moving and the rule of zero, three and five",
           "route": "/learn/cpp/13",
-          "addedWords": 534,
-          "readings": 2,
+          "addedWords": 863,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "14",
           "title": "Inheritance, virtual functions and polymorphism",
           "route": "/learn/cpp/14",
-          "addedWords": 534,
-          "readings": 2,
+          "addedWords": 874,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "15",
           "title": "Templates and generic programming",
           "route": "/learn/cpp/15",
-          "addedWords": 520,
-          "readings": 2,
+          "addedWords": 856,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "16",
           "title": "STL containers, iterators and ranges",
           "route": "/learn/cpp/16",
-          "addedWords": 566,
-          "readings": 2,
+          "addedWords": 845,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "17",
           "title": "STL algorithms, lambdas and function objects",
           "route": "/learn/cpp/17",
-          "addedWords": 556,
-          "readings": 2,
+          "addedWords": 865,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "18",
           "title": "Smart pointers and ownership",
           "route": "/learn/cpp/18",
-          "addedWords": 549,
-          "readings": 2,
+          "addedWords": 812,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "19",
           "title": "Exceptions and error handling",
           "route": "/learn/cpp/19",
-          "addedWords": 567,
-          "readings": 2,
+          "addedWords": 771,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "20",
           "title": "Build systems, CMake and a worked project",
           "route": "/learn/cpp/20",
-          "addedWords": 555,
-          "readings": 2,
+          "addedWords": 764,
+          "readings": 3,
           "textStudySequence": true
         }
       ],
@@ -20047,7 +20047,7 @@
           "id": "01",
           "title": "What Unix is: history, philosophy and the family tree",
           "route": "/learn/unix/01",
-          "addedWords": 543,
+          "addedWords": 923,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20055,7 +20055,7 @@
           "id": "02",
           "title": "Everything is a file: the filesystem hierarchy",
           "route": "/learn/unix/02",
-          "addedWords": 520,
+          "addedWords": 888,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20063,7 +20063,7 @@
           "id": "03",
           "title": "Paths, navigation and the core file commands",
           "route": "/learn/unix/03",
-          "addedWords": 536,
+          "addedWords": 932,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20071,7 +20071,7 @@
           "id": "04",
           "title": "Permissions, ownership and modes",
           "route": "/learn/unix/04",
-          "addedWords": 562,
+          "addedWords": 929,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20079,31 +20079,31 @@
           "id": "05",
           "title": "Processes, process IDs and the process tree",
           "route": "/learn/unix/05",
-          "addedWords": 568,
-          "readings": 2,
+          "addedWords": 860,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "06",
           "title": "Standard input, output, error and redirection",
           "route": "/learn/unix/06",
-          "addedWords": 513,
-          "readings": 1,
+          "addedWords": 857,
+          "readings": 2,
           "textStudySequence": true
         },
         {
           "id": "07",
           "title": "Pipes and filters: composing small tools",
           "route": "/learn/unix/07",
-          "addedWords": 529,
-          "readings": 2,
+          "addedWords": 878,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "08",
           "title": "The shell: quoting, expansion and command lines",
           "route": "/learn/unix/08",
-          "addedWords": 498,
+          "addedWords": 871,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20111,15 +20111,15 @@
           "id": "09",
           "title": "Environment variables, startup files and configuration",
           "route": "/learn/unix/09",
-          "addedWords": 520,
-          "readings": 2,
+          "addedWords": 854,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "10",
           "title": "Manual pages and documentation",
           "route": "/learn/unix/10",
-          "addedWords": 512,
+          "addedWords": 840,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20127,7 +20127,7 @@
           "id": "11",
           "title": "Searching text with grep and regular expressions",
           "route": "/learn/unix/11",
-          "addedWords": 525,
+          "addedWords": 845,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20135,7 +20135,7 @@
           "id": "12",
           "title": "The stream editor sed",
           "route": "/learn/unix/12",
-          "addedWords": 481,
+          "addedWords": 848,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20143,7 +20143,7 @@
           "id": "13",
           "title": "Awk: records, fields and reports",
           "route": "/learn/unix/13",
-          "addedWords": 534,
+          "addedWords": 848,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20151,7 +20151,7 @@
           "id": "14",
           "title": "Finding files: find, xargs and traversal",
           "route": "/learn/unix/14",
-          "addedWords": 529,
+          "addedWords": 834,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20159,15 +20159,15 @@
           "id": "15",
           "title": "Writing shell scripts: variables, tests and control flow",
           "route": "/learn/unix/15",
-          "addedWords": 545,
-          "readings": 2,
+          "addedWords": 854,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "16",
           "title": "Shell functions, arguments and reusable scripts",
           "route": "/learn/unix/16",
-          "addedWords": 538,
+          "addedWords": 800,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20175,15 +20175,15 @@
           "id": "17",
           "title": "Job control, signals and background work",
           "route": "/learn/unix/17",
-          "addedWords": 533,
-          "readings": 2,
+          "addedWords": 870,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "18",
           "title": "Scheduling with cron, at and timers",
           "route": "/learn/unix/18",
-          "addedWords": 534,
+          "addedWords": 870,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20191,7 +20191,7 @@
           "id": "19",
           "title": "Archives, compression and checksums",
           "route": "/learn/unix/19",
-          "addedWords": 531,
+          "addedWords": 872,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20199,8 +20199,8 @@
           "id": "20",
           "title": "SSH, remote work and a text-processing capstone",
           "route": "/learn/unix/20",
-          "addedWords": 549,
-          "readings": 2,
+          "addedWords": 881,
+          "readings": 3,
           "textStudySequence": true
         }
       ],
@@ -20344,7 +20344,7 @@
           "id": "01",
           "title": "What Linux is: kernel, userland and free software",
           "route": "/learn/linux/01",
-          "addedWords": 532,
+          "addedWords": 815,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20352,7 +20352,7 @@
           "id": "02",
           "title": "Distributions, releases and package families",
           "route": "/learn/linux/02",
-          "addedWords": 529,
+          "addedWords": 830,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20360,55 +20360,55 @@
           "id": "03",
           "title": "From power-on to login: firmware, bootloader, kernel and init",
           "route": "/learn/linux/03",
-          "addedWords": 544,
-          "readings": 2,
+          "addedWords": 874,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "04",
           "title": "The Linux filesystem: hierarchy, mounts and virtual filesystems",
           "route": "/learn/linux/04",
-          "addedWords": 538,
-          "readings": 2,
+          "addedWords": 925,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "05",
           "title": "Devices, proc and sys",
           "route": "/learn/linux/05",
-          "addedWords": 542,
-          "readings": 2,
+          "addedWords": 863,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "06",
           "title": "Users, groups, sudo and permissions in practice",
           "route": "/learn/linux/06",
-          "addedWords": 540,
-          "readings": 2,
+          "addedWords": 818,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "07",
           "title": "Package management: apt, dnf and what installing means",
           "route": "/learn/linux/07",
-          "addedWords": 536,
-          "readings": 2,
+          "addedWords": 850,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "08",
           "title": "systemd and the service model",
           "route": "/learn/linux/08",
-          "addedWords": 508,
-          "readings": 2,
+          "addedWords": 885,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "09",
           "title": "Logs, journalctl and basic troubleshooting",
           "route": "/learn/linux/09",
-          "addedWords": 506,
+          "addedWords": 803,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20416,63 +20416,63 @@
           "id": "10",
           "title": "Networking from a Linux machine: interfaces, routes and DNS",
           "route": "/learn/linux/10",
-          "addedWords": 556,
-          "readings": 2,
+          "addedWords": 822,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "11",
           "title": "systemd units, timers and writing a service",
           "route": "/learn/linux/11",
-          "addedWords": 537,
-          "readings": 2,
+          "addedWords": 893,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "12",
           "title": "Disks, partitions, filesystems and fstab",
           "route": "/learn/linux/12",
-          "addedWords": 558,
-          "readings": 2,
+          "addedWords": 865,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "13",
           "title": "Processes, resource use and monitoring",
           "route": "/learn/linux/13",
-          "addedWords": 576,
-          "readings": 2,
+          "addedWords": 833,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "14",
           "title": "Connecting machines: SSH, keys and configuration",
           "route": "/learn/linux/14",
-          "addedWords": 567,
-          "readings": 2,
+          "addedWords": 831,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "15",
           "title": "Firewalls and basic hardening",
           "route": "/learn/linux/15",
-          "addedWords": 568,
-          "readings": 2,
+          "addedWords": 846,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "16",
           "title": "The shell environment, profiles and dotfiles",
           "route": "/learn/linux/16",
-          "addedWords": 509,
-          "readings": 2,
+          "addedWords": 863,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "17",
           "title": "Building software from source and shared libraries",
           "route": "/learn/linux/17",
-          "addedWords": 533,
+          "addedWords": 828,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20480,7 +20480,7 @@
           "id": "18",
           "title": "Containers, namespaces and cgroups",
           "route": "/learn/linux/18",
-          "addedWords": 531,
+          "addedWords": 811,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20488,7 +20488,7 @@
           "id": "19",
           "title": "Backups, restores and recovery",
           "route": "/learn/linux/19",
-          "addedWords": 548,
+          "addedWords": 793,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20496,8 +20496,8 @@
           "id": "20",
           "title": "Capstone: auditing and troubleshooting a Linux server",
           "route": "/learn/linux/20",
-          "addedWords": 519,
-          "readings": 2,
+          "addedWords": 848,
+          "readings": 3,
           "textStudySequence": true
         }
       ],
@@ -20641,135 +20641,135 @@
           "id": "01",
           "title": "What a drug is: names, sources and targets",
           "route": "/learn/pharmacology/01",
-          "addedWords": 533,
-          "readings": 2,
+          "addedWords": 874,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "02",
           "title": "Pharmacokinetics: the four processes of drug movement",
           "route": "/learn/pharmacology/02",
-          "addedWords": 553,
-          "readings": 2,
+          "addedWords": 902,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "03",
           "title": "Absorption: routes, bioavailability and first pass",
           "route": "/learn/pharmacology/03",
-          "addedWords": 552,
-          "readings": 2,
+          "addedWords": 824,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "04",
           "title": "Distribution: blood flow, binding and barriers",
           "route": "/learn/pharmacology/04",
-          "addedWords": 549,
-          "readings": 2,
+          "addedWords": 830,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "05",
           "title": "Metabolism: liver enzymes, CYP450 and induction or inhibition",
           "route": "/learn/pharmacology/05",
-          "addedWords": 528,
-          "readings": 2,
+          "addedWords": 823,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "06",
           "title": "Elimination and half-life: clearance, order and dosing",
           "route": "/learn/pharmacology/06",
-          "addedWords": 558,
-          "readings": 2,
+          "addedWords": 889,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "07",
           "title": "Pharmacodynamics: receptors, affinity and efficacy",
           "route": "/learn/pharmacology/07",
-          "addedWords": 582,
-          "readings": 2,
+          "addedWords": 868,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "08",
           "title": "Dose and response: potency, efficacy and therapeutic index",
           "route": "/learn/pharmacology/08",
-          "addedWords": 583,
-          "readings": 2,
+          "addedWords": 881,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "09",
           "title": "Routes of administration and dosage forms",
           "route": "/learn/pharmacology/09",
-          "addedWords": 575,
-          "readings": 2,
+          "addedWords": 835,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "10",
           "title": "Drug interactions",
           "route": "/learn/pharmacology/10",
-          "addedWords": 568,
-          "readings": 2,
+          "addedWords": 866,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "11",
           "title": "Drugs of the autonomic nervous system",
           "route": "/learn/pharmacology/11",
-          "addedWords": 462,
-          "readings": 2,
+          "addedWords": 827,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "12",
           "title": "Cardiovascular drugs: blood pressure, rhythm and clotting",
           "route": "/learn/pharmacology/12",
-          "addedWords": 470,
-          "readings": 2,
+          "addedWords": 880,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "13",
           "title": "Antimicrobials: selectivity, resistance and stewardship",
           "route": "/learn/pharmacology/13",
-          "addedWords": 477,
-          "readings": 2,
+          "addedWords": 874,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "14",
           "title": "Pain and inflammation: NSAIDs, steroids and opioids",
           "route": "/learn/pharmacology/14",
-          "addedWords": 493,
-          "readings": 2,
+          "addedWords": 838,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "15",
           "title": "Drugs acting on the central nervous system",
           "route": "/learn/pharmacology/15",
-          "addedWords": 495,
-          "readings": 2,
+          "addedWords": 851,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "16",
           "title": "Endocrine pharmacology: diabetes, thyroid and steroids",
           "route": "/learn/pharmacology/16",
-          "addedWords": 544,
-          "readings": 2,
+          "addedWords": 847,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "17",
           "title": "Cancer drugs and immunosuppressants",
           "route": "/learn/pharmacology/17",
-          "addedWords": 543,
+          "addedWords": 874,
           "readings": 2,
           "textStudySequence": true
         },
@@ -20777,24 +20777,24 @@
           "id": "18",
           "title": "Adverse drug reactions and pharmacovigilance",
           "route": "/learn/pharmacology/18",
-          "addedWords": 553,
-          "readings": 2,
+          "addedWords": 811,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "19",
           "title": "Veterinary pharmacology: species differences and safety",
           "route": "/learn/pharmacology/19",
-          "addedWords": 561,
-          "readings": 2,
+          "addedWords": 876,
+          "readings": 3,
           "textStudySequence": true
         },
         {
           "id": "20",
           "title": "Therapeutic drug monitoring and a dosing capstone",
           "route": "/learn/pharmacology/20",
-          "addedWords": 567,
-          "readings": 2,
+          "addedWords": 804,
+          "readings": 3,
           "textStudySequence": true
         }
       ],
