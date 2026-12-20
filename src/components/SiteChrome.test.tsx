@@ -12,7 +12,7 @@ beforeEach(() => {
 afterEach(() => vi.unstubAllGlobals());
 
 describe("SiteChrome", () => {
-  it.each(["/es", "/art", "/photography", "/music", "/prose", "/professorcitachka"])("keeps the study quote and preference controls off %s", (route) => {
+  it.each(["/es", "/art", "/photography", "/music", "/prose", "/professorcitachka", "/es/", "/ru/", "/art/", "/photography/", "/music/", "/prose/", "/professorcitachka/"])("keeps the study quote and preference controls off %s", (route) => {
     pathname = route;
     render(<SiteChrome />);
     expect(screen.queryByText(/usually loved by the world/i)).not.toBeInTheDocument();

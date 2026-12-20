@@ -42,7 +42,7 @@ export const LOCALE_LABELS: Record<Locale, string> = {
 
 export type Dictionary = {
   htmlLang: string;
-  nav: { about: string; art: string; photography: string; music: string; study: string; language: string; sideTab: string };
+  nav: { about: string; art: string; photography: string; music: string; prose: string; study: string; language: string; sideTab: string };
   hero: {
     eyebrow: string;
     title: string;

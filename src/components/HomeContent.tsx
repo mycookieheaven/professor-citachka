@@ -55,6 +55,15 @@ export function HomeContent({ dict, locale }: { dict: Dictionary; locale: Locale
             <span className="pixel-cat-tail" aria-hidden="true" />
           </div>
         </div>
+        {/* The sections as little clouds under the cat and cookie, in the title face.
+            They replace the old three-line side tab completely. */}
+        <nav className="home-cloud-nav" aria-label={dict.nav.sideTab}>
+          <Link href="/art">{dict.nav.art}</Link>
+          <Link href="/photography">{dict.nav.photography}</Link>
+          <Link href="/music">{dict.nav.music}</Link>
+          <Link href="/prose">{dict.nav.prose}</Link>
+          <Link href="/professorcitachka">{dict.nav.study}</Link>
+        </nav>
         <div className="home-hero-band">
           <section className="home-hero home-hero-solo" aria-labelledby="home-title">
             <div className="home-hero-copy">
