@@ -122,14 +122,6 @@
   will-change: transform;
 }
 
-/* On a narrow screen the tab has to live in the top corner, so the cat's lane
-   starts after it: the cat walks the page without ever walking under a control.
-   The tab's own placement is set down in the tabs section, after the base rule —
-   a media query written here would lose the cascade to it and be ignored. */
-@media (max-width: 899px) {
-  .home-cat-lane.home-cat-lane { left: 56px; }
-}
-
 .home-cat-lane .cat-sprite {
   position: absolute;
   left: 0;
@@ -178,30 +170,26 @@
   .home-game-slot { grid-column: 1; grid-row: 1; justify-self: end; width: min(100%, 280px); }
 }
 
-/* Personal navigation is one quiet tab, three lines tall, and it keeps out of the
-   way of everything: pinned to the left edge and centred vertically, where the
-   gutter beside the words is empty. It sits above the game window, not over the
-   title; the title starts below it and runs the full width of the screen. */
-.home-side-tabs { position: fixed; z-index: 60; left: 0; top: 50%; transform: translateY(-50%); font-family: var(--font-site), Georgia, serif; }
-.home-side-tabs summary { display: grid; place-items: center; width: 46px; min-height: 46px; padding: 0; list-style: none; border: 2px solid #c31563; border-left: 0; border-radius: 0 14px 14px 0; background: #fff0a4; box-shadow: 0 0 18px rgba(255, 46, 141, .42); cursor: pointer; }
-.home-side-tabs summary:hover, .home-side-tabs summary:focus-visible { background: #ffe27a; }
-.home-side-tabs summary::-webkit-details-marker { display: none; }
-.home-side-tabs-bars { display: grid; gap: 4px; width: 22px; }
-.home-side-tabs-bars span { display: block; height: 3px; border-radius: 2px; background: #c31563; }
-.home-side-tabs[open] summary { border-radius: 0 14px 0 0; }
-/* Narrow screens: the gutter is not wide enough to keep a tab in, so it retires
-   to the top-left corner, where it is clear of the title and everything else.
-   The selector is doubled on purpose. Relying on "declared later wins" is not
-   safe here: the production CSS minifier reorders media blocks, which silently
-   put the tab back in the middle of the screen once already. Specificity does
-   not move. */
-@media (max-width: 899px) {
-  .home-side-tabs.home-side-tabs { top: 8px; transform: none; }
-  .home-side-tabs.home-side-tabs summary { width: 44px; min-height: 44px; }
+/* Section clouds: the section names sit in a horizontal row of little clouds under
+   the cat and cookie illustrations, set in the Cookie Heaven title face so the page
+   reads as one hand-drawn heading. No side tab, nothing pinned to the edge. */
+.home-cloud-nav { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px 26px; margin: 6px auto 18px; padding: 12px 12px 6px; max-width: 1100px; }
+.home-cloud-nav a { position: relative; z-index: 0; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 14px 28px 16px; border-radius: 999px; background: #fffce4; color: #ff2e8d; font-family: var(--font-title), ui-rounded, system-ui, sans-serif; font-size: clamp(22px, 2.2vw, 32px); line-height: 1; text-decoration: none; text-shadow: 0 2px 0 rgba(255, 250, 224, .92); box-shadow: 0 6px 0 rgba(183, 24, 100, .18); transition: transform .18s ease, color .18s ease; }
+/* Two round puffs on the pill: the link becomes a little cloud. They are the same
+   cream as the pill and sit inside the link's own stacking context, so the
+   silhouette merges and the words still paint on top. */
+.home-cloud-nav a::before, .home-cloud-nav a::after { content: ""; position: absolute; z-index: -1; background: #fffce4; border-radius: 50%; }
+.home-cloud-nav a::before { width: 46%; height: 68%; left: 14%; top: -26%; }
+.home-cloud-nav a::after { width: 34%; height: 56%; right: 15%; top: -20%; }
+.home-cloud-nav a:hover, .home-cloud-nav a:focus-visible { color: #c31563; transform: translateY(-3px); }
+.home-cloud-nav a:focus-visible { outline: 3px solid #c31563; outline-offset: 4px; }
+@media (max-width: 760px) {
+  .home-cloud-nav { gap: 16px 12px; padding: 14px 8px 6px; }
+  .home-cloud-nav a { padding: 12px 20px 14px; font-size: clamp(19px, 5.2vw, 26px); }
 }
-.home-side-tabs nav { position: absolute; left: 0; top: 52px; display: grid; min-width: 216px; padding: 12px; border: 2px solid #c31563; border-left: 0; border-radius: 0 0 14px 0; background: #fff0a4; box-shadow: 0 10px 34px rgba(183,24,100,.3); }
-.home-side-tabs nav a { min-height: 44px; display: flex; align-items: center; padding: 5px 12px; color: #c31563; font: 700 16px/1.2 var(--font-body), sans-serif; text-decoration: none; }
-.home-side-tabs nav a:hover, .home-side-tabs nav a:focus-visible { color: #fff0a4; background: #c31563; outline: none; }
+@media (prefers-reduced-motion: reduce) {
+  .home-cloud-nav a { transition: none; }
+}
 
 .home-byline { margin: -10px 0 13px; color: #c31563; font: 700 19px/1.3 var(--font-display), Georgia, serif; letter-spacing: 0.01em; }
 .home-instagram { display: inline-block; margin: -5px 0 20px; color: #c31563; font: 800 16px/1.4 ui-monospace, monospace; text-decoration: none; text-shadow: 0 1px #fff1a4; }

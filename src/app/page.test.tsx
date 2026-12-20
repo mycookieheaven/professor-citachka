@@ -56,4 +56,21 @@ describe("cookieheaven home screen", () => {
     expect(screen.getByRole("link", { name: "Play" })).toHaveAttribute("href", "/game");
     expect(slot?.querySelector("canvas")).toBeNull();
   });
+  it("puts the section names in little clouds under the cat and cookie, across the page", () => {
+    const { container } = render(<HomePage />);
+    const characters = container.querySelector(".home-top-characters");
+    const clouds = container.querySelector(".home-cloud-nav");
+    const heroBand = container.querySelector(".home-hero-band");
+    expect(characters).not.toBeNull();
+    expect(clouds).not.toBeNull();
+    expect(heroBand).not.toBeNull();
+    expect(characters!.compareDocumentPosition(clouds!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(clouds!.compareDocumentPosition(heroBand!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    const links = [...clouds!.querySelectorAll("a")];
+    expect(links.map((link) => link.textContent)).toEqual(["Art", "Photography", "Music", "Prose", "Professor Citachka"]);
+    expect(links.map((link) => link.getAttribute("href"))).toEqual(["/art", "/photography", "/music", "/prose", "/professorcitachka"]);
+    expect(clouds).toHaveAccessibleName("sections");
+    /* The three-line side tab is gone for good. */
+    expect(container.querySelector(".home-side-tabs")).toBeNull();
+  });
 });

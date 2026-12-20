@@ -27,36 +27,28 @@ function rule(source: string, selector: string): string {
   return source.slice(start, source.indexOf("}", start));
 }
 
-/** Every rule for one selector, since a selector can be restated per breakpoint. */
-function rules(source: string, selector: string): string[] {
-  const blocks: string[] = [];
-  let from = 0;
-  while (from < source.length) {
-    const slice = source.slice(from);
-    const match = new RegExp(`(?:^|\\n)[ \\t]*${selector.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")} \\{`).exec(slice);
-    if (!match) break;
-    const start = from + match.index + match[0].indexOf(selector);
-    blocks.push(source.slice(start, source.indexOf("}", start)));
-    from = start + 1;
-  }
-  expect(blocks.length).toBeGreaterThan(0);
-  return blocks;
-}
-
-describe("the sections tab", () => {
-  const blocks = rules(css, ".home-side-tabs");
-
-  it("is three lines on the left edge, not a word on the right", () => {
-    expect(blocks.some((block) => /position:\s*fixed/.test(block) && /left:\s*0/.test(block))).toBe(true);
-    for (const block of blocks) expect(block).not.toMatch(/right:\s*0/);
-    expect(rule(css, ".home-side-tabs-bars span")).toMatch(/background:\s*#c31563/);
+describe("the section clouds", () => {
+  it("are a horizontal, wrapping row instead of a side tab", () => {
+    const nav = rule(css, ".home-cloud-nav");
+    expect(nav).toMatch(/display:\s*flex/);
+    expect(nav).toMatch(/flex-wrap:\s*wrap/);
+    expect(nav).toMatch(/justify-content:\s*center/);
+    expect(css).not.toContain(".home-side-tabs");
+    expect(css).not.toContain(".home-side-tabs-bars");
   });
 
-  it("sits where nothing else is, and the cat steps around it on a phone", () => {
-    expect(blocks.some((block) => /top:\s*50%/.test(block))).toBe(true);
-    const narrow = css.slice(css.indexOf("@media (max-width: 899px)"));
-    expect(narrow).toMatch(/\.home-side-tabs\.home-side-tabs \{ top: 8px; transform: none; \}/);
-    expect(narrow).toMatch(/\.home-cat-lane \{ left: 56px; \}/);
+  it("use the Cookie Heaven title face for every section name", () => {
+    const cloud = rule(css, ".home-cloud-nav a");
+    expect(cloud).toMatch(/font-family:\s*var\(--font-title\)/);
+    expect(cloud).toMatch(/color:\s*#ff2e8d/);
+  });
+
+  it("are little clouds: two round puffs in the same cream as the pill", () => {
+    const puff = rule(css, ".home-cloud-nav a::before, .home-cloud-nav a::after");
+    expect(puff).toMatch(/border-radius:\s*50%/);
+    expect(puff).toMatch(/background:\s*#fffce4/);
+    expect(rule(css, ".home-cloud-nav a::before")).toMatch(/top:\s*-26%/);
+    expect(rule(css, ".home-cloud-nav a::after")).toMatch(/top:\s*-20%/);
   });
 });
 
@@ -128,8 +120,8 @@ describe("the reading face", () => {
 
   it("sets the personal pages in the site serif", () => {
     expect(rule(css, ".home")).toMatch(/font-family:\s*var\(--font-site\),\s*Georgia,\s*serif/);
-    /* The side tab is the only piece of personal chrome outside main.home. */
-    expect(rule(css, ".home-side-tabs")).toMatch(/font-family:\s*var\(--font-site\)/);
+    /* The cloud links belong to the title's hand-drawn face, not the body serif. */
+    expect(rule(css, ".home-cloud-nav a")).toMatch(/font-family:\s*var\(--font-title\)/);
   });
 
   it("keeps the serif out of the study surface", () => {

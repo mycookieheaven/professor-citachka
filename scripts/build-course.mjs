@@ -10,22 +10,22 @@
  *   node scripts/build-course.mjs --check         validate every configured course
  *   node scripts/build-course.mjs                 build every configured course
  *
- * Parts live outside the repository, one JSON file per authoring batch, in
- *   ~/.hermes/profiles/citachka-ai/cache/scratch/course-parts/<subject>/
- * Each file holds a JSON array of lesson objects (or {"lessons": [...]}).
+ * Parts live outside the repository in
+ *   ~/.hermes/profiles/citachka-ai/cache/scratch/course-parts-v2/<subject>/
+ * One JSON file per lesson (a single lesson object) or per batch (an array, or an
+ * object with a lessons array). Every file in the folder is read and merged.
  *
- * Refuses to write unless every lesson is complete, at or above the word floors,
- * carries all six depth fields, cites at least one reading, has a study sequence of
- * at least four steps, five professor notes in the long standard, and contains no
- * long dashes or non-ASCII characters. The floor is a college lesson, not an
- * outline: explanation 250 words, worked example 180 words, 1000 instructional
- * words in all, and five notes of 300 to 650 characters each.
+ * The expert standard is enforced here rather than only stated in an authoring brief:
+ * a college lecture of 700+ words, a 450+ word worked example, six depth sections,
+ * three self-check questions with worked answers, a six-note professor layer, a
+ * narration script of 170+ words, 1,900 instructional words in all, and no long
+ * dashes or non-ASCII characters. Refuses to write unless every lesson passes.
  */
 import {readdirSync, readFileSync, writeFileSync, existsSync} from 'node:fs';
 import {homedir} from 'node:os';
 import {join} from 'node:path';
 
-const PARTS_ROOT = join(homedir(), '.hermes', 'profiles', 'citachka-ai', 'cache', 'scratch', 'course-parts');
+const PARTS_ROOT = join(homedir(), '.hermes', 'profiles', 'citachka-ai', 'cache', 'scratch', 'course-parts-v2');
 
 export const COURSES = {
   python: {
@@ -81,8 +81,8 @@ export const COURSES = {
 };
 
 const DEPTH = ['definitions', 'mechanism', 'secondExample', 'mistake', 'application', 'summary'];
-const KINDS = new Set(['key', 'fun', 'relevance', 'warning', 'practice']);
-const LESSON_FIELDS = ['title', 'explanation', 'example', 'question', 'answer', 'distractor', 'correction'];
+const KINDS = ['key', 'fun', 'relevance', 'warning', 'practice'];
+const LESSON_FIELDS = ['title', 'explanation', 'example', 'question', 'answer', 'distractor', 'correction', 'narration'];
 
 const words = (text) => String(text ?? '').trim().split(/\s+/).filter(Boolean).length;
 /* Prose that arrives with a newline inside a sentence renders with a visible gap, and a
@@ -105,8 +105,11 @@ export function loadParts(subject) {
       problems.push(`${subject}/${file}: cannot parse (${error.message})`);
       continue;
     }
-    const list = Array.isArray(parsed) ? parsed : parsed.lessons;
-    if (!Array.isArray(list)) { problems.push(`${subject}/${file}: no lessons array`); continue; }
+    let list;
+    if (Array.isArray(parsed)) list = parsed;
+    else if (parsed && Array.isArray(parsed.lessons)) list = parsed.lessons;
+    else if (parsed && typeof parsed === 'object' && parsed.id !== undefined) list = [parsed];
+    else { problems.push(`${subject}/${file}: no lesson or lessons array`); continue; }
     lessons.push(...list);
   }
   return {lessons, problems};
@@ -136,48 +139,87 @@ export function validateCourse(subject, config) {
     if (String(lesson.answer ?? '') === String(lesson.distractor ?? '') && String(lesson.answer ?? '').trim()) {
       problems.push(`${id}: answer and distractor are identical`);
     }
-    if (words(lesson.explanation) < 250) problems.push(`${id}: explanation ${words(lesson.explanation)} words, needs 250`);
-    if (words(lesson.example) < 180) problems.push(`${id}: example ${words(lesson.example)} words, needs 180`);
+
+    const objectives = lesson.objectives ?? [];
+    if (!Array.isArray(objectives) || objectives.length < 3 || objectives.length > 5) {
+      problems.push(`${id}: ${Array.isArray(objectives) ? objectives.length : 0} objectives, needs 3 to 5`);
+    } else {
+      for (const goal of objectives) {
+        const n = words(goal);
+        if (n < 6 || n > 24) problems.push(`${id}: objective is ${n} words, needs 6 to 24: ${String(goal).slice(0, 60)}`);
+      }
+    }
+
+    if (words(lesson.explanation) < 700) problems.push(`${id}: explanation ${words(lesson.explanation)} words, needs 700`);
+    if (words(lesson.example) < 450) problems.push(`${id}: example ${words(lesson.example)} words, needs 450`);
+    if (words(lesson.correction) < 40) problems.push(`${id}: correction ${words(lesson.correction)} words, needs 40`);
+    if (words(lesson.narration) < 170) problems.push(`${id}: narration ${words(lesson.narration)} words, needs 170`);
+    if (words(lesson.narration) > 340) problems.push(`${id}: narration ${words(lesson.narration)} words, keep it under 340`);
+
+    const floors = {definitions: 120, mechanism: 200, secondExample: 150, mistake: 90, application: 110};
     for (const key of DEPTH) {
       const value = lesson.depth?.[key];
-      if (!String(value ?? '').trim()) problems.push(`${id}: missing depth.${key}`);
-      else if (key === 'summary') {
-        if (words(value) < 15) problems.push(`${id}: depth.summary says too little`);
-        if (words(value) > 60) problems.push(`${id}: depth.summary runs past a summary`);
-      } else if (words(value) < 45) problems.push(`${id}: depth.${key} only ${words(value)} words, needs 45`);
+      if (!String(value ?? '').trim()) { problems.push(`${id}: missing depth.${key}`); continue; }
+      if (key === 'summary') {
+        if (words(value) < 25) problems.push(`${id}: depth.summary says too little (${words(value)} words)`);
+        if (words(value) > 55) problems.push(`${id}: depth.summary runs past a summary (${words(value)} words)`);
+      } else if (words(value) < floors[key]) {
+        problems.push(`${id}: depth.${key} only ${words(value)} words, needs ${floors[key]}`);
+      }
     }
     const total = words(lesson.explanation) + words(lesson.example) +
       DEPTH.reduce((sum, key) => sum + words(lesson.depth?.[key]), 0);
-    if (total < 1000) problems.push(`${id}: ${total} instructional words, needs 1000`);
+    if (total < 1900) problems.push(`${id}: ${total} instructional words, needs 1900`);
+
+    const selfCheck = lesson.selfCheck ?? [];
+    if (!Array.isArray(selfCheck) || selfCheck.length !== 3) {
+      problems.push(`${id}: ${Array.isArray(selfCheck) ? selfCheck.length : 0} self-check items, needs exactly 3`);
+    } else {
+      for (const item of selfCheck) {
+        if (!String(item?.question ?? '').trim() || !String(item?.answer ?? '').trim()) problems.push(`${id}: self-check item missing question or answer`);
+        if (words(item?.explanation) < 45) problems.push(`${id}: self-check explanation only ${words(item?.explanation)} words, needs 45`);
+      }
+    }
 
     const readings = lesson.readings ?? [];
-    if (!Array.isArray(readings) || readings.length < 1) problems.push(`${id}: cites nothing`);
+    if (!Array.isArray(readings) || readings.length < 2) problems.push(`${id}: cites fewer than two readings`);
     for (const reading of Array.isArray(readings) ? readings : []) {
       if (!/^https:\/\/\S+$/.test(String(reading?.url ?? ''))) problems.push(`${id}: reading is not https`);
-      if (!String(reading?.title ?? '').trim()) problems.push(`${id}: reading has no title`);
-      if (String(reading?.note ?? '').trim().length < 40) problems.push(`${id}: reading note is a caption`);
+      if (String(reading?.title ?? '').trim().length < 8) problems.push(`${id}: reading title says too little`);
+      const note = String(reading?.note ?? '').trim();
+      if (note.length < 60) problems.push(`${id}: reading note is ${note.length} characters, needs 60`);
+      if (note.length > 220) problems.push(`${id}: reading note is ${note.length} characters, keep it under 220`);
     }
     if (Array.isArray(readings) && readings.length > 3) problems.push(`${id}: more than three readings`);
 
     const steps = lesson.visual?.steps ?? [];
-    if (!Array.isArray(steps) || steps.length < 4) problems.push(`${id}: study sequence has ${steps?.length ?? 0} steps, needs 4`);
+    if (!Array.isArray(steps) || steps.length < 6) problems.push(`${id}: study sequence has ${steps?.length ?? 0} steps, needs 6`);
+    if (Array.isArray(steps) && steps.length > 10) problems.push(`${id}: study sequence has ${steps.length} steps, keep it to 10`);
     if (!String(lesson.visual?.title ?? '').trim()) problems.push(`${id}: study sequence is untitled`);
     if (!String(lesson.visual?.description ?? '').trim()) problems.push(`${id}: study sequence is undescribed`);
     for (const step of Array.isArray(steps) ? steps : []) {
-      if (!String(step ?? '').trim()) problems.push(`${id}: empty study step`);
+      if (words(step) < 5) problems.push(`${id}: study step says too little: ${String(step).slice(0, 40)}`);
     }
 
     const tips = lesson.tips ?? [];
-    if (!Array.isArray(tips) || tips.length !== 5) problems.push(`${id}: ${tips?.length ?? 0} professor notes, needs 5`);
+    if (!Array.isArray(tips) || tips.length !== 6) problems.push(`${id}: ${tips?.length ?? 0} professor notes, needs 6`);
+    if (Array.isArray(tips)) {
+      for (const kind of KINDS) {
+        if (!tips.some((tip) => tip?.kind === kind)) problems.push(`${id}: professor notes have no ${kind} note`);
+      }
+    }
     for (const tip of Array.isArray(tips) ? tips : []) {
-      if (!KINDS.has(tip?.kind)) problems.push(`${id}: note kind ${tip?.kind}`);
+      if (!KINDS.includes(tip?.kind)) problems.push(`${id}: note kind ${tip?.kind}`);
       const length = String(tip?.text ?? '').trim().length;
-      if (length < 300 || length > 650) problems.push(`${id}: note is ${length} characters, needs 300 to 650`);
+      if (length < 350 || length > 750) problems.push(`${id}: note is ${length} characters, needs 350 to 750`);
     }
 
     const texts = [
       lesson.title, lesson.explanation, lesson.example, lesson.question, lesson.answer,
-      lesson.distractor, lesson.correction, ...Object.values(lesson.depth ?? {}),
+      lesson.distractor, lesson.correction, lesson.narration,
+      ...(Array.isArray(objectives) ? objectives : []),
+      ...Object.values(lesson.depth ?? {}),
+      ...(Array.isArray(selfCheck) ? selfCheck.flatMap((item) => [item?.question, item?.answer, item?.explanation]) : []),
       ...(Array.isArray(readings) ? readings.flatMap((r) => [r?.title, r?.url, r?.note]) : []),
       lesson.visual?.title, lesson.visual?.description,
       ...(Array.isArray(steps) ? steps : []),
@@ -196,6 +238,8 @@ function lessonSource(lesson) {
   return `  {
    id: ${JSON.stringify(lesson.id)},
    title: ${JSON.stringify(lesson.title)},
+   objectives: ${JSON.stringify(lesson.objectives)},
+   narration: ${JSON.stringify(lesson.narration)},
    explanation: ${JSON.stringify(lesson.explanation)},
    example: ${JSON.stringify(lesson.example)},
    question: ${JSON.stringify(lesson.question)},
@@ -210,6 +254,7 @@ function lessonSource(lesson) {
     application: ${JSON.stringify(lesson.depth.application)},
     summary: ${JSON.stringify(lesson.depth.summary)}
    },
+   selfCheck: ${JSON.stringify(lesson.selfCheck)},
    readings: ${JSON.stringify(lesson.readings)},
    visual: ${JSON.stringify(lesson.visual)},
    tips: ${JSON.stringify(lesson.tips)}
@@ -229,6 +274,8 @@ export function buildCourse(subject, {write = true} = {}) {
   const normalized = ordered.map((lesson) => ({
     id: lesson.id,
     title: clean(lesson.title),
+    objectives: lesson.objectives.map(clean),
+    narration: clean(lesson.narration),
     explanation: clean(lesson.explanation),
     example: clean(lesson.example),
     question: clean(lesson.question),
@@ -236,6 +283,7 @@ export function buildCourse(subject, {write = true} = {}) {
     distractor: clean(lesson.distractor),
     correction: clean(lesson.correction),
     depth: Object.fromEntries(DEPTH.map((key) => [key, clean(lesson.depth[key])])),
+    selfCheck: lesson.selfCheck.map((item) => ({question: clean(item.question), answer: clean(item.answer), explanation: clean(item.explanation)})),
     readings: lesson.readings.map((reading) => ({
       title: clean(reading.title), url: clean(reading.url), note: clean(reading.note),
     })),
@@ -274,6 +322,8 @@ import type {ProfessorTip} from './lesson-extras';
 export type ${typePrefix}Lesson = {
  id: string;
  title: string;
+ objectives: string[];
+ narration: string;
  explanation: string;
  example: string;
  question: string;
@@ -281,6 +331,7 @@ export type ${typePrefix}Lesson = {
  distractor: string;
  correction: string;
  depth: LessonDepth;
+ selfCheck: {question: string; answer: string; explanation: string}[];
  readings: {title: string; url: string; note: string}[];
  visual: {title: string; description: string; steps: string[]};
  tips: ProfessorTip[];

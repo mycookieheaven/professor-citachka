@@ -4,6 +4,7 @@ import "./globals.css";
 import "./cat.css";
 import "./boot.css";
 import "./learning.css";
+import "./narration.css";
 import "./motion.css";
 import "./lively.css";
 import "./unit-path.css";

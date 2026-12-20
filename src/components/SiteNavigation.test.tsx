@@ -1,29 +1,43 @@
-import { render } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
+import { afterEach, vi } from "vitest";
+
+let pathname = "/";
+vi.mock("next/navigation", () => ({ usePathname: () => pathname }));
+
 import { SiteNavigation } from "@/components/SiteNavigation";
 
+afterEach(() => {
+  pathname = "/";
+});
+
 /*
- * The homepage tab used to read "sections" and sit over the hero. It is now
- * three lines on the left, which means the visible label is gone: the accessible
- * name is the only thing left telling anyone what the control does.
+ * The header belongs to Professor Citachka's department only. The static export
+ * serves every page with a trailing slash, so the browser reports "/prose/" and
+ * "/", "/art/" and so on: comparing the unnormalised path used to miss every
+ * exact-match list and the study header leaked onto the personal pages.
  */
 
-describe("the homepage sections tab", () => {
-  it("shows three lines instead of the word sections", () => {
+describe("the Professor Citachka header stays off pages that are not hers", () => {
+  it.each([
+    "/", "/es/", "/ru/", "/art", "/art/", "/photography", "/photography/", "/music", "/music/",
+    "/prose", "/prose/", "/game", "/game/", "/es/game/", "/ru/game/", "/professorcitachka", "/professorcitachka/",
+  ])("renders nothing on %s", (route) => {
+    pathname = route;
     const { container } = render(<SiteNavigation />);
-    const summary = container.querySelector(".home-side-tabs summary");
-    expect(summary).not.toBeNull();
-    expect(summary?.querySelectorAll(".home-side-tabs-bars span")).toHaveLength(3);
-    expect(summary?.textContent).toBe("");
+    expect(container).toBeEmptyDOMElement();
+    expect(screen.queryByRole("link", { name: "Professor Citachka home" })).not.toBeInTheDocument();
   });
 
-  it("still tells a screen reader what it opens", () => {
+  it("renders the study header again on a department lesson, with a trailing slash", () => {
+    pathname = "/learn/python/01/";
     const { container } = render(<SiteNavigation />);
-    expect(container.querySelector(".home-side-tabs summary")).toHaveAccessibleName(/sections/i);
-    expect(container.querySelector(".home-side-tabs nav")).toHaveAccessibleName(/sections/i);
+    expect(container.querySelector(".global-study-header")).not.toBeNull();
+    expect(screen.getByRole("link", { name: "Professor Citachka home" })).toBeInTheDocument();
   });
 
-  it("links to the prose collection", () => {
-    const { getByRole } = render(<SiteNavigation />);
-    expect(getByRole("link", { name: "Prose" })).toHaveAttribute("href", "/prose");
+  it("renders the study header on a subject room", () => {
+    pathname = "/subjects/linux/";
+    const { container } = render(<SiteNavigation />);
+    expect(container.querySelector(".global-study-header")).not.toBeNull();
   });
 });
