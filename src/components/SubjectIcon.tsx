@@ -14,7 +14,18 @@ export type SubjectIconName =
   | "cryptology"
   | "chemistry"
   | "statistics"
-  | "adhd-autism";
+  | "adhd-autism"
+  | "python"
+  | "cpp"
+  | "unix"
+  | "linux"
+  | "pharmacology"
+  | "c"
+  | "java"
+  | "javascript"
+  | "sql"
+  | "rust"
+  | "go";
 
 export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
   if (subject === "russian") {
@@ -71,6 +82,28 @@ export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
         {/* A curve and its tangent at the turning point: the one picture that says
             derivative without needing a symbol, and legible at icon size. */}
         {subject === "calculus" ? <><path d="M4 24C9 10 23 10 28 24" /><path d="M9 17h14" /><circle cx="16" cy="17" r="1.7" /></> : null}
+        {/* A snake in an S-curve with one eye: the Python mark reduced to a line drawing. */}
+        {subject === "python" ? <><path d="M8 22C8 13 13 6 19 7c5 .8 6 5 2 7-4 2-9 1-11 5-2 4 2 7 7 6 4-1 6-3 6-6" /><circle cx="19.5" cy="10" r="1" /></> : null}
+        {/* Angle brackets around a plus: code and the C++ name in one mark. */}
+        {subject === "cpp" ? <><path d="M10 9 4 16l6 7" /><path d="M22 9l6 7-6 7" /><path d="M16 12v8M12 16h8" /></> : null}
+        {/* A shell prompt: a chevron and the cursor underscore. */}
+        {subject === "unix" ? <><path d="M8 9l7 7-7 7" /><path d="M17 23h8" /></> : null}
+        {/* A simple penguin, drawn plainly: head, beak, wings and feet. */}
+        {subject === "linux" ? <><path d="M16 4c-2.8 0-5 2.2-5 5 0 1.4.5 2.6 1 3.6-2.2 1.6-4 4.6-4 8.4 0 2.8 2.2 4.5 5 4.5h6c2.8 0 5-1.7 5-4.5 0-3.8-1.8-6.8-4-8.4.5-1 1-2.2 1-3.6 0-2.8-2.2-5-5-5Z" /><path d="M16 8.5l3.5 2-3.5 2z" /><circle cx="13.5" cy="9" r=".8" /><circle cx="18.5" cy="9" r=".8" /><path d="M12 26v2M20 26v2" /></> : null}
+        {/* A capsule with its dividing line: pharmacology without a skull or a syringe. */}
+        {subject === "pharmacology" ? <><rect x="5" y="11" width="22" height="10" rx="5" transform="rotate(-35 16 16)" /><path d="M14.3 13.5l5.7 8.2" /></> : null}
+        {/* A pointer: of an arrow into a memory cell, the one idea C turns on. */}
+        {subject === "c" ? <><rect x="4.5" y="12" width="9" height="9" /><path d="M13.5 16.5h13m-4.5-4.5 4.5 4.5-4.5 4.5" /></> : null}
+        {/* A coffee cup with steam: the Java promise, drawn plainly. */}
+        {subject === "java" ? <><path d="M7 15h14v5a5 5 0 0 1-5 5h-4a5 5 0 0 1-5-5z" /><path d="M21 16h2.5a2.8 2.8 0 0 1 0 5.6H21" /><path d="M11 5.5c-1 1.4 1 2.4 0 4M15.5 5.5c-1 1.4 1 2.4 0 4" /></> : null}
+        {/* Braces with a dot between them: the script that runs in the browser. */}
+        {subject === "javascript" ? <><path d="M11 6c-3 0-4 1.5-4 4v3c0 1.5-.8 2.2-2 2.2 1.2 0 2 .7 2 2.2v3c0 2.5 1 4 4 4" /><path d="M21 6c3 0 4 1.5 4 4v3c0 1.5.8 2.2 2 2.2-1.2 0-2 .7-2 2.2v3c0 2.5-1 4-4 4" /><circle cx="16" cy="16" r="1.4" /></> : null}
+        {/* A database drum in two tiers: rows of tables, the SQL picture. */}
+        {subject === "sql" ? <><ellipse cx="16" cy="7" rx="9" ry="3.5" /><path d="M7 7v18c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5V7" /><path d="M7 16c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5" /></> : null}
+        {/* A cog with its centre hole: the Rust mark, the language that builds. */}
+        {subject === "rust" ? <><circle cx="16" cy="16" r="5" /><path d="M16 3v4m0 18v4M3 16h4m18 0h4M6.8 6.8l2.8 2.8m12.8 12.8 2.8 2.8M25.2 6.8l-2.8 2.8M9.6 22.4l-2.8 2.8" /></> : null}
+        {/* A gopher head with round ears: the Go mascot reduced to its outline. */}
+        {subject === "go" ? <><circle cx="16" cy="18" r="8" /><circle cx="9.5" cy="9" r="3" /><circle cx="22.5" cy="9" r="3" /><circle cx="13" cy="17" r="1.2" /><circle cx="19" cy="17" r="1.2" /><path d="M14 22c1.2 1 2.8 1 4 0" /></> : null}
       </svg>
     </span>
   );

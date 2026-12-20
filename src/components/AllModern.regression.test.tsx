@@ -8,6 +8,9 @@ import {fundingTopics} from '@/lib/funding';
 import {courseAssessments,lessonDestination,assessmentDestination} from '@/lib/assessments';
 import {STORAGE_KEY} from '@/lib/progress';
 const push=vi.fn();vi.mock('next/navigation',()=>({useRouter:()=>({push})}));
+/* A department title such as C++ carries regex metacharacters, so a name matcher built from
+   the title must escape them instead of being read as a quantifier. */
+const escapeRegExp=(value:string)=>value.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 afterEach(()=>{cleanup();localStorage.clear();push.mockReset();});
 it.each(programs)('$title: ungated reading, every unit and level boundary, durable resume and separate assessments',program=>{
  for(const level of program.levels){for(const topic of level.topics){
@@ -23,7 +26,7 @@ it.each(programs)('$title: ungated reading, every unit and level boundary, durab
  if(program.id!=='neuroscience')fireEvent.click(screen.getByLabelText(topic.distractor));expect(arrow).toBeEnabled();
  push.mockImplementation(()=>{const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)!);expect(saved.subjects[program.id].completed).toContain(topic.id);expect(saved.subjects[program.id].position).toBe(expectedPosition);});
  fireEvent.click(arrow);expect(push).toHaveBeenLastCalledWith(destination.url);view.unmount();push.mockImplementation(()=>{});
- if(!coreAhead){const dashboard=render(<SubjectProgress subject={program.id}/>);if(destination.position===null)expect(screen.getByRole('link',{name:new RegExp(`${program.title} published path complete`)})).toHaveAttribute('href',`${destination.url}#course-path`);else expect(screen.getByRole('link',{name:destination.position.startsWith('assessment:')?/Continue assessment:/:new RegExp(`Continue ${program.title}:`)})).toHaveAttribute('href',destination.url);dashboard.unmount();}
+ if(!coreAhead){const dashboard=render(<SubjectProgress subject={program.id}/>);if(destination.position===null)expect(screen.getByRole('link',{name:new RegExp(`${escapeRegExp(program.title)} published path complete`)})).toHaveAttribute('href',`${destination.url}#course-path`);else expect(screen.getByRole('link',{name:destination.position.startsWith('assessment:')?/Continue assessment:/:new RegExp(`Continue ${escapeRegExp(program.title)}:`)})).toHaveAttribute('href',destination.url);dashboard.unmount();}
  if(destination.position?.startsWith('assessment:')){
   let a=courseAssessments(program).find(a=>a.id===destination.position!.slice(11))!;
   for(;;){const assessmentView=render(<AssessmentLesson program={program} assessmentId={a.id}/>);const next=assessmentDestination(program,a);

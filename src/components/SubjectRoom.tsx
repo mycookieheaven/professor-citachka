@@ -104,6 +104,105 @@ const rooms = {
       ["08", "Systems change and personal practice", "School plans that are implemented, the transition cliff, higher education, workplace adjustments, relationships and consent, parenting, money and admin, health advocacy, community spaces and an advocacy plan with evidence."],
     ], start: "/learn/adhd-autism/01",
   },
+  python: {
+    title: "Python", code: "PY",
+    description: "Programming from the first line: values, control flow and functions, then objects, modules and working programs, with runnable examples in every lesson.",
+    opening: "We will write real code from the first lesson: read a small program, predict what it prints, run it, then change it and see what happens. Every example is self-contained and needs nothing beyond Python itself.",
+    units: [
+      ["01", "Values, control flow and functions", "The interpreter, types and names, strings, lists, dictionaries, conditions, loops, functions, exceptions and modules."],
+      ["02", "Objects, modules and working programs", "Classes, data classes, iterators, generators, comprehensions, context managers, files, pytest, environments, HTTP and a capstone."],
+    ], start: "/learn/python/01",
+  },
+  cpp: {
+    title: "C++", code: "C++",
+    description: "Modern C++ from the first compile: types, functions and references, then classes, templates and the standard library.",
+    opening: "C++ rewards precision. We start by understanding what the compiler and linker actually do to your text, then build types, functions and containers with a reason behind every rule. Every lesson compiles with a current g++ or clang++.",
+    units: [
+      ["01", "From source to executable", "Compiler phases, compiling and linking, types, operators, control flow, functions, headers, references, the standard containers, structs and enums."],
+      ["02", "Classes, templates and the standard library", "Constructors, RAII, copy and move semantics, inheritance and virtual functions, templates, STL containers and algorithms, smart pointers, exceptions and CMake."],
+    ], start: "/learn/cpp/01",
+  },
+  unix: {
+    title: "Unix", code: "UX",
+    description: "The Unix model and the shell: files, processes, pipes and permissions, then text tools and automation.",
+    opening: "Unix is a handful of ideas repeated everywhere: files, processes, streams and small programs joined at the pipe. We will use a real terminal from the first lesson and take each tool apart until the command line reads like plain English.",
+    units: [
+      ["01", "The Unix model", "History and design, filesystem hierarchy, paths and file commands, permissions, processes, redirection, pipes, quoting, environment and manual pages."],
+      ["02", "Text, tools and automation", "grep and regular expressions, sed, awk, find and xargs, shell scripting, functions, job control and signals, cron, archives, checksums, SSH and a capstone."],
+    ], start: "/learn/unix/01",
+  },
+  linux: {
+    title: "Linux", code: "LX",
+    description: "How a Linux system works from kernel to userland: boot, filesystems, packages and systemd, then running a real machine.",
+    opening: "This course opens the hood. You will follow a Linux machine from the power button to a login prompt, then run its services, storage, network and security yourself, so that a broken system becomes a puzzle with an order of steps.",
+    units: [
+      ["01", "How Linux works", "Kernel and userland, distributions and packages, boot, the filesystem hierarchy, devices, proc and sys, users and sudo, apt and dnf, systemd, logs and networking."],
+      ["02", "Running a Linux system", "Writing systemd units and timers, disks and fstab, monitoring, SSH, firewalls and hardening, shell profiles, building from source, containers, backups and a capstone."],
+    ], start: "/learn/linux/01",
+  },
+  pharmacology: {
+    title: "Pharmacology", code: "RX",
+    description: "How drugs move through the body and act on it: pharmacokinetics and pharmacodynamics, then system drugs, safety and monitoring.",
+    opening: "Pharmacology is the study of what the body does to a drug and what the drug does to the body. We begin with first principles you can reason from, then apply them drug class by drug class, always keeping the evidence and the safety limit in view.",
+    units: [
+      ["01", "How drugs move and work", "Drug names and targets, pharmacokinetics, absorption, distribution, metabolism, elimination, pharmacodynamics, dose and response, routes of administration and interactions."],
+      ["02", "Drugs in practice and safety", "Autonomic, cardiovascular, antimicrobial, pain, CNS, endocrine and cancer drugs, adverse drug reactions, veterinary pharmacology and therapeutic drug monitoring."],
+    ], start: "/learn/pharmacology/01",
+  },
+  c: {
+    title: "C", code: "C",
+    description: "The C language that Unix and most operating systems are built in: types, pointers and arrays, then memory management, files and portable programs.",
+    opening: "C is the language that sits closest to the machine without being assembly. We will start at the smallest program that runs, then take the memory model apart pointer by pointer, so that the bugs that frighten beginners become rules you can see.",
+    units: [
+      ["01", "The C language and the memory model", "What C is and how it compiles, types and expressions, operators and conversions, control flow, functions and the call stack, pointers, arrays, strings, structs, unions and typedef."],
+      ["02", "Memory, systems and robust programs", "malloc and free, the heap and the stack, the preprocessor, scope and linkage, stdio files, bitwise operations, the standard library, undefined behaviour, multiple files and a capstone."],
+    ], start: "/learn/c/01",
+  },
+  java: {
+    title: "Java", code: "JV",
+    description: "Java from the JVM up: types, control flow and classes, then interfaces, collections, streams and concurrency.",
+    opening: "Java runs on a virtual machine, and that single fact explains almost everything about how it is written and why it lasts. We will read the code the machine executes, then build objects, collections and concurrent programs the way a working Java developer does.",
+    units: [
+      ["01", "Java fundamentals and the JVM", "What Java is and how bytecode runs, setting up the JDK, primitive types and literals, operators and casts, control flow, methods, strings, arrays, classes and objects, encapsulation and static."],
+      ["02", "Objects, collections and the Java library", "Inheritance and polymorphism, interfaces and sealed types, exceptions, generics, the collections framework, records and enums, lambdas and streams, files and nio, threads and virtual threads, Maven or Gradle."],
+    ], start: "/learn/java/01",
+  },
+  javascript: {
+    title: "JavaScript", code: "JS",
+    description: "The language of the browser: values, functions and the DOM, then events, promises, fetch and a small web app.",
+    opening: "JavaScript is the one language every computer already runs. We start with values, functions and closures, then move into the browser itself: the DOM, events, promises, fetch and the tools that turn a script into an application.",
+    units: [
+      ["01", "JavaScript on the web and in Node", "What JavaScript is and where it runs, the console and scripts, values and types, operators and coercion, strings, arrays, objects, functions and closures, control flow, modules."],
+      ["02", "Applications, async and the browser", "Classes and prototypes, the DOM, events, callbacks and promises, async and await, fetch and web APIs, JSON and storage, debugging, modern syntax, npm and bundlers, and a capstone web app."],
+    ], start: "/learn/javascript/01",
+  },
+  sql: {
+    title: "SQL", code: "DB",
+    description: "Querying and designing relational databases: SELECT, joins and aggregates, then schema design, transactions and window functions.",
+    opening: "Every table you have ever seen in an app is a relation, and SQL is the language that asks it questions. We begin with SELECT and work up to joins, aggregates, transactions and window functions, always against a real database engine.",
+    units: [
+      ["01", "Querying relational data", "Tables, rows and keys, the relational model, SELECT, WHERE and its operators, sorting and limiting, aggregates and GROUP BY, joins, subqueries, NULL and three-valued logic, types and constraints."],
+      ["02", "Design, changes and real schemas", "Normalisation, INSERT and UPDATE and DELETE, keys and referential actions, views and indexes, transactions and isolation, window functions, common table expressions, dates and strings, security and injection, a capstone database."],
+    ], start: "/learn/sql/01",
+  },
+  rust: {
+    title: "Rust", code: "RS",
+    description: "Systems programming with ownership and safety: borrowing, structs and enums, then traits, lifetimes, smart pointers and async.",
+    opening: "Rust makes the compiler your first reviewer. We will learn ownership and borrowing as ideas rather than rules to memorise, then write programs that are fast like C and safe by construction, ending with threads and async.",
+    units: [
+      ["01", "Rust's core ideas", "What Rust is, Cargo and crates, variables and types, functions and control flow, ownership, references and borrowing, structs and methods, enums and pattern matching, collections, errors and Result."],
+      ["02", "Traits, lifetimes and real programs", "Traits and generics, lifetimes, closures and iterators, smart pointers, modules and project layout, testing and cargo tooling, custom errors, threads and channels, async Rust, and a capstone command-line tool."],
+    ], start: "/learn/rust/01",
+  },
+  go: {
+    title: "Go", code: "GO",
+    description: "Go from the toolchain up: packages, interfaces and slices, then goroutines, channels, HTTP services and testing.",
+    opening: "Go was designed to make large programs easy to read and concurrent programs easy to write. We will learn the small language completely, then spend the second half on goroutines, channels, context and a tested HTTP service.",
+    units: [
+      ["01", "Go's foundations", "What Go is and how it is built, modules and go run, variables and types, operators and control flow, functions and defer, packages, structs, methods and interfaces, slices and maps, strings and runes, pointers."],
+      ["02", "Concurrency, services and testing", "Errors and wrapping, generics, goroutines and channels, select and sync, context and timeouts, testing and fuzzing, files and JSON, HTTP servers and clients, profiling and the race detector, a capstone web service."],
+    ], start: "/learn/go/01",
+  },
 } as const;
 
 const neuroscienceLessonPaths = [
@@ -139,6 +238,6 @@ export function SubjectRoom({ subject }: { subject: SubjectSlug }) {
       <section className="study-map" aria-labelledby="study-map-title"><p className="eyebrow">Your pathway</p><h2 id="study-map-title">Study Map</h2><p>Each unit builds on the one before it. We advance through demonstrated understanding, not mere completion.</p><ol>{room.units.map(([number, title, detail], index) => <li data-testid="study-map-unit" key={number}><span>{number}</span><div><h3>{title}</h3><p>{detail}</p>{subject === "neuroscience" && <Link className="study-map-lesson-link" href={`/subjects/neuroscience/${neuroscienceLessonPaths[index]}`}>{index === 0 ? "Begin Unit 1: Neural Foundations" : `Continue to Lesson ${number}: ${title}`}</Link>}{subject === "finance" && <Link className="study-map-lesson-link" href={`/subjects/finance/${financeLessonPaths[index]}`}>{index === 0 ? "Begin Unit 1: Cash Flow Basics" : `Continue to Lesson ${number}: ${title}`}</Link>}{subject === "veterinary-science" && <Link className="study-map-lesson-link" href={`/subjects/veterinary-science/${veterinaryLessonLinks[index]}`}>{index === 0 ? "Begin Unit 1: Clinical Foundations" : `Continue to Lesson ${number}: ${title}`}</Link>}</div></li>)}</ol></section>
       {subject === "cryptology" && <CipherWheel />}
       {subject !== "russian" && <CurriculumHorizon subject={subject} />}
-      {subject === "russian" ? <Link className="primary-action" href={room.start}>Begin Unit 1: Alphabet Foundations <span aria-hidden="true">→</span></Link> : subject === "neuroscience" ? <Link className="primary-action" href={`/subjects/neuroscience/${neuroscienceLessonPaths[0]}`}>Begin Unit 1: Neural Foundations <span aria-hidden="true">→</span></Link> : subject === "finance" ? <Link className="primary-action" href={`/subjects/finance/${financeLessonPaths[0]}`}>Start Finance curriculum <span aria-hidden="true">→</span></Link> : subject === "veterinary-science" ? <Link className="primary-action" href="/subjects/veterinary-science/clinical-foundations">Begin Unit 1: Clinical Foundations <span aria-hidden="true">→</span></Link> : subject === "calculus" ? <Link className="primary-action" href="/learn/calculus/01">Begin Unit 1: Rates of Change <span aria-hidden="true">→</span></Link> : subject === "cryptology" ? <Link className="primary-action" href="/learn/cryptology/01">Begin Unit 1: What Secrecy Means <span aria-hidden="true">→</span></Link> : subject === "chemistry" ? <Link className="primary-action" href="/learn/chemistry/01">Begin Unit 1: Counting Particles <span aria-hidden="true">→</span></Link> : subject === "statistics" ? <Link className="primary-action" href="/learn/statistics/01">Begin Unit 1: Describing Data <span aria-hidden="true">→</span></Link> : <Link className="primary-action" href="/professorcitachka">Return to the Professor’s Study <span aria-hidden="true">→</span></Link>}
+      {subject === "russian" ? <Link className="primary-action" href={room.start}>Begin Unit 1: Alphabet Foundations <span aria-hidden="true">→</span></Link> : subject === "neuroscience" ? <Link className="primary-action" href={`/subjects/neuroscience/${neuroscienceLessonPaths[0]}`}>Begin Unit 1: Neural Foundations <span aria-hidden="true">→</span></Link> : subject === "finance" ? <Link className="primary-action" href={`/subjects/finance/${financeLessonPaths[0]}`}>Start Finance curriculum <span aria-hidden="true">→</span></Link> : subject === "veterinary-science" ? <Link className="primary-action" href="/subjects/veterinary-science/clinical-foundations">Begin Unit 1: Clinical Foundations <span aria-hidden="true">→</span></Link> : subject === "calculus" ? <Link className="primary-action" href="/learn/calculus/01">Begin Unit 1: Rates of Change <span aria-hidden="true">→</span></Link> : subject === "cryptology" ? <Link className="primary-action" href="/learn/cryptology/01">Begin Unit 1: What Secrecy Means <span aria-hidden="true">→</span></Link> : subject === "chemistry" ? <Link className="primary-action" href="/learn/chemistry/01">Begin Unit 1: Counting Particles <span aria-hidden="true">→</span></Link> : subject === "statistics" ? <Link className="primary-action" href="/learn/statistics/01">Begin Unit 1: Describing Data <span aria-hidden="true">→</span></Link> : subject === "adhd-autism" ? <Link className="primary-action" href="/learn/adhd-autism/01">Begin Unit 1: Foundations and Recognition <span aria-hidden="true">→</span></Link> : subject === "python" ? <Link className="primary-action" href="/learn/python/01">Begin Unit 1: Running Python <span aria-hidden="true">→</span></Link> : subject === "cpp" ? <Link className="primary-action" href="/learn/cpp/01">Begin Unit 1: What a Compiler Does <span aria-hidden="true">→</span></Link> : subject === "unix" ? <Link className="primary-action" href="/learn/unix/01">Begin Unit 1: What Unix Is <span aria-hidden="true">→</span></Link> : subject === "linux" ? <Link className="primary-action" href="/learn/linux/01">Begin Unit 1: What Linux Is <span aria-hidden="true">→</span></Link> : subject === "pharmacology" ? <Link className="primary-action" href="/learn/pharmacology/01">Begin Unit 1: What a Drug Is <span aria-hidden="true">→</span></Link> : subject === "c" ? <Link className="primary-action" href="/learn/c/01">Begin Unit 1: What C Is <span aria-hidden="true">→</span></Link> : subject === "java" ? <Link className="primary-action" href="/learn/java/01">Begin Unit 1: What Java Is <span aria-hidden="true">→</span></Link> : subject === "javascript" ? <Link className="primary-action" href="/learn/javascript/01">Begin Unit 1: What JavaScript Is <span aria-hidden="true">→</span></Link> : subject === "sql" ? <Link className="primary-action" href="/learn/sql/01">Begin Unit 1: What a Relational Database Is <span aria-hidden="true">→</span></Link> : subject === "rust" ? <Link className="primary-action" href="/learn/rust/01">Begin Unit 1: What Rust Is <span aria-hidden="true">→</span></Link> : subject === "go" ? <Link className="primary-action" href="/learn/go/01">Begin Unit 1: What Go Is <span aria-hidden="true">→</span></Link> : <Link className="primary-action" href="/professorcitachka">Return to the Professor’s Study <span aria-hidden="true">→</span></Link>}
     </article></main>;
 }
