@@ -44,6 +44,12 @@ export const citationBasis: Record<string, CitationBasis> = {
   unix: 'standards',
   linux: 'standards',
   pharmacology: 'peer-reviewed',
+  c: 'standards',
+  java: 'standards',
+  javascript: 'standards',
+  sql: 'standards',
+  rust: 'standards',
+  go: 'standards',
 };
 
 /**
@@ -96,6 +102,21 @@ const STANDARDS = [
   /(^|\.)linuxfoundation\.org$/i,
   /(^|\.)archlinux\.org$/i,
   /(^|\.)nftables\.org$/i,
+  /* The canonical documentation for the programming-language departments: the JDK
+     and the Java tutorials, MDN and Node for JavaScript, PostgreSQL and SQLite for
+     SQL, the Rust book, Cargo and Tokio for Rust, go.dev and pkg.go.dev for Go. */
+  /(^|\.)oracle\.com$/i,
+  /(^|\.)openjdk\.org$/i,
+  /(^|\.)dev\.java$/i,
+  /(^|\.)developer\.mozilla\.org$/i,
+  /(^|\.)nodejs\.org$/i,
+  /(^|\.)postgresql\.org$/i,
+  /(^|\.)sqlite\.org$/i,
+  /(^|\.)rust-lang\.org$/i,
+  /(^|\.)tokio\.rs$/i,
+  /(^|\.)go\.dev$/i,
+  /(^|\.)gradle\.org$/i,
+  /(^|\.)apache\.org$/i,
 ];
 
 const hostOf = (url: string): string => {
@@ -124,4 +145,10 @@ export const citationFloors: Record<string, {lessonsWithBasis: number}> = {
   unix: {lessonsWithBasis: 20},
   linux: {lessonsWithBasis: 20},
   pharmacology: {lessonsWithBasis: 20},
+  c: {lessonsWithBasis: 20},
+  java: {lessonsWithBasis: 20},
+  javascript: {lessonsWithBasis: 20},
+  sql: {lessonsWithBasis: 20},
+  rust: {lessonsWithBasis: 20},
+  go: {lessonsWithBasis: 20},
 };

@@ -17,11 +17,11 @@ Current scope:
 
 | Measure | Count |
 |---|---:|
-| Subjects | 21 |
-| Authored lessons | 1,470 |
-| Published core units | 288 of a planned 2,100 |
-| Unit quizzes | 294 |
-| Cumulative level tests | 147 |
+| Subjects | 27 |
+| Authored lessons | 1,590 |
+| Published core units | 312 of a planned 2,700 |
+| Unit quizzes | 318 |
+| Cumulative level tests | 159 |
 
 The site has an English, Spanish and Russian homepage at `/`, `/es` and `/ru`; the
 curriculum itself begins at `/study`.
@@ -29,7 +29,7 @@ curriculum itself begins at `/study`.
 Subjects: Russian, business funding and sales, philosophy, neuroscience,
 psychiatry, veterinary science, Catholic theology, finance, literature, music,
 skincare, calculus, cryptology, chemistry, statistics, psychiatry: ADHD and
-autism, Python, C++, Unix, Linux, and pharmacology.
+autism, Python, C++, Unix, Linux, pharmacology, C, Java, JavaScript, SQL, Rust, and Go.
 
 ## How the content is organised
 

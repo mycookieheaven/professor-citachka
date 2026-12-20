@@ -78,6 +78,66 @@ export const COURSES = {
       {title: 'Drugs in practice and safety', from: 11, to: 20},
     ],
   },
+  c: {
+    typePrefix: 'C',
+    exportName: 'cLevels',
+    out: 'src/lib/c-course.ts',
+    summary: 'The C course: the language, the memory model and the machine, then memory management, files and portable programs.',
+    levels: [
+      {title: 'The C language and the memory model', from: 1, to: 10},
+      {title: 'Memory, systems and robust programs', from: 11, to: 20},
+    ],
+  },
+  java: {
+    typePrefix: 'Java',
+    exportName: 'javaLevels',
+    out: 'src/lib/java-course.ts',
+    summary: 'The Java course: the JVM, types and control flow, then classes, interfaces, collections, streams and concurrency.',
+    levels: [
+      {title: 'Java fundamentals and the JVM', from: 1, to: 10},
+      {title: 'Objects, collections and the Java library', from: 11, to: 20},
+    ],
+  },
+  javascript: {
+    typePrefix: 'JavaScript',
+    exportName: 'javascriptLevels',
+    out: 'src/lib/javascript-course.ts',
+    summary: 'The JavaScript course: values, functions and the browser, then the DOM, events, promises and a small web app.',
+    levels: [
+      {title: 'JavaScript on the web and in Node', from: 1, to: 10},
+      {title: 'Applications, async and the browser', from: 11, to: 20},
+    ],
+  },
+  sql: {
+    typePrefix: 'Sql',
+    exportName: 'sqlLevels',
+    out: 'src/lib/sql-course.ts',
+    summary: 'The SQL course: querying relational data with SELECT, joins and aggregates, then design, transactions and real schemas.',
+    levels: [
+      {title: 'Querying relational data', from: 1, to: 10},
+      {title: 'Design, changes and real schemas', from: 11, to: 20},
+    ],
+  },
+  rust: {
+    typePrefix: 'Rust',
+    exportName: 'rustLevels',
+    out: 'src/lib/rust-course.ts',
+    summary: 'The Rust course: ownership, borrowing and enums, then traits, lifetimes, smart pointers, threads and async.',
+    levels: [
+      {title: 'Rust\'s core ideas', from: 1, to: 10},
+      {title: 'Traits, lifetimes and real programs', from: 11, to: 20},
+    ],
+  },
+  go: {
+    typePrefix: 'Go',
+    exportName: 'goLevels',
+    out: 'src/lib/go-course.ts',
+    summary: 'The Go course: the toolchain, interfaces and slices, then goroutines, channels, HTTP services and testing.',
+    levels: [
+      {title: 'Go\'s foundations', from: 1, to: 10},
+      {title: 'Concurrency, services and testing', from: 11, to: 20},
+    ],
+  },
 };
 
 const DEPTH = ['definitions', 'mechanism', 'secondExample', 'mistake', 'application', 'summary'];

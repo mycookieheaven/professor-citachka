@@ -204,6 +204,36 @@
       "id": "pharmacology",
       "levels": 2,
       "topics": 20
+    },
+    {
+      "id": "c",
+      "levels": 2,
+      "topics": 20
+    },
+    {
+      "id": "java",
+      "levels": 2,
+      "topics": 20
+    },
+    {
+      "id": "javascript",
+      "levels": 2,
+      "topics": 20
+    },
+    {
+      "id": "sql",
+      "levels": 2,
+      "topics": 20
+    },
+    {
+      "id": "rust",
+      "levels": 2,
+      "topics": 20
+    },
+    {
+      "id": "go",
+      "levels": 2,
+      "topics": 20
     }
   ],
   "routes": [

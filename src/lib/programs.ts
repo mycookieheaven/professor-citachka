@@ -9,6 +9,12 @@ import { cppLevels } from './cpp-course';
 import { unixLevels } from './unix-course';
 import { linuxLevels } from './linux-course';
 import { pharmacologyLevels } from './pharmacology-course';
+import { cLevels } from './c-course';
+import { javaLevels } from './java-course';
+import { javascriptLevels } from './javascript-course';
+import { sqlLevels } from './sql-course';
+import { rustLevels } from './rust-course';
+import { goLevels } from './go-course';
 import { courseReadings } from './course-readings';
 import { expandTopic } from './lesson-expansion';
 import { philosophyContinuation } from './philosophy-continuation';
@@ -47,7 +53,13 @@ const catalog: [string,string,string,string,string][] = [
  ['cpp','C++','Modern C++ from the first compile: types, functions and references, then classes, templates and the standard library.','From source to executable','Classes, templates and the standard library'],
  ['unix','Unix','The Unix model and the shell: files, processes, pipes and permissions, then text tools and automation.','The Unix model','Text, tools and automation'],
  ['linux','Linux','How a Linux system works from kernel to userland: boot, filesystems, packages and systemd, then running a real machine.','How Linux works','Running a Linux system'],
- ['pharmacology','Pharmacology','How drugs move through the body and act on it: pharmacokinetics and pharmacodynamics, then system drugs, safety and monitoring.','How drugs move and work','Drugs in practice and safety']
+ ['pharmacology','Pharmacology','How drugs move through the body and act on it: pharmacokinetics and pharmacodynamics, then system drugs, safety and monitoring.','How drugs move and work','Drugs in practice and safety'],
+ ['c','C','The C language that Unix and most operating systems are built in: types, pointers and arrays, then memory management, files and portable programs.','The C language and the memory model','Memory, systems and robust programs'],
+ ['java','Java','Java from the JVM up: types, control flow and classes, then interfaces, collections, streams and concurrency.','Java fundamentals and the JVM','Objects, collections and the Java library'],
+ ['javascript','JavaScript','The language of the browser: values, functions and the DOM, then events, promises, fetch and a small web app.','JavaScript on the web and in Node','Applications, async and the browser'],
+ ['sql','SQL','Querying and designing relational databases: SELECT, joins and aggregates, then schema design, transactions and window functions.','Querying relational data','Design, changes and real schemas'],
+ ['rust','Rust','Systems programming with ownership and safety: borrowing, structs and enums, then traits, lifetimes, smart pointers and async.','Rust\'s core ideas','Traits, lifetimes and real programs'],
+ ['go','Go','Go from the toolchain up: packages, interfaces and slices, then goroutines, channels, HTTP services and testing.','Go\'s foundations','Concurrency, services and testing'],
 ];
 const rows:Record<string,Row[]>={...humanities,...sciences,...practical,music,russian};
 export const programs:Program[]=catalog.map(([id,title,description,first,second])=>{
@@ -90,6 +102,12 @@ export const programs:Program[]=catalog.map(([id,title,description,first,second]
  if(id==='unix')return {id,title,description,levels:moduleLevels(unixLevels)};
  if(id==='linux')return {id,title,description,levels:moduleLevels(linuxLevels)};
  if(id==='pharmacology')return {id,title,description,levels:moduleLevels(pharmacologyLevels)};
+ if(id==='c')return {id,title,description,levels:moduleLevels(cLevels)};
+ if(id==='java')return {id,title,description,levels:moduleLevels(javaLevels)};
+ if(id==='javascript')return {id,title,description,levels:moduleLevels(javascriptLevels)};
+ if(id==='sql')return {id,title,description,levels:moduleLevels(sqlLevels)};
+ if(id==='rust')return {id,title,description,levels:moduleLevels(rustLevels)};
+ if(id==='go')return {id,title,description,levels:moduleLevels(goLevels)};
  const topics=rows[id].map(([title,explanation,example,question,answer,distractor,correction],i):Topic=>({
   id:String(i+1).padStart(2,'0'),title,explanation,example,question,answer,distractor,correction,
   ...(id==='music'?{practice:musicPractice[i]}:{}),
