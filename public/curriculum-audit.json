@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-15T03:40:35.959Z",
+  "generatedAt": "2026-12-20T05:19:53.785Z",
   "scope": "Published inventory of the base catalog plus every reviewed continuation level attached in src/lib/course-pack-registry.ts. The current target is 100 core units per course; remaining units are unpublished.",
   "totals": {
-    "departments": 16,
-    "requestedCoreUnits": 1600,
-    "publishedCoreUnits": 268,
-    "remainingRequestedCoreUnits": 1332,
-    "historicalRequestedLevels": 850,
-    "publishedMainLevels": 134,
+    "departments": 21,
+    "requestedCoreUnits": 2100,
+    "publishedCoreUnits": 288,
+    "remainingRequestedCoreUnits": 1812,
+    "historicalRequestedLevels": 1100,
+    "publishedMainLevels": 144,
     "freshApplicationAssessments": 231,
-    "lessonsWithCitedReadings": 1330,
-    "textStudySequences": 1070,
+    "lessonsWithCitedReadings": 1430,
+    "textStudySequences": 1170,
     "supplementalSequences": 3,
-    "publishedModernLessons": 1370,
-    "modernUnits": 274,
-    "unitQuizzes": 274,
-    "cumulativeLevelTests": 137,
+    "publishedModernLessons": 1470,
+    "modernUnits": 294,
+    "unitQuizzes": 294,
+    "cumulativeLevelTests": 147,
     "extendedLegacyLessons": 66,
     "literatureOpeningGuides": 4,
-    "deeplyExpandedThisRevision": 1370,
+    "deeplyExpandedThisRevision": 1470,
     "modernLessonsNotDeeplyExpandedThisRevision": 0,
-    "newlyAuthoredDepthWords": 1028757
+    "newlyAuthoredDepthWords": 1082343
   },
   "subjects": [
     {
@@ -19337,6 +19337,1491 @@
         "/learn/adhd-autism/80"
       ],
       "extendedRoutes": []
+    },
+    {
+      "id": "python",
+      "title": "Python",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 4,
+      "remainingRequestedUnits": 96,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 2,
+      "supplementalSequences": 0,
+      "lessonCount": 20,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "Values, names and collections",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Numbers, strings, lists, tuples, dictionaries and sets as the data a program works on",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Control flow, functions and errors",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "Booleans and conditionals, loops, functions, exceptions, modules and the standard library",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/python/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/python/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/python/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/python/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/python/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/python/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "Running Python: the interpreter, the REPL and scripts",
+          "route": "/learn/python/01",
+          "addedWords": 535,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "02",
+          "title": "Values, types and variables: names bound to objects",
+          "route": "/learn/python/02",
+          "addedWords": 545,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "Strings, characters and formatted output",
+          "route": "/learn/python/03",
+          "addedWords": 526,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "Lists, tuples and slicing",
+          "route": "/learn/python/04",
+          "addedWords": 552,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Dictionaries and sets",
+          "route": "/learn/python/05",
+          "addedWords": 561,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Booleans, comparisons and if statements",
+          "route": "/learn/python/06",
+          "addedWords": 547,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "Loops: for, while and controlling iteration",
+          "route": "/learn/python/07",
+          "addedWords": 554,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "Writing functions: parameters, arguments and return values",
+          "route": "/learn/python/08",
+          "addedWords": 565,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "Errors, exceptions and reading a traceback",
+          "route": "/learn/python/09",
+          "addedWords": 555,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "Modules, packages and the standard library",
+          "route": "/learn/python/10",
+          "addedWords": 541,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "Classes and objects: attributes, methods and initialization",
+          "route": "/learn/python/11",
+          "addedWords": 500,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "Data classes and value objects",
+          "route": "/learn/python/12",
+          "addedWords": 519,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Iterators and generators",
+          "route": "/learn/python/13",
+          "addedWords": 550,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Comprehensions and the functional tools",
+          "route": "/learn/python/14",
+          "addedWords": 552,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Context managers and the with statement",
+          "route": "/learn/python/15",
+          "addedWords": 498,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "Files, paths, text encodings and JSON",
+          "route": "/learn/python/16",
+          "addedWords": 520,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "Testing your code with pytest",
+          "route": "/learn/python/17",
+          "addedWords": 528,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Virtual environments, pip and project packaging",
+          "route": "/learn/python/18",
+          "addedWords": 526,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Working with HTTP and web APIs",
+          "route": "/learn/python/19",
+          "addedWords": 570,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Debugging and a working capstone program",
+          "route": "/learn/python/20",
+          "addedWords": 571,
+          "readings": 2,
+          "textStudySequence": true
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/python/01",
+        "/learn/python/02",
+        "/learn/python/03",
+        "/learn/python/04",
+        "/learn/python/05",
+        "/learn/python/06",
+        "/learn/python/07",
+        "/learn/python/08",
+        "/learn/python/09",
+        "/learn/python/10",
+        "/learn/python/11",
+        "/learn/python/12",
+        "/learn/python/13",
+        "/learn/python/14",
+        "/learn/python/15",
+        "/learn/python/16",
+        "/learn/python/17",
+        "/learn/python/18",
+        "/learn/python/19",
+        "/learn/python/20"
+      ],
+      "extendedRoutes": []
+    },
+    {
+      "id": "cpp",
+      "title": "C++",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 4,
+      "remainingRequestedUnits": 96,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 2,
+      "supplementalSequences": 0,
+      "lessonCount": 20,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "The toolchain, types and expressions",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Compiler phases, compiling and linking, fundamental types, operators and type conversions",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Functions, references and standard containers",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "Functions and overloading, headers, references and const, strings, vectors, arrays, structs and enums",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/cpp/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/cpp/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/cpp/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/cpp/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/cpp/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/cpp/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "What a compiler does: preprocessing, translation and linking",
+          "route": "/learn/cpp/01",
+          "addedWords": 498,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "02",
+          "title": "Compiling your first program and reading compiler errors",
+          "route": "/learn/cpp/02",
+          "addedWords": 541,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "Fundamental types, variables and initialization",
+          "route": "/learn/cpp/03",
+          "addedWords": 540,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "Arithmetic, operators and type conversions",
+          "route": "/learn/cpp/04",
+          "addedWords": 522,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Control flow: if, switch and loops",
+          "route": "/learn/cpp/05",
+          "addedWords": 535,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Functions, parameters and overloading",
+          "route": "/learn/cpp/06",
+          "addedWords": 530,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "Headers, source files and separate compilation",
+          "route": "/learn/cpp/07",
+          "addedWords": 523,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "References, const and argument passing",
+          "route": "/learn/cpp/08",
+          "addedWords": 497,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "std::string, std::vector and std::array",
+          "route": "/learn/cpp/09",
+          "addedWords": 510,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "Structs, enums and user-defined types",
+          "route": "/learn/cpp/10",
+          "addedWords": 534,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "Classes, constructors and encapsulation",
+          "route": "/learn/cpp/11",
+          "addedWords": 519,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "Object lifetimes, RAII and destructors",
+          "route": "/learn/cpp/12",
+          "addedWords": 518,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Copying, moving and the rule of zero, three and five",
+          "route": "/learn/cpp/13",
+          "addedWords": 534,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Inheritance, virtual functions and polymorphism",
+          "route": "/learn/cpp/14",
+          "addedWords": 534,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Templates and generic programming",
+          "route": "/learn/cpp/15",
+          "addedWords": 520,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "STL containers, iterators and ranges",
+          "route": "/learn/cpp/16",
+          "addedWords": 566,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "STL algorithms, lambdas and function objects",
+          "route": "/learn/cpp/17",
+          "addedWords": 556,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Smart pointers and ownership",
+          "route": "/learn/cpp/18",
+          "addedWords": 549,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Exceptions and error handling",
+          "route": "/learn/cpp/19",
+          "addedWords": 567,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Build systems, CMake and a worked project",
+          "route": "/learn/cpp/20",
+          "addedWords": 555,
+          "readings": 2,
+          "textStudySequence": true
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/cpp/01",
+        "/learn/cpp/02",
+        "/learn/cpp/03",
+        "/learn/cpp/04",
+        "/learn/cpp/05",
+        "/learn/cpp/06",
+        "/learn/cpp/07",
+        "/learn/cpp/08",
+        "/learn/cpp/09",
+        "/learn/cpp/10",
+        "/learn/cpp/11",
+        "/learn/cpp/12",
+        "/learn/cpp/13",
+        "/learn/cpp/14",
+        "/learn/cpp/15",
+        "/learn/cpp/16",
+        "/learn/cpp/17",
+        "/learn/cpp/18",
+        "/learn/cpp/19",
+        "/learn/cpp/20"
+      ],
+      "extendedRoutes": []
+    },
+    {
+      "id": "unix",
+      "title": "Unix",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 4,
+      "remainingRequestedUnits": 96,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 2,
+      "supplementalSequences": 0,
+      "lessonCount": 20,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "Files, permissions and processes",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "The Unix philosophy, filesystem hierarchy, paths, permissions, ownership and processes",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Pipes, the shell and documentation",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "Standard streams, redirection, pipes and filters, quoting, the environment and manual pages",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/unix/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/unix/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/unix/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/unix/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/unix/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/unix/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "What Unix is: history, philosophy and the family tree",
+          "route": "/learn/unix/01",
+          "addedWords": 543,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "02",
+          "title": "Everything is a file: the filesystem hierarchy",
+          "route": "/learn/unix/02",
+          "addedWords": 520,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "Paths, navigation and the core file commands",
+          "route": "/learn/unix/03",
+          "addedWords": 536,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "Permissions, ownership and modes",
+          "route": "/learn/unix/04",
+          "addedWords": 562,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Processes, process IDs and the process tree",
+          "route": "/learn/unix/05",
+          "addedWords": 568,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Standard input, output, error and redirection",
+          "route": "/learn/unix/06",
+          "addedWords": 513,
+          "readings": 1,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "Pipes and filters: composing small tools",
+          "route": "/learn/unix/07",
+          "addedWords": 529,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "The shell: quoting, expansion and command lines",
+          "route": "/learn/unix/08",
+          "addedWords": 498,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "Environment variables, startup files and configuration",
+          "route": "/learn/unix/09",
+          "addedWords": 520,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "Manual pages and documentation",
+          "route": "/learn/unix/10",
+          "addedWords": 512,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "Searching text with grep and regular expressions",
+          "route": "/learn/unix/11",
+          "addedWords": 525,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "The stream editor sed",
+          "route": "/learn/unix/12",
+          "addedWords": 481,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Awk: records, fields and reports",
+          "route": "/learn/unix/13",
+          "addedWords": 534,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Finding files: find, xargs and traversal",
+          "route": "/learn/unix/14",
+          "addedWords": 529,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Writing shell scripts: variables, tests and control flow",
+          "route": "/learn/unix/15",
+          "addedWords": 545,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "Shell functions, arguments and reusable scripts",
+          "route": "/learn/unix/16",
+          "addedWords": 538,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "Job control, signals and background work",
+          "route": "/learn/unix/17",
+          "addedWords": 533,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Scheduling with cron, at and timers",
+          "route": "/learn/unix/18",
+          "addedWords": 534,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Archives, compression and checksums",
+          "route": "/learn/unix/19",
+          "addedWords": 531,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "SSH, remote work and a text-processing capstone",
+          "route": "/learn/unix/20",
+          "addedWords": 549,
+          "readings": 2,
+          "textStudySequence": true
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/unix/01",
+        "/learn/unix/02",
+        "/learn/unix/03",
+        "/learn/unix/04",
+        "/learn/unix/05",
+        "/learn/unix/06",
+        "/learn/unix/07",
+        "/learn/unix/08",
+        "/learn/unix/09",
+        "/learn/unix/10",
+        "/learn/unix/11",
+        "/learn/unix/12",
+        "/learn/unix/13",
+        "/learn/unix/14",
+        "/learn/unix/15",
+        "/learn/unix/16",
+        "/learn/unix/17",
+        "/learn/unix/18",
+        "/learn/unix/19",
+        "/learn/unix/20"
+      ],
+      "extendedRoutes": []
+    },
+    {
+      "id": "linux",
+      "title": "Linux",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 4,
+      "remainingRequestedUnits": 96,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 2,
+      "supplementalSequences": 0,
+      "lessonCount": 20,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "The kernel, the filesystem and boot",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Kernel and userland, distributions, boot, the filesystem hierarchy, devices, proc and sys",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "Users, packages, services and the network",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "Accounts, sudo and permissions, apt and dnf, systemd, logs and networking",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/linux/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/linux/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/linux/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/linux/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/linux/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/linux/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "What Linux is: kernel, userland and free software",
+          "route": "/learn/linux/01",
+          "addedWords": 532,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "02",
+          "title": "Distributions, releases and package families",
+          "route": "/learn/linux/02",
+          "addedWords": 529,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "From power-on to login: firmware, bootloader, kernel and init",
+          "route": "/learn/linux/03",
+          "addedWords": 544,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "The Linux filesystem: hierarchy, mounts and virtual filesystems",
+          "route": "/learn/linux/04",
+          "addedWords": 538,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Devices, proc and sys",
+          "route": "/learn/linux/05",
+          "addedWords": 542,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Users, groups, sudo and permissions in practice",
+          "route": "/learn/linux/06",
+          "addedWords": 540,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "Package management: apt, dnf and what installing means",
+          "route": "/learn/linux/07",
+          "addedWords": 536,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "systemd and the service model",
+          "route": "/learn/linux/08",
+          "addedWords": 508,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "Logs, journalctl and basic troubleshooting",
+          "route": "/learn/linux/09",
+          "addedWords": 506,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "Networking from a Linux machine: interfaces, routes and DNS",
+          "route": "/learn/linux/10",
+          "addedWords": 556,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "systemd units, timers and writing a service",
+          "route": "/learn/linux/11",
+          "addedWords": 537,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "Disks, partitions, filesystems and fstab",
+          "route": "/learn/linux/12",
+          "addedWords": 558,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Processes, resource use and monitoring",
+          "route": "/learn/linux/13",
+          "addedWords": 576,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Connecting machines: SSH, keys and configuration",
+          "route": "/learn/linux/14",
+          "addedWords": 567,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Firewalls and basic hardening",
+          "route": "/learn/linux/15",
+          "addedWords": 568,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "The shell environment, profiles and dotfiles",
+          "route": "/learn/linux/16",
+          "addedWords": 509,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "Building software from source and shared libraries",
+          "route": "/learn/linux/17",
+          "addedWords": 533,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Containers, namespaces and cgroups",
+          "route": "/learn/linux/18",
+          "addedWords": 531,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Backups, restores and recovery",
+          "route": "/learn/linux/19",
+          "addedWords": 548,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Capstone: auditing and troubleshooting a Linux server",
+          "route": "/learn/linux/20",
+          "addedWords": 519,
+          "readings": 2,
+          "textStudySequence": true
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/linux/01",
+        "/learn/linux/02",
+        "/learn/linux/03",
+        "/learn/linux/04",
+        "/learn/linux/05",
+        "/learn/linux/06",
+        "/learn/linux/07",
+        "/learn/linux/08",
+        "/learn/linux/09",
+        "/learn/linux/10",
+        "/learn/linux/11",
+        "/learn/linux/12",
+        "/learn/linux/13",
+        "/learn/linux/14",
+        "/learn/linux/15",
+        "/learn/linux/16",
+        "/learn/linux/17",
+        "/learn/linux/18",
+        "/learn/linux/19",
+        "/learn/linux/20"
+      ],
+      "extendedRoutes": []
+    },
+    {
+      "id": "pharmacology",
+      "title": "Pharmacology",
+      "requestedUnits": 100,
+      "publishedCoreUnits": 4,
+      "remainingRequestedUnits": 96,
+      "historicalRequestedLevels": 50,
+      "publishedMainLevels": 2,
+      "supplementalSequences": 0,
+      "lessonCount": 20,
+      "units": [
+        {
+          "id": "unit-1-1",
+          "title": "The body handles the drug: pharmacokinetics",
+          "level": 1,
+          "lessonIds": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "id": "unit-1-2",
+          "title": "Drug names and targets, absorption, distribution, metabolism, elimination and pharmacokinetics",
+          "level": 1,
+          "lessonIds": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "id": "unit-2-1",
+          "title": "The drug handles the body: pharmacodynamics and routes",
+          "level": 2,
+          "lessonIds": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "unit-2-2",
+          "title": "Receptors, dose and response, routes of administration and drug interactions",
+          "level": 2,
+          "lessonIds": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "id": "unit-1-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/pharmacology/unit-1-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-1-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/pharmacology/unit-1-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-1",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/pharmacology/level-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-1",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/pharmacology/unit-2-1",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "unit-2-2",
+          "kind": "unit",
+          "questions": 5,
+          "route": "/assess/pharmacology/unit-2-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        },
+        {
+          "id": "level-2",
+          "kind": "level",
+          "questions": 10,
+          "route": "/assess/pharmacology/level-2",
+          "freshApplicationBank": false,
+          "bank": "Existing individually authored lesson retrieval questions, grouped for unit and level review; not a new unseen examination bank."
+        }
+      ],
+      "deeplyExpandedThisRevision": [
+        {
+          "id": "01",
+          "title": "What a drug is: names, sources and targets",
+          "route": "/learn/pharmacology/01",
+          "addedWords": 533,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "02",
+          "title": "Pharmacokinetics: the four processes of drug movement",
+          "route": "/learn/pharmacology/02",
+          "addedWords": 553,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "03",
+          "title": "Absorption: routes, bioavailability and first pass",
+          "route": "/learn/pharmacology/03",
+          "addedWords": 552,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "04",
+          "title": "Distribution: blood flow, binding and barriers",
+          "route": "/learn/pharmacology/04",
+          "addedWords": 549,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "05",
+          "title": "Metabolism: liver enzymes, CYP450 and induction or inhibition",
+          "route": "/learn/pharmacology/05",
+          "addedWords": 528,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "06",
+          "title": "Elimination and half-life: clearance, order and dosing",
+          "route": "/learn/pharmacology/06",
+          "addedWords": 558,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "07",
+          "title": "Pharmacodynamics: receptors, affinity and efficacy",
+          "route": "/learn/pharmacology/07",
+          "addedWords": 582,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "08",
+          "title": "Dose and response: potency, efficacy and therapeutic index",
+          "route": "/learn/pharmacology/08",
+          "addedWords": 583,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "09",
+          "title": "Routes of administration and dosage forms",
+          "route": "/learn/pharmacology/09",
+          "addedWords": 575,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "10",
+          "title": "Drug interactions",
+          "route": "/learn/pharmacology/10",
+          "addedWords": 568,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "11",
+          "title": "Drugs of the autonomic nervous system",
+          "route": "/learn/pharmacology/11",
+          "addedWords": 462,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "12",
+          "title": "Cardiovascular drugs: blood pressure, rhythm and clotting",
+          "route": "/learn/pharmacology/12",
+          "addedWords": 470,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "13",
+          "title": "Antimicrobials: selectivity, resistance and stewardship",
+          "route": "/learn/pharmacology/13",
+          "addedWords": 477,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "14",
+          "title": "Pain and inflammation: NSAIDs, steroids and opioids",
+          "route": "/learn/pharmacology/14",
+          "addedWords": 493,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "15",
+          "title": "Drugs acting on the central nervous system",
+          "route": "/learn/pharmacology/15",
+          "addedWords": 495,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "16",
+          "title": "Endocrine pharmacology: diabetes, thyroid and steroids",
+          "route": "/learn/pharmacology/16",
+          "addedWords": 544,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "17",
+          "title": "Cancer drugs and immunosuppressants",
+          "route": "/learn/pharmacology/17",
+          "addedWords": 543,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "18",
+          "title": "Adverse drug reactions and pharmacovigilance",
+          "route": "/learn/pharmacology/18",
+          "addedWords": 553,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "19",
+          "title": "Veterinary pharmacology: species differences and safety",
+          "route": "/learn/pharmacology/19",
+          "addedWords": 561,
+          "readings": 2,
+          "textStudySequence": true
+        },
+        {
+          "id": "20",
+          "title": "Therapeutic drug monitoring and a dosing capstone",
+          "route": "/learn/pharmacology/20",
+          "addedWords": 567,
+          "readings": 2,
+          "textStudySequence": true
+        }
+      ],
+      "notDeeplyExpandedThisRevision": [],
+      "lessonRoutes": [
+        "/learn/pharmacology/01",
+        "/learn/pharmacology/02",
+        "/learn/pharmacology/03",
+        "/learn/pharmacology/04",
+        "/learn/pharmacology/05",
+        "/learn/pharmacology/06",
+        "/learn/pharmacology/07",
+        "/learn/pharmacology/08",
+        "/learn/pharmacology/09",
+        "/learn/pharmacology/10",
+        "/learn/pharmacology/11",
+        "/learn/pharmacology/12",
+        "/learn/pharmacology/13",
+        "/learn/pharmacology/14",
+        "/learn/pharmacology/15",
+        "/learn/pharmacology/16",
+        "/learn/pharmacology/17",
+        "/learn/pharmacology/18",
+        "/learn/pharmacology/19",
+        "/learn/pharmacology/20"
+      ],
+      "extendedRoutes": []
     }
   ],
   "guideRoutes": [
@@ -19356,7 +20841,7 @@
   ],
   "media": {
     "scope": "All published modern lessons, extended lessons and book guides; excludes decorative brand/art. Legacy repeated scene art is retained but not counted as newly authored topic-specific instruction.",
-    "totalLearningEntries": 1440,
+    "totalLearningEntries": 1540,
     "originalTopicIllustrationsAdded": 4,
     "controllableAnimatedDiagramsAdded": 4,
     "lessonsWithMetadataVerifiedVideo": 9,
@@ -20729,6 +22214,106 @@
       "/learn/adhd-autism/78",
       "/learn/adhd-autism/79",
       "/learn/adhd-autism/80",
+      "/learn/python/01",
+      "/learn/python/02",
+      "/learn/python/03",
+      "/learn/python/04",
+      "/learn/python/05",
+      "/learn/python/06",
+      "/learn/python/07",
+      "/learn/python/08",
+      "/learn/python/09",
+      "/learn/python/10",
+      "/learn/python/11",
+      "/learn/python/12",
+      "/learn/python/13",
+      "/learn/python/14",
+      "/learn/python/15",
+      "/learn/python/16",
+      "/learn/python/17",
+      "/learn/python/18",
+      "/learn/python/19",
+      "/learn/python/20",
+      "/learn/cpp/01",
+      "/learn/cpp/02",
+      "/learn/cpp/03",
+      "/learn/cpp/04",
+      "/learn/cpp/05",
+      "/learn/cpp/06",
+      "/learn/cpp/07",
+      "/learn/cpp/08",
+      "/learn/cpp/09",
+      "/learn/cpp/10",
+      "/learn/cpp/11",
+      "/learn/cpp/12",
+      "/learn/cpp/13",
+      "/learn/cpp/14",
+      "/learn/cpp/15",
+      "/learn/cpp/16",
+      "/learn/cpp/17",
+      "/learn/cpp/18",
+      "/learn/cpp/19",
+      "/learn/cpp/20",
+      "/learn/unix/01",
+      "/learn/unix/02",
+      "/learn/unix/03",
+      "/learn/unix/04",
+      "/learn/unix/05",
+      "/learn/unix/06",
+      "/learn/unix/07",
+      "/learn/unix/08",
+      "/learn/unix/09",
+      "/learn/unix/10",
+      "/learn/unix/11",
+      "/learn/unix/12",
+      "/learn/unix/13",
+      "/learn/unix/14",
+      "/learn/unix/15",
+      "/learn/unix/16",
+      "/learn/unix/17",
+      "/learn/unix/18",
+      "/learn/unix/19",
+      "/learn/unix/20",
+      "/learn/linux/01",
+      "/learn/linux/02",
+      "/learn/linux/03",
+      "/learn/linux/04",
+      "/learn/linux/05",
+      "/learn/linux/06",
+      "/learn/linux/07",
+      "/learn/linux/08",
+      "/learn/linux/09",
+      "/learn/linux/10",
+      "/learn/linux/11",
+      "/learn/linux/12",
+      "/learn/linux/13",
+      "/learn/linux/14",
+      "/learn/linux/15",
+      "/learn/linux/16",
+      "/learn/linux/17",
+      "/learn/linux/18",
+      "/learn/linux/19",
+      "/learn/linux/20",
+      "/learn/pharmacology/01",
+      "/learn/pharmacology/02",
+      "/learn/pharmacology/03",
+      "/learn/pharmacology/04",
+      "/learn/pharmacology/05",
+      "/learn/pharmacology/06",
+      "/learn/pharmacology/07",
+      "/learn/pharmacology/08",
+      "/learn/pharmacology/09",
+      "/learn/pharmacology/10",
+      "/learn/pharmacology/11",
+      "/learn/pharmacology/12",
+      "/learn/pharmacology/13",
+      "/learn/pharmacology/14",
+      "/learn/pharmacology/15",
+      "/learn/pharmacology/16",
+      "/learn/pharmacology/17",
+      "/learn/pharmacology/18",
+      "/learn/pharmacology/19",
+      "/learn/pharmacology/20",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -22167,6 +23752,106 @@
       "/learn/adhd-autism/78",
       "/learn/adhd-autism/79",
       "/learn/adhd-autism/80",
+      "/learn/python/01",
+      "/learn/python/02",
+      "/learn/python/03",
+      "/learn/python/04",
+      "/learn/python/05",
+      "/learn/python/06",
+      "/learn/python/07",
+      "/learn/python/08",
+      "/learn/python/09",
+      "/learn/python/10",
+      "/learn/python/11",
+      "/learn/python/12",
+      "/learn/python/13",
+      "/learn/python/14",
+      "/learn/python/15",
+      "/learn/python/16",
+      "/learn/python/17",
+      "/learn/python/18",
+      "/learn/python/19",
+      "/learn/python/20",
+      "/learn/cpp/01",
+      "/learn/cpp/02",
+      "/learn/cpp/03",
+      "/learn/cpp/04",
+      "/learn/cpp/05",
+      "/learn/cpp/06",
+      "/learn/cpp/07",
+      "/learn/cpp/08",
+      "/learn/cpp/09",
+      "/learn/cpp/10",
+      "/learn/cpp/11",
+      "/learn/cpp/12",
+      "/learn/cpp/13",
+      "/learn/cpp/14",
+      "/learn/cpp/15",
+      "/learn/cpp/16",
+      "/learn/cpp/17",
+      "/learn/cpp/18",
+      "/learn/cpp/19",
+      "/learn/cpp/20",
+      "/learn/unix/01",
+      "/learn/unix/02",
+      "/learn/unix/03",
+      "/learn/unix/04",
+      "/learn/unix/05",
+      "/learn/unix/06",
+      "/learn/unix/07",
+      "/learn/unix/08",
+      "/learn/unix/09",
+      "/learn/unix/10",
+      "/learn/unix/11",
+      "/learn/unix/12",
+      "/learn/unix/13",
+      "/learn/unix/14",
+      "/learn/unix/15",
+      "/learn/unix/16",
+      "/learn/unix/17",
+      "/learn/unix/18",
+      "/learn/unix/19",
+      "/learn/unix/20",
+      "/learn/linux/01",
+      "/learn/linux/02",
+      "/learn/linux/03",
+      "/learn/linux/04",
+      "/learn/linux/05",
+      "/learn/linux/06",
+      "/learn/linux/07",
+      "/learn/linux/08",
+      "/learn/linux/09",
+      "/learn/linux/10",
+      "/learn/linux/11",
+      "/learn/linux/12",
+      "/learn/linux/13",
+      "/learn/linux/14",
+      "/learn/linux/15",
+      "/learn/linux/16",
+      "/learn/linux/17",
+      "/learn/linux/18",
+      "/learn/linux/19",
+      "/learn/linux/20",
+      "/learn/pharmacology/01",
+      "/learn/pharmacology/02",
+      "/learn/pharmacology/03",
+      "/learn/pharmacology/04",
+      "/learn/pharmacology/05",
+      "/learn/pharmacology/06",
+      "/learn/pharmacology/07",
+      "/learn/pharmacology/08",
+      "/learn/pharmacology/09",
+      "/learn/pharmacology/10",
+      "/learn/pharmacology/11",
+      "/learn/pharmacology/12",
+      "/learn/pharmacology/13",
+      "/learn/pharmacology/14",
+      "/learn/pharmacology/15",
+      "/learn/pharmacology/16",
+      "/learn/pharmacology/17",
+      "/learn/pharmacology/18",
+      "/learn/pharmacology/19",
+      "/learn/pharmacology/20",
       "/subjects/russian/alphabet-foundations",
       "/subjects/russian/stress-and-sounds",
       "/subjects/russian/greetings-and-courtesy",
@@ -35928,6 +37613,1006 @@
       {
         "key": "adhd-autism/80",
         "route": "/learn/adhd-autism/80",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/01",
+        "route": "/learn/python/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/02",
+        "route": "/learn/python/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/03",
+        "route": "/learn/python/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/04",
+        "route": "/learn/python/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/05",
+        "route": "/learn/python/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/06",
+        "route": "/learn/python/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/07",
+        "route": "/learn/python/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/08",
+        "route": "/learn/python/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/09",
+        "route": "/learn/python/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/10",
+        "route": "/learn/python/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/11",
+        "route": "/learn/python/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/12",
+        "route": "/learn/python/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/13",
+        "route": "/learn/python/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/14",
+        "route": "/learn/python/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/15",
+        "route": "/learn/python/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/16",
+        "route": "/learn/python/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/17",
+        "route": "/learn/python/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/18",
+        "route": "/learn/python/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/19",
+        "route": "/learn/python/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "python/20",
+        "route": "/learn/python/20",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/01",
+        "route": "/learn/cpp/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/02",
+        "route": "/learn/cpp/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/03",
+        "route": "/learn/cpp/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/04",
+        "route": "/learn/cpp/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/05",
+        "route": "/learn/cpp/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/06",
+        "route": "/learn/cpp/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/07",
+        "route": "/learn/cpp/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/08",
+        "route": "/learn/cpp/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/09",
+        "route": "/learn/cpp/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/10",
+        "route": "/learn/cpp/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/11",
+        "route": "/learn/cpp/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/12",
+        "route": "/learn/cpp/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/13",
+        "route": "/learn/cpp/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/14",
+        "route": "/learn/cpp/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/15",
+        "route": "/learn/cpp/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/16",
+        "route": "/learn/cpp/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/17",
+        "route": "/learn/cpp/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/18",
+        "route": "/learn/cpp/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/19",
+        "route": "/learn/cpp/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "cpp/20",
+        "route": "/learn/cpp/20",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/01",
+        "route": "/learn/unix/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/02",
+        "route": "/learn/unix/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/03",
+        "route": "/learn/unix/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/04",
+        "route": "/learn/unix/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/05",
+        "route": "/learn/unix/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/06",
+        "route": "/learn/unix/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/07",
+        "route": "/learn/unix/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/08",
+        "route": "/learn/unix/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/09",
+        "route": "/learn/unix/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/10",
+        "route": "/learn/unix/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/11",
+        "route": "/learn/unix/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/12",
+        "route": "/learn/unix/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/13",
+        "route": "/learn/unix/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/14",
+        "route": "/learn/unix/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/15",
+        "route": "/learn/unix/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/16",
+        "route": "/learn/unix/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/17",
+        "route": "/learn/unix/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/18",
+        "route": "/learn/unix/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/19",
+        "route": "/learn/unix/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "unix/20",
+        "route": "/learn/unix/20",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/01",
+        "route": "/learn/linux/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/02",
+        "route": "/learn/linux/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/03",
+        "route": "/learn/linux/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/04",
+        "route": "/learn/linux/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/05",
+        "route": "/learn/linux/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/06",
+        "route": "/learn/linux/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/07",
+        "route": "/learn/linux/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/08",
+        "route": "/learn/linux/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/09",
+        "route": "/learn/linux/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/10",
+        "route": "/learn/linux/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/11",
+        "route": "/learn/linux/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/12",
+        "route": "/learn/linux/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/13",
+        "route": "/learn/linux/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/14",
+        "route": "/learn/linux/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/15",
+        "route": "/learn/linux/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/16",
+        "route": "/learn/linux/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/17",
+        "route": "/learn/linux/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/18",
+        "route": "/learn/linux/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/19",
+        "route": "/learn/linux/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "linux/20",
+        "route": "/learn/linux/20",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/01",
+        "route": "/learn/pharmacology/01",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/02",
+        "route": "/learn/pharmacology/02",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/03",
+        "route": "/learn/pharmacology/03",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/04",
+        "route": "/learn/pharmacology/04",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/05",
+        "route": "/learn/pharmacology/05",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/06",
+        "route": "/learn/pharmacology/06",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/07",
+        "route": "/learn/pharmacology/07",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/08",
+        "route": "/learn/pharmacology/08",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/09",
+        "route": "/learn/pharmacology/09",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/10",
+        "route": "/learn/pharmacology/10",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/11",
+        "route": "/learn/pharmacology/11",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/12",
+        "route": "/learn/pharmacology/12",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/13",
+        "route": "/learn/pharmacology/13",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/14",
+        "route": "/learn/pharmacology/14",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/15",
+        "route": "/learn/pharmacology/15",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/16",
+        "route": "/learn/pharmacology/16",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/17",
+        "route": "/learn/pharmacology/17",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/18",
+        "route": "/learn/pharmacology/18",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/19",
+        "route": "/learn/pharmacology/19",
+        "newTopicIllustration": false,
+        "newControllableAnimation": false,
+        "videoId": null,
+        "videoMetadataAndProviderEmbedVerified": false,
+        "captionsVerified": false,
+        "playbackVerified": false
+      },
+      {
+        "key": "pharmacology/20",
+        "route": "/learn/pharmacology/20",
         "newTopicIllustration": false,
         "newControllableAnimation": false,
         "videoId": null,

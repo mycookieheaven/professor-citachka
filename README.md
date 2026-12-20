@@ -1,6 +1,6 @@
 # Professor Citachka
 
-A personal, accessible learning platform — a private university covering eleven
+A personal, accessible learning platform — a private university covering twenty-one
 subjects, built for sustained daily study rather than casual browsing.
 
 **Live site:** https://cookieheaven.art
@@ -17,18 +17,19 @@ Current scope:
 
 | Measure | Count |
 |---|---:|
-| Subjects | 11 |
-| Authored lessons | 920 |
-| Published core units | 182 of a planned 1,100 |
-| Unit quizzes | 184 |
-| Cumulative level tests | 92 |
+| Subjects | 21 |
+| Authored lessons | 1,470 |
+| Published core units | 288 of a planned 2,100 |
+| Unit quizzes | 294 |
+| Cumulative level tests | 147 |
 
 The site has an English, Spanish and Russian homepage at `/`, `/es` and `/ru`; the
 curriculum itself begins at `/study`.
 
 Subjects: Russian, business funding and sales, philosophy, neuroscience,
 psychiatry, veterinary science, Catholic theology, finance, literature, music,
-and skincare.
+skincare, calculus, cryptology, chemistry, statistics, psychiatry: ADHD and
+autism, Python, C++, Unix, Linux, and pharmacology.
 
 ## How the content is organised
 

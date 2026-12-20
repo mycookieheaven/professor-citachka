@@ -104,6 +104,51 @@ const rooms = {
       ["08", "Systems change and personal practice", "School plans that are implemented, the transition cliff, higher education, workplace adjustments, relationships and consent, parenting, money and admin, health advocacy, community spaces and an advocacy plan with evidence."],
     ], start: "/learn/adhd-autism/01",
   },
+  python: {
+    title: "Python", code: "PY",
+    description: "Programming from the first line: values, control flow and functions, then objects, modules and working programs, with runnable examples in every lesson.",
+    opening: "We will write real code from the first lesson: read a small program, predict what it prints, run it, then change it and see what happens. Every example is self-contained and needs nothing beyond Python itself.",
+    units: [
+      ["01", "Values, control flow and functions", "The interpreter, types and names, strings, lists, dictionaries, conditions, loops, functions, exceptions and modules."],
+      ["02", "Objects, modules and working programs", "Classes, data classes, iterators, generators, comprehensions, context managers, files, pytest, environments, HTTP and a capstone."],
+    ], start: "/learn/python/01",
+  },
+  cpp: {
+    title: "C++", code: "C++",
+    description: "Modern C++ from the first compile: types, functions and references, then classes, templates and the standard library.",
+    opening: "C++ rewards precision. We start by understanding what the compiler and linker actually do to your text, then build types, functions and containers with a reason behind every rule. Every lesson compiles with a current g++ or clang++.",
+    units: [
+      ["01", "From source to executable", "Compiler phases, compiling and linking, types, operators, control flow, functions, headers, references, the standard containers, structs and enums."],
+      ["02", "Classes, templates and the standard library", "Constructors, RAII, copy and move semantics, inheritance and virtual functions, templates, STL containers and algorithms, smart pointers, exceptions and CMake."],
+    ], start: "/learn/cpp/01",
+  },
+  unix: {
+    title: "Unix", code: "UX",
+    description: "The Unix model and the shell: files, processes, pipes and permissions, then text tools and automation.",
+    opening: "Unix is a handful of ideas repeated everywhere: files, processes, streams and small programs joined at the pipe. We will use a real terminal from the first lesson and take each tool apart until the command line reads like plain English.",
+    units: [
+      ["01", "The Unix model", "History and design, filesystem hierarchy, paths and file commands, permissions, processes, redirection, pipes, quoting, environment and manual pages."],
+      ["02", "Text, tools and automation", "grep and regular expressions, sed, awk, find and xargs, shell scripting, functions, job control and signals, cron, archives, checksums, SSH and a capstone."],
+    ], start: "/learn/unix/01",
+  },
+  linux: {
+    title: "Linux", code: "LX",
+    description: "How a Linux system works from kernel to userland: boot, filesystems, packages and systemd, then running a real machine.",
+    opening: "This course opens the hood. You will follow a Linux machine from the power button to a login prompt, then run its services, storage, network and security yourself, so that a broken system becomes a puzzle with an order of steps.",
+    units: [
+      ["01", "How Linux works", "Kernel and userland, distributions and packages, boot, the filesystem hierarchy, devices, proc and sys, users and sudo, apt and dnf, systemd, logs and networking."],
+      ["02", "Running a Linux system", "Writing systemd units and timers, disks and fstab, monitoring, SSH, firewalls and hardening, shell profiles, building from source, containers, backups and a capstone."],
+    ], start: "/learn/linux/01",
+  },
+  pharmacology: {
+    title: "Pharmacology", code: "RX",
+    description: "How drugs move through the body and act on it: pharmacokinetics and pharmacodynamics, then system drugs, safety and monitoring.",
+    opening: "Pharmacology is the study of what the body does to a drug and what the drug does to the body. We begin with first principles you can reason from, then apply them drug class by drug class, always keeping the evidence and the safety limit in view.",
+    units: [
+      ["01", "How drugs move and work", "Drug names and targets, pharmacokinetics, absorption, distribution, metabolism, elimination, pharmacodynamics, dose and response, routes of administration and interactions."],
+      ["02", "Drugs in practice and safety", "Autonomic, cardiovascular, antimicrobial, pain, CNS, endocrine and cancer drugs, adverse drug reactions, veterinary pharmacology and therapeutic drug monitoring."],
+    ], start: "/learn/pharmacology/01",
+  },
 } as const;
 
 const neuroscienceLessonPaths = [
@@ -139,6 +184,6 @@ export function SubjectRoom({ subject }: { subject: SubjectSlug }) {
       <section className="study-map" aria-labelledby="study-map-title"><p className="eyebrow">Your pathway</p><h2 id="study-map-title">Study Map</h2><p>Each unit builds on the one before it. We advance through demonstrated understanding, not mere completion.</p><ol>{room.units.map(([number, title, detail], index) => <li data-testid="study-map-unit" key={number}><span>{number}</span><div><h3>{title}</h3><p>{detail}</p>{subject === "neuroscience" && <Link className="study-map-lesson-link" href={`/subjects/neuroscience/${neuroscienceLessonPaths[index]}`}>{index === 0 ? "Begin Unit 1: Neural Foundations" : `Continue to Lesson ${number}: ${title}`}</Link>}{subject === "finance" && <Link className="study-map-lesson-link" href={`/subjects/finance/${financeLessonPaths[index]}`}>{index === 0 ? "Begin Unit 1: Cash Flow Basics" : `Continue to Lesson ${number}: ${title}`}</Link>}{subject === "veterinary-science" && <Link className="study-map-lesson-link" href={`/subjects/veterinary-science/${veterinaryLessonLinks[index]}`}>{index === 0 ? "Begin Unit 1: Clinical Foundations" : `Continue to Lesson ${number}: ${title}`}</Link>}</div></li>)}</ol></section>
       {subject === "cryptology" && <CipherWheel />}
       {subject !== "russian" && <CurriculumHorizon subject={subject} />}
-      {subject === "russian" ? <Link className="primary-action" href={room.start}>Begin Unit 1: Alphabet Foundations <span aria-hidden="true">→</span></Link> : subject === "neuroscience" ? <Link className="primary-action" href={`/subjects/neuroscience/${neuroscienceLessonPaths[0]}`}>Begin Unit 1: Neural Foundations <span aria-hidden="true">→</span></Link> : subject === "finance" ? <Link className="primary-action" href={`/subjects/finance/${financeLessonPaths[0]}`}>Start Finance curriculum <span aria-hidden="true">→</span></Link> : subject === "veterinary-science" ? <Link className="primary-action" href="/subjects/veterinary-science/clinical-foundations">Begin Unit 1: Clinical Foundations <span aria-hidden="true">→</span></Link> : subject === "calculus" ? <Link className="primary-action" href="/learn/calculus/01">Begin Unit 1: Rates of Change <span aria-hidden="true">→</span></Link> : subject === "cryptology" ? <Link className="primary-action" href="/learn/cryptology/01">Begin Unit 1: What Secrecy Means <span aria-hidden="true">→</span></Link> : subject === "chemistry" ? <Link className="primary-action" href="/learn/chemistry/01">Begin Unit 1: Counting Particles <span aria-hidden="true">→</span></Link> : subject === "statistics" ? <Link className="primary-action" href="/learn/statistics/01">Begin Unit 1: Describing Data <span aria-hidden="true">→</span></Link> : <Link className="primary-action" href="/professorcitachka">Return to the Professor’s Study <span aria-hidden="true">→</span></Link>}
+      {subject === "russian" ? <Link className="primary-action" href={room.start}>Begin Unit 1: Alphabet Foundations <span aria-hidden="true">→</span></Link> : subject === "neuroscience" ? <Link className="primary-action" href={`/subjects/neuroscience/${neuroscienceLessonPaths[0]}`}>Begin Unit 1: Neural Foundations <span aria-hidden="true">→</span></Link> : subject === "finance" ? <Link className="primary-action" href={`/subjects/finance/${financeLessonPaths[0]}`}>Start Finance curriculum <span aria-hidden="true">→</span></Link> : subject === "veterinary-science" ? <Link className="primary-action" href="/subjects/veterinary-science/clinical-foundations">Begin Unit 1: Clinical Foundations <span aria-hidden="true">→</span></Link> : subject === "calculus" ? <Link className="primary-action" href="/learn/calculus/01">Begin Unit 1: Rates of Change <span aria-hidden="true">→</span></Link> : subject === "cryptology" ? <Link className="primary-action" href="/learn/cryptology/01">Begin Unit 1: What Secrecy Means <span aria-hidden="true">→</span></Link> : subject === "chemistry" ? <Link className="primary-action" href="/learn/chemistry/01">Begin Unit 1: Counting Particles <span aria-hidden="true">→</span></Link> : subject === "statistics" ? <Link className="primary-action" href="/learn/statistics/01">Begin Unit 1: Describing Data <span aria-hidden="true">→</span></Link> : subject === "adhd-autism" ? <Link className="primary-action" href="/learn/adhd-autism/01">Begin Unit 1: Foundations and Recognition <span aria-hidden="true">→</span></Link> : subject === "python" ? <Link className="primary-action" href="/learn/python/01">Begin Unit 1: Running Python <span aria-hidden="true">→</span></Link> : subject === "cpp" ? <Link className="primary-action" href="/learn/cpp/01">Begin Unit 1: What a Compiler Does <span aria-hidden="true">→</span></Link> : subject === "unix" ? <Link className="primary-action" href="/learn/unix/01">Begin Unit 1: What Unix Is <span aria-hidden="true">→</span></Link> : subject === "linux" ? <Link className="primary-action" href="/learn/linux/01">Begin Unit 1: What Linux Is <span aria-hidden="true">→</span></Link> : subject === "pharmacology" ? <Link className="primary-action" href="/learn/pharmacology/01">Begin Unit 1: What a Drug Is <span aria-hidden="true">→</span></Link> : <Link className="primary-action" href="/professorcitachka">Return to the Professor’s Study <span aria-hidden="true">→</span></Link>}
     </article></main>;
 }

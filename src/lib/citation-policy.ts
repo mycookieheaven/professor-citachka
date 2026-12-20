@@ -39,6 +39,11 @@ export const citationBasis: Record<string, CitationBasis> = {
   finance: 'institutional',
   'business-funding': 'institutional',
   music: 'institutional',
+  python: 'standards',
+  cpp: 'standards',
+  unix: 'standards',
+  linux: 'standards',
+  pharmacology: 'peer-reviewed',
 };
 
 /**
@@ -75,6 +80,22 @@ const STANDARDS = [
   /(^|\.)rfc-editor\.org$/i,
   /(^|\.)iacr\.org$/i,
   /(^|\.)eprint\.iacr\.org$/i,
+  /* Canonical language, operating system and build documentation: the reference
+     that settles a claim in the Python, C++, Unix and Linux courses. */
+  /(^|\.)python\.org$/i,
+  /(^|\.)pytest\.org$/i,
+  /(^|\.)cppreference\.com$/i,
+  /(^|\.)cmake\.org$/i,
+  /(^|\.)isocpp\.github\.io$/i,
+  /(^|\.)opengroup\.org$/i,
+  /(^|\.)man7\.org$/i,
+  /(^|\.)kernel\.org$/i,
+  /(^|\.)freedesktop\.org$/i,
+  /(^|\.)systemd\.io$/i,
+  /(^|\.)debian\.org$/i,
+  /(^|\.)linuxfoundation\.org$/i,
+  /(^|\.)archlinux\.org$/i,
+  /(^|\.)nftables\.org$/i,
 ];
 
 const hostOf = (url: string): string => {
@@ -98,4 +119,9 @@ export const citationFloors: Record<string, {lessonsWithBasis: number}> = {
   skincare: {lessonsWithBasis: 64},
   'veterinary-science': {lessonsWithBasis: 39},
   cryptology: {lessonsWithBasis: 10},
+  python: {lessonsWithBasis: 20},
+  cpp: {lessonsWithBasis: 20},
+  unix: {lessonsWithBasis: 20},
+  linux: {lessonsWithBasis: 20},
+  pharmacology: {lessonsWithBasis: 20},
 };

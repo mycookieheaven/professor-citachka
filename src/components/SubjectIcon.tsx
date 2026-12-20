@@ -14,7 +14,12 @@ export type SubjectIconName =
   | "cryptology"
   | "chemistry"
   | "statistics"
-  | "adhd-autism";
+  | "adhd-autism"
+  | "python"
+  | "cpp"
+  | "unix"
+  | "linux"
+  | "pharmacology";
 
 export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
   if (subject === "russian") {
@@ -71,6 +76,16 @@ export function SubjectIcon({ subject }: { subject: SubjectIconName }) {
         {/* A curve and its tangent at the turning point: the one picture that says
             derivative without needing a symbol, and legible at icon size. */}
         {subject === "calculus" ? <><path d="M4 24C9 10 23 10 28 24" /><path d="M9 17h14" /><circle cx="16" cy="17" r="1.7" /></> : null}
+        {/* A snake in an S-curve with one eye: the Python mark reduced to a line drawing. */}
+        {subject === "python" ? <><path d="M8 22C8 13 13 6 19 7c5 .8 6 5 2 7-4 2-9 1-11 5-2 4 2 7 7 6 4-1 6-3 6-6" /><circle cx="19.5" cy="10" r="1" /></> : null}
+        {/* Angle brackets around a plus: code and the C++ name in one mark. */}
+        {subject === "cpp" ? <><path d="M10 9 4 16l6 7" /><path d="M22 9l6 7-6 7" /><path d="M16 12v8M12 16h8" /></> : null}
+        {/* A shell prompt: a chevron and the cursor underscore. */}
+        {subject === "unix" ? <><path d="M8 9l7 7-7 7" /><path d="M17 23h8" /></> : null}
+        {/* A simple penguin, drawn plainly: head, beak, wings and feet. */}
+        {subject === "linux" ? <><path d="M16 4c-2.8 0-5 2.2-5 5 0 1.4.5 2.6 1 3.6-2.2 1.6-4 4.6-4 8.4 0 2.8 2.2 4.5 5 4.5h6c2.8 0 5-1.7 5-4.5 0-3.8-1.8-6.8-4-8.4.5-1 1-2.2 1-3.6 0-2.8-2.2-5-5-5Z" /><path d="M16 8.5l3.5 2-3.5 2z" /><circle cx="13.5" cy="9" r=".8" /><circle cx="18.5" cy="9" r=".8" /><path d="M12 26v2M20 26v2" /></> : null}
+        {/* A capsule with its dividing line: pharmacology without a skull or a syringe. */}
+        {subject === "pharmacology" ? <><rect x="5" y="11" width="22" height="10" rx="5" transform="rotate(-35 16 16)" /><path d="M14.3 13.5l5.7 8.2" /></> : null}
       </svg>
     </span>
   );
