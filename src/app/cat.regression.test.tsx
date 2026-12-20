@@ -202,11 +202,14 @@ describe("the hero title", () => {
     expect(title).not.toMatch(/text-shadow:[^;]*0 0 [\d.]+px/);
   });
 
-  it("leaves every other heading on the site in the serif", () => {
-    /* The bubble face is scoped to the homepage h1. If this ever loosens to
-       `.home h1`, the Art, Prose, and Music pages inherit it too. */
+  it("keeps the bubble face on the title and the section clouds, not other headings", () => {
+    /* The bubble face is scoped to the homepage wordmark and the little section
+       clouds under the cat and cookie, which the owner asked to match the title.
+       If this ever loosens to `.home h1`, the Art, Prose, and Music pages inherit
+       it too. */
     expect(wordmark).toMatch(/\.home h1\.home-main-title/);
-    expect((landing.match(/--font-title/g) ?? []).length).toBe(1);
+    expect(rule(landing, ".home-cloud-nav a")).toMatch(/font-family:\s*var\(--font-title\)/);
+    expect((landing.match(/--font-title/g) ?? []).length).toBe(2);
   });
 
   it("runs to the edges of the screen rather than stopping at the content column", () => {

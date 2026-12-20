@@ -33,9 +33,14 @@ describe("Spanish homepage at /es", () => {
     }
   });
 
-  it("keeps the home screen free of Professor Citachka text", () => {
-    render(<EsPage />);
-    expect(screen.queryByText(/professor citachka/i)).not.toBeInTheDocument();
+  it("shows the section names as Spanish clouds, with the study link among them", () => {
+    const { container } = render(<EsPage />);
+    const links = [...(container.querySelectorAll(".home-cloud-nav a"))];
+    expect(links.map((a) => a.textContent)).toEqual(["Arte", "Fotografía", "Música", "Prosa", "Professor Citachka"]);
+    expect(links.map((a) => a.getAttribute("href"))).toEqual(["/art", "/photography", "/music", "/prose", "/professorcitachka"]);
+    /* The study app is only a name in the clouds; the hero copy stays personal. */
+    const hero = container.querySelector(".home-hero-band");
+    expect(hero?.textContent ?? "").not.toMatch(/professor citachka/i);
     expect(screen.getByRole("link", { name: /@cookieswpeanutbutter/i })).toHaveAttribute("href", "https://www.instagram.com/cookieswpeanutbutter/");
   });
 
@@ -69,9 +74,14 @@ describe("Russian homepage at /ru", () => {
     }
   });
 
-  it("keeps the home screen free of Professor Citachka text", () => {
-    render(<RuPage />);
-    expect(screen.queryByText(/профессор цитачка/i)).not.toBeInTheDocument();
+  it("shows the section names as Russian clouds, with the study link among them", () => {
+    const { container } = render(<RuPage />);
+    const links = [...(container.querySelectorAll(".home-cloud-nav a"))];
+    expect(links.map((a) => a.textContent)).toEqual(["Творчество", "Фотография", "Музыка", "Проза", "Профессор Цитачка"]);
+    expect(links.map((a) => a.getAttribute("href"))).toEqual(["/art", "/photography", "/music", "/prose", "/professorcitachka"]);
+    /* The study app is only a name in the clouds; the hero copy stays personal. */
+    const hero = container.querySelector(".home-hero-band");
+    expect(hero?.textContent ?? "").not.toMatch(/профессор цитачка/i);
     expect(screen.getByRole("link", { name: /@cookieswpeanutbutter/i })).toHaveAttribute("href", "https://www.instagram.com/cookieswpeanutbutter/");
   });
 
